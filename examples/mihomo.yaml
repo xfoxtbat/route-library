@@ -1,0 +1,414 @@
+{
+  "rule-providers": {
+    "Apple": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Apple.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Apple.yaml"
+    },
+    "AppleAI": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/AppleAI.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleAI.yaml"
+    },
+    "AppleLocal": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/AppleLocal.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleLocal.yaml"
+    },
+    "AppleNews": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/AppleNews.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleNews.yaml"
+    },
+    "AppleTV": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/AppleTV.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleTV.yaml"
+    },
+    "China": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/China.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/China.yaml"
+    },
+    "ChinaAI": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/ChinaAI.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/ChinaAI.yaml"
+    },
+    "ChinaApps": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/ChinaApps.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/ChinaApps.yaml"
+    },
+    "ChinaMedia": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/ChinaMedia.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/ChinaMedia.yaml"
+    },
+    "Claude": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Claude.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Claude.yaml"
+    },
+    "Copilot": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Copilot.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Copilot.yaml"
+    },
+    "Discord": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Discord.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Discord.yaml"
+    },
+    "Disney": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Disney.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Disney.yaml"
+    },
+    "Docker": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Docker.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Docker.yaml"
+    },
+    "Emby": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Emby.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Emby.yaml"
+    },
+    "Gemini": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Gemini.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Gemini.yaml"
+    },
+    "GitHub": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/GitHub.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/GitHub.yaml"
+    },
+    "Global": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Global.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Global.yaml"
+    },
+    "Google": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Google.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Google.yaml"
+    },
+    "GoogleCN": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/GoogleCN.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/GoogleCN.yaml"
+    },
+    "Local": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Local.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Local.yaml"
+    },
+    "Meta": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Meta.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Meta.yaml"
+    },
+    "Microsoft": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Microsoft.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Microsoft.yaml"
+    },
+    "MicrosoftLocal": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/MicrosoftLocal.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/MicrosoftLocal.yaml"
+    },
+    "Netflix": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Netflix.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Netflix.yaml"
+    },
+    "OneDrive": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/OneDrive.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/OneDrive.yaml"
+    },
+    "OpenAI": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/OpenAI.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/OpenAI.yaml"
+    },
+    "OtherAI": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/OtherAI.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/OtherAI.yaml"
+    },
+    "Overseas": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Overseas.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Overseas.yaml"
+    },
+    "PayPal": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/PayPal.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/PayPal.yaml"
+    },
+    "PikPak": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/PikPak.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/PikPak.yaml"
+    },
+    "Reddit": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Reddit.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Reddit.yaml"
+    },
+    "Riot": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Riot.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Riot.yaml"
+    },
+    "Speedtest": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Speedtest.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Speedtest.yaml"
+    },
+    "Spotify": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Spotify.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Spotify.yaml"
+    },
+    "Steam": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Steam.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Steam.yaml"
+    },
+    "Telegram": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Telegram.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Telegram.yaml"
+    },
+    "TelegramIP": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/TelegramIP.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/TelegramIP.yaml"
+    },
+    "Tesla": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Tesla.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Tesla.yaml"
+    },
+    "TestFlight": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/TestFlight.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/TestFlight.yaml"
+    },
+    "TikTok": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/TikTok.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/TikTok.yaml"
+    },
+    "WeChat": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/WeChat.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/WeChat.yaml"
+    },
+    "Wise": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/Wise.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Wise.yaml"
+    },
+    "X": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/X.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/X.yaml"
+    },
+    "YouTube": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/YouTube.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/YouTube.yaml"
+    }
+  },
+  "rules": [
+    "GEOIP,private,DIRECT,no-resolve",
+    "RULE-SET,Local,DIRECT",
+    "RULE-SET,WeChat,DIRECT",
+    "RULE-SET,ChinaAI,DIRECT",
+    "RULE-SET,ChinaMedia,DIRECT",
+    "RULE-SET,ChinaApps,DIRECT",
+    "RULE-SET,AppleLocal,DIRECT",
+    "RULE-SET,TestFlight,Beta",
+    "RULE-SET,AppleAI,Intelligence",
+    "RULE-SET,AppleTV,AppleVideo",
+    "RULE-SET,AppleNews,News",
+    "RULE-SET,Apple,AppleServices",
+    "RULE-SET,OpenAI,OpenAI",
+    "RULE-SET,Claude,Claude",
+    "RULE-SET,Gemini,Gemini",
+    "RULE-SET,Copilot,Copilot",
+    "RULE-SET,OtherAI,OtherAI",
+    "RULE-SET,Telegram,Chat",
+    "RULE-SET,YouTube,Video",
+    "RULE-SET,GoogleCN,DIRECT",
+    "RULE-SET,Discord,Community",
+    "RULE-SET,Google,Search",
+    "RULE-SET,TikTok,ShortVideo",
+    "RULE-SET,Netflix,Cinema",
+    "RULE-SET,Disney,DisneyVideo",
+    "RULE-SET,Spotify,Music",
+    "RULE-SET,X,Social",
+    "RULE-SET,Meta,SocialOther",
+    "RULE-SET,Reddit,Community",
+    "RULE-SET,GitHub,Code",
+    "RULE-SET,Docker,Containers",
+    "RULE-SET,OneDrive,Drive",
+    "RULE-SET,MicrosoftLocal,DIRECT",
+    "RULE-SET,Steam,Games",
+    "RULE-SET,Microsoft,Office",
+    "RULE-SET,PayPal,Payment",
+    "RULE-SET,Wise,Transfer",
+    "RULE-SET,Speedtest,Speed",
+    "RULE-SET,Tesla,DIRECT",
+    "RULE-SET,Riot,RiotGames",
+    "RULE-SET,Emby,MediaServer",
+    "RULE-SET,PikPak,CloudDrive",
+    "RULE-SET,Overseas,International",
+    "RULE-SET,China,DIRECT",
+    "RULE-SET,Global,Proxy",
+    "RULE-SET,TelegramIP,Chat,no-resolve",
+    "GEOIP,CN,DIRECT",
+    "MATCH,Proxy"
+  ]
+}

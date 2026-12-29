@@ -1,0 +1,750 @@
+{
+  "149.154.167.50": [
+    "TelegramIP"
+  ],
+  "1drv.ms": [
+    "OneDrive",
+    "Global"
+  ],
+  "2001:4860:4860::8888": [],
+  "2001:b28:f23c::1": [
+    "TelegramIP"
+  ],
+  "8.8.8.8": [],
+  "91.108.0.1": [],
+  "91.108.4.5": [
+    "TelegramIP"
+  ],
+  "a1.mzstatic.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "accounts.google.com": [
+    "Google",
+    "Global"
+  ],
+  "aistudio.google.com": [
+    "Gemini",
+    "Google",
+    "Global"
+  ],
+  "aliyun.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "apd-pcdnwxlogin.teg.tencent-cloud.net": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "api-siri-prod.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "api.anthropic.com": [
+    "Claude",
+    "Global"
+  ],
+  "api.bilibili.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "api.cloudflare.com": [
+    "Global"
+  ],
+  "api.datadoghq.com": [],
+  "api.deepseek.com": [
+    "ChinaAI",
+    "China"
+  ],
+  "api.githubcopilot.com": [
+    "Copilot",
+    "Global"
+  ],
+  "api.m.jd.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "api.moonshot.cn": [
+    "ChinaAI",
+    "China"
+  ],
+  "api.openai.com": [
+    "OpenAI",
+    "Global"
+  ],
+  "api.smoot.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "api.telegram.org": [
+    "Telegram",
+    "Global"
+  ],
+  "api16-normal-c-useast1a.byteoversea.com": [
+    "TikTok"
+  ],
+  "apis.google.com": [
+    "Google",
+    "Global"
+  ],
+  "appldnld.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "apple-relay.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "apple-relay.cloudflare.com": [
+    "AppleAI",
+    "Global"
+  ],
+  "apple.cn": [
+    "AppleLocal",
+    "China"
+  ],
+  "apps.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "auth.openai.com": [
+    "OpenAI",
+    "Global"
+  ],
+  "aweme.snssdk.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "b23.tv": [
+    "ChinaMedia",
+    "China"
+  ],
+  "beta.apple.com": [
+    "TestFlight",
+    "Apple",
+    "Global"
+  ],
+  "bigmodel.cn": [
+    "ChinaAI",
+    "China"
+  ],
+  "bilibili.tv": [
+    "Overseas",
+    "Global"
+  ],
+  "cdn.oaistatic.com": [
+    "OpenAI",
+    "Global"
+  ],
+  "challenges.cloudflare.com": [
+    "Global"
+  ],
+  "chatgpt.com": [
+    "OpenAI",
+    "Global"
+  ],
+  "chatgpt.com.example.org": [],
+  "claude.ai": [
+    "Claude",
+    "Global"
+  ],
+  "claude.com": [
+    "Claude",
+    "Global"
+  ],
+  "cloud.tencent.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "cloudcode-pa.googleapis.com": [
+    "Gemini",
+    "Google",
+    "Global"
+  ],
+  "copilot-proxy.githubusercontent.com": [
+    "Copilot",
+    "GitHub",
+    "Global"
+  ],
+  "copilot.microsoft.com": [
+    "Copilot",
+    "MicrosoftLocal",
+    "Microsoft",
+    "Global"
+  ],
+  "courier.push.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "cursor.com": [
+    "OtherAI",
+    "Global"
+  ],
+  "discord-attachments-uploads-prd.storage.googleapis.com": [
+    "Discord",
+    "Google",
+    "Global"
+  ],
+  "discord.com": [
+    "Discord",
+    "Global"
+  ],
+  "dl.google.com": [
+    "GoogleCN",
+    "Google",
+    "Global"
+  ],
+  "dl.steam.clngaa.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "docker.com": [
+    "Docker",
+    "Global"
+  ],
+  "emby.media": [
+    "Emby"
+  ],
+  "evilbilibili.com": [],
+  "faketaobao.com": [],
+  "files.oaiusercontent.com": [
+    "OpenAI",
+    "Global"
+  ],
+  "fonts.gstatic.com": [
+    "GoogleCN",
+    "Google",
+    "Global"
+  ],
+  "foo.edu.cn": [
+    "China"
+  ],
+  "fooopenai.com": [],
+  "gemini.google.com": [
+    "Gemini",
+    "Google",
+    "Global"
+  ],
+  "generativelanguage.googleapis.com": [
+    "Gemini",
+    "Google",
+    "Global"
+  ],
+  "ghcr.io": [
+    "GitHub",
+    "Global"
+  ],
+  "github.com": [
+    "GitHub",
+    "Global"
+  ],
+  "grok.com": [
+    "OtherAI",
+    "Global"
+  ],
+  "grok.x.com": [
+    "OtherAI",
+    "X",
+    "Global"
+  ],
+  "gspe1-ssl.ls.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "guzzoni.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "hcaptcha.com": [
+    "Global"
+  ],
+  "hklong.weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "home.arpa": [
+    "Local"
+  ],
+  "i.ytimg.com": [
+    "YouTube",
+    "Global"
+  ],
+  "img10.360buyimg.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "intercom.io": [
+    "Global"
+  ],
+  "iosapps.itunes.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "itunes.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "js.stripe.com": [
+    "Global"
+  ],
+  "kimi.ai": [
+    "ChinaAI",
+    "China"
+  ],
+  "kimi.com": [
+    "ChinaAI",
+    "China"
+  ],
+  "lens.google.com": [
+    "Gemini",
+    "Google",
+    "Global"
+  ],
+  "localhost": [
+    "Local"
+  ],
+  "login.microsoft.com": [
+    "MicrosoftLocal",
+    "Microsoft",
+    "Global"
+  ],
+  "login.microsoftonline.com": [
+    "Microsoft",
+    "Global"
+  ],
+  "mask.icloud.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "meta.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "mobile.yangkeduo.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "mp.weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "music.163.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "mypikpak.com": [
+    "PikPak",
+    "Global"
+  ],
+  "news-client-search.apple.com": [
+    "AppleNews",
+    "Apple",
+    "Global"
+  ],
+  "nflxvideo.net": [
+    "Netflix",
+    "Global"
+  ],
+  "notebooklm.google.com": [
+    "Gemini",
+    "Google",
+    "Global"
+  ],
+  "onedrive.live.com": [
+    "OneDrive",
+    "Microsoft",
+    "Global"
+  ],
+  "open.spotify.com": [
+    "Spotify",
+    "Global"
+  ],
+  "openrouter.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "pay.google.com": [
+    "Google",
+    "Global"
+  ],
+  "pay.weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "printer.local": [
+    "Local"
+  ],
+  "qwen.ai": [
+    "ChinaAI",
+    "China"
+  ],
+  "qwen.com": [
+    "ChinaAI",
+    "Global"
+  ],
+  "r1.googlevideo.com": [
+    "YouTube",
+    "Global"
+  ],
+  "random-bucket.amazonaws.com": [],
+  "raw.githubusercontent.com": [
+    "GitHub",
+    "Global"
+  ],
+  "registry-1.docker.io": [
+    "Docker",
+    "Global"
+  ],
+  "render.alipay.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "riotgames.com": [
+    "Riot",
+    "Global"
+  ],
+  "sentry.io": [
+    "Global"
+  ],
+  "servicewechat.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "sf16-website-login.neutral.ttwstatic.com.example.ibyteimg.com": [
+    "TikTok"
+  ],
+  "short.weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "sns-webpic-qc.xhscdn.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "sora.com": [
+    "OpenAI",
+    "Global"
+  ],
+  "steamcloudsweden.blob.core.windows.net": [
+    "Steam",
+    "Microsoft",
+    "Global"
+  ],
+  "storage.googleapis.com": [
+    "Google",
+    "Global"
+  ],
+  "storage.live.com": [
+    "OneDrive",
+    "Microsoft",
+    "Global"
+  ],
+  "store.steampowered.com": [
+    "Steam",
+    "Global"
+  ],
+  "support.weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "swcdn.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "t.co": [
+    "X",
+    "Global"
+  ],
+  "t.me": [
+    "Telegram",
+    "Global"
+  ],
+  "testflight.apple.com": [
+    "TestFlight",
+    "Apple",
+    "Global"
+  ],
+  "threads.net": [
+    "Meta",
+    "Global"
+  ],
+  "tik-tokapi.com": [
+    "TikTok",
+    "China"
+  ],
+  "tiktokcdn.com": [
+    "TikTok",
+    "Global"
+  ],
+  "tiktokrow-cdn.com": [
+    "TikTok",
+    "China"
+  ],
+  "tv.apple.com": [
+    "AppleTV",
+    "Apple",
+    "Global"
+  ],
+  "twitter.com": [
+    "X",
+    "Global"
+  ],
+  "unassigned.example.org": [],
+  "updates.cdn-apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "uts-api.itunes.apple.com": [
+    "AppleTV",
+    "Apple",
+    "Global"
+  ],
+  "v.douyin.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "v.qq.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "v.youku.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "web.telegram.org": [
+    "Telegram",
+    "Global"
+  ],
+  "wechatos.net": [
+    "WeChat"
+  ],
+  "weibo.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "weixinbridge.com": [
+    "WeChat",
+    "China"
+  ],
+  "whatsapp.com": [
+    "Meta",
+    "Global"
+  ],
+  "wise.com": [
+    "Wise",
+    "Global"
+  ],
+  "wup.imtt.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "www.12306.cn": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.amap.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.apple.com": [
+    "Apple",
+    "Global"
+  ],
+  "www.apple.com.cn": [
+    "AppleLocal",
+    "China"
+  ],
+  "www.baidu.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.bilibili.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "www.bing.com": [
+    "Microsoft",
+    "Global"
+  ],
+  "www.dingtalk.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.disneyplus.com": [
+    "Disney",
+    "Global"
+  ],
+  "www.doubao.com": [
+    "ChinaAI",
+    "China"
+  ],
+  "www.douyin.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "www.facebook.com": [
+    "Meta",
+    "Global"
+  ],
+  "www.feishu.cn": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.google.com": [
+    "Google",
+    "Global"
+  ],
+  "www.gov.cn": [
+    "China"
+  ],
+  "www.hoyoverse.com": [
+    "Overseas",
+    "China"
+  ],
+  "www.huawei.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.icloud.com": [
+    "Apple",
+    "Global"
+  ],
+  "www.icloud.com.cn": [
+    "AppleLocal",
+    "China"
+  ],
+  "www.instagram.com": [
+    "Meta",
+    "Global"
+  ],
+  "www.iqiyi.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "www.kuaishou.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "www.meituan.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.mi.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.microsoft.com": [
+    "MicrosoftLocal",
+    "Microsoft",
+    "Global"
+  ],
+  "www.netflix.com": [
+    "Netflix",
+    "Global"
+  ],
+  "www.nodeseek.com": [
+    "Global"
+  ],
+  "www.paypal.com": [
+    "PayPal",
+    "Global"
+  ],
+  "www.perplexity.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "www.pinduoduo.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.reddit.com": [
+    "Reddit",
+    "Global"
+  ],
+  "www.speedtest.net": [
+    "Speedtest"
+  ],
+  "www.taobao.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.tesla.com": [
+    "Tesla",
+    "Global"
+  ],
+  "www.tiktok.com": [
+    "TikTok",
+    "Global"
+  ],
+  "www.tmall.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "www.xiaohongshu.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "www.youtube.com": [
+    "YouTube",
+    "Global"
+  ],
+  "www.zhihu.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "wx.gtimg.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "wx.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "wx.qq.com.example.org": [],
+  "x.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "x.com": [
+    "X",
+    "Global"
+  ],
+  "youtu.be": [
+    "YouTube",
+    "Global"
+  ],
+  "yuanbao.tencent.com": [
+    "ChinaAI",
+    "ChinaApps",
+    "China"
+  ]
+}

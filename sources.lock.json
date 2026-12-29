@@ -1,0 +1,554 @@
+{
+  "files": {
+    "AliPay": {
+      "sha256": "5bafb9713b706f8e86fe8bed64520c5b2239f4973e632d174d9bf4ff59df6cba",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/AliPay/AliPay.list"
+    },
+    "Alibaba": {
+      "sha256": "0065b1d415a61e5c8e031d8171cdd41ba4703ae0b5eb7a50e56c2071bd9c9b1e",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Alibaba/Alibaba.list"
+    },
+    "Apns": {
+      "sha256": "cebcbf4e223c85f05eca4b5f01bfe890fadfc0688673999c560fed6f46cd78d3",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Apns/Apns.list"
+    },
+    "AppStore": {
+      "sha256": "27db2503fdbc3287d0d919d71a89a112188d768f2ef9cc073ba650abcfcf51cd",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/AppStore/AppStore.list"
+    },
+    "Apple": {
+      "sha256": "020c1504ae2515c73a92e4bb5089bb8154dd664f6e9265c95d2b8e030c78fbf7",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Apple/Apple.list"
+    },
+    "AppleIntelligence": {
+      "sha256": "c6f05c66b77d179f95d5f771b84610ed5d4258f3b600c2fe4ca43b57620e7ec4",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/AppleIntelligence/AppleIntelligence.list"
+    },
+    "AppleNews": {
+      "sha256": "c1f0995d723e8317ff40f3c034a74752324e55120cf45676b7f729a36df51da9",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/AppleNews/AppleNews.list"
+    },
+    "AppleTV": {
+      "sha256": "a6bf31269720619e66448ec71905699af2daf3e58d2e98e7d2967304755c1ab4",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/AppleTV/AppleTV.list"
+    },
+    "Baidu": {
+      "sha256": "90dd319374aad9f301c42540e31d9bfba2666205a62cf306dc1d9e3253be364b",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Baidu/Baidu.list"
+    },
+    "BiliBili": {
+      "sha256": "e211c5147e58e16f7b8a7fa279dde5091dc7aa64d6f57c1a02288e215ec351e6",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/BiliBili/BiliBili.list"
+    },
+    "DiDi": {
+      "sha256": "8300aaa590a1f84a17e27108d9dd62913b4b765bccd99ae96fe0703141f43a80",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/DiDi/DiDi.list"
+    },
+    "DingTalk": {
+      "sha256": "3d8479b1da8371c6f1ab25a964b25c7b958d886ae88cef6276694d48908acaa6",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/DingTalk/DingTalk.list"
+    },
+    "Discord": {
+      "sha256": "195c2ecaa37de397cc43f42fe9644aad23cce513ced0edef45e2ba8e09d86391",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Discord/Discord.list"
+    },
+    "Disney": {
+      "sha256": "d17aeb1e6ee5346fdfa6de7176e22d7bec43175085b15c9740908482a54f50c2",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Disney/Disney.list"
+    },
+    "DouBan": {
+      "sha256": "284b2faa4af54e4d46d60d62ad0482cd4209c47b7d759c507b134596e0d765a6",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/DouBan/DouBan.list"
+    },
+    "DouYin": {
+      "sha256": "37bc8b169504c48605d6655b9a37b780a7f47411559df4e847c308b23cd39152",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/DouYin/DouYin.list"
+    },
+    "Facebook": {
+      "sha256": "b5c5fbadc784b08a4c7952b1999faf6cd7ef56ff14418f903ef9fc93b4ffc479",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Facebook/Facebook.list"
+    },
+    "Feishu": {
+      "sha256": "7aed1abc6a7c3a37ce3fd3ddefcb092c79bb159ac3e570f0bfbca4c641f57da6",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Feishu/Feishu.list"
+    },
+    "GitHub": {
+      "sha256": "d08b2cc29326e27bc5fe25da08f2102f22c775904f2bf563346794ac4c76adc0",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/GitHub/GitHub.list"
+    },
+    "Google": {
+      "sha256": "6e000acf7076fd74c51be0a8f31d5228076f1a8efabe625a66136be1384883c7",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Google/Google.list"
+    },
+    "Googlecn": {
+      "sha256": "f9c1351495a4a94624dcecc7c4ca81bb6cc70b15415135b69483c2351a66e372",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Googlecn/Googlecn.list"
+    },
+    "Huawei": {
+      "sha256": "46f5896404940a46f829422b2e6cb8b64192a7e6cf93f9da29d1d7be2bd7ea70",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Huawei/Huawei.list"
+    },
+    "Instagram": {
+      "sha256": "7405871b8a4f4e613e729c141b6148897c573fa525602258000b199d14d43b72",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Instagram/Instagram.list"
+    },
+    "JingDong": {
+      "sha256": "ac120d7c6ef211d3efa16b0fac7dfb0ae05677ce8cff75944398e5f4c1398271",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/JingDong/JingDong.list"
+    },
+    "KuaiShou": {
+      "sha256": "f1dc74517481a4d8b93d55b47979ea2b473b300a105e74c68e68e3f78c6f2193",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/KuaiShou/KuaiShou.list"
+    },
+    "MeiTuan": {
+      "sha256": "fa3644b268769fd865a08c59312ba8b5cfd980d045e3bd37d73e545c34120be7",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/MeiTuan/MeiTuan.list"
+    },
+    "Microsoft": {
+      "sha256": "de8574cf3a0214adda9970a0f7dda3ab24c4686be22d4225455566c922900ed1",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Microsoft/Microsoft.list"
+    },
+    "NetEase": {
+      "sha256": "9678ac58c29351f9937df4bbb828a7ba1982de432d2e7997af221a1e3fa3a8a7",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/NetEase/NetEase.list"
+    },
+    "NetEaseMusic": {
+      "sha256": "449e2420b2c9ad6319faa0f91f8a95b9bfb5572ecc48f7fd48dbfbd6228ff359",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/NetEaseMusic/NetEaseMusic.list"
+    },
+    "Netflix": {
+      "sha256": "570e56d2632c062b558fc57cf1a50e0364e567d4c0bb6e428d08dcc502acf5b1",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Netflix/Netflix.list"
+    },
+    "OneDrive": {
+      "sha256": "e80fd0eff0d9409e79c6188e258e79c910c8fc41f808fb13e5e371f563d7e216",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/OneDrive/OneDrive.list"
+    },
+    "PayPal": {
+      "sha256": "1c6e7856283a5a0f87f6b18f88dc4f631a8e72ec7321135a51e7c55af123f5e4",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/PayPal/PayPal.list"
+    },
+    "Pinduoduo": {
+      "sha256": "d295dba42ed468e88197019e4cf1c3c991c35079b0ed10a0e967aa3f290601e8",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Pinduoduo/Pinduoduo.list"
+    },
+    "Reddit": {
+      "sha256": "dfdd173bf894ba2f6d7edeca7452006cc0e395e2bc39b1e1785460caaab8af61",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Reddit/Reddit.list"
+    },
+    "Sina": {
+      "sha256": "63b873ddd38e8753fe65b7e8cc6677495d5fc884ba4d2a7d04325cdfa2145da5",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Sina/Sina.list"
+    },
+    "Spotify": {
+      "sha256": "9fab97bea37f0ef55c40cd33e82129a2be81c77eb886734074337cfdad827b80",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Spotify/Spotify.list"
+    },
+    "Steam": {
+      "sha256": "8430ffc0e9a436f51063e4f4370dade98eb4b8a687222b299f0c97a0f9e12822",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Steam/Steam.list"
+    },
+    "Telegram": {
+      "sha256": "3ca8154b2001e54769ba2aeb736f3db97fd3efa7db7d67418f0802da7e7124ad",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Telegram/Telegram.list"
+    },
+    "TencentVideo": {
+      "sha256": "350acf1fb410c897a26afa1ba67bfe8ec8e743de6e417aa81b2dbfe972aaab5f",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/TencentVideo/TencentVideo.list"
+    },
+    "TestFlight": {
+      "sha256": "2a45f2650ab98bd0b3049fff926e5bc7c69f02aa0e771d28608979f9fee4b5b7",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/TestFlight/TestFlight.list"
+    },
+    "Threads": {
+      "sha256": "142b5067f4c80a2dbe6fbf9c9019dd5136b0361537f371cb86143093e57e761b",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Threads/Threads.list"
+    },
+    "TikTok": {
+      "sha256": "26d7f232b5bfc15fddbb08cc88dc1cf7275142e3b6fe23cab749cf3a0cee2db8",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/TikTok/TikTok.list"
+    },
+    "Twitter": {
+      "sha256": "54792bdc85dd170d86dd860fc723385f028b3516fc39dd8700dfd78c760773f3",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Twitter/Twitter.list"
+    },
+    "WeChat": {
+      "sha256": "9e3bc924f9f02f5c5d81b15fbe7a4be53b1caf45cc05d45fde78b32dd77bfa46",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/WeChat/WeChat.list"
+    },
+    "Whatsapp": {
+      "sha256": "f75e9506cad2cff1a07d1164f59bcddca5e2d76c3314e378263cdf4888c28039",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Whatsapp/Whatsapp.list"
+    },
+    "Wise": {
+      "sha256": "37706cbba5619b71921afb41c3d1528c87aa797a7bd466e194d0212951ba3f19",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Wise/Wise.list"
+    },
+    "XiaoHongShu": {
+      "sha256": "800a31f9e77dfbf205898337322c67c753793530da55aa61df7023d533f6c720",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/XiaoHongShu/XiaoHongShu.list"
+    },
+    "XiaoMi": {
+      "sha256": "9a36561da97ec62c46ee5b8604b39e7da1c3dfcda651e698412b089a2526ce07",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/XiaoMi/XiaoMi.list"
+    },
+    "YouTube": {
+      "sha256": "21ef8296a62551f13d6f0b96f81cb479f23e553ebb18f3a5d8399ec96480c3c0",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/YouTube/YouTube.list"
+    },
+    "Youku": {
+      "sha256": "7515300135c0af2a7ae8cdd96353e553a46a4c7752ceec50f7210bee717d73bc",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Youku/Youku.list"
+    },
+    "Zhihu": {
+      "sha256": "2a506ba63d660af0132da3baf18994b144752150531a3c7c2eaa30f76b459439",
+      "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Zhihu/Zhihu.list"
+    },
+    "anthropic": {
+      "sha256": "8ab4efdfd3df532a1544c58f76a20171590bdedea17a549ed058fd3e0f08103b",
+      "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/anthropic.list"
+    },
+    "cn": {
+      "sha256": "700a60c230f846ecb8505fae1f45fb48d2fb0bf89150a4436242cf35125763f7",
+      "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/cn.list"
+    },
+    "copilot": {
+      "sha256": "3754d4a70ccbdbbd19e27fea2860ed7a388a509135ef787dcb47b0f97cab27ea",
+      "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/copilot.list"
+    },
+    "direct": {
+      "sha256": "90f759d91067af36bcde628b493771a7434d1a498a35910a77fcf46444fe9bfe",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/da2ff54e8a38f9f4895148688274f0ae404e1642/ruleset/direct.txt"
+    },
+    "dlc/alibaba": {
+      "sha256": "aa9b99855ef5a7fc92d51d4429575656a2f84362a0fa8a2ad771f533539bccc9",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/alibaba"
+    },
+    "dlc/aliyun": {
+      "sha256": "edcafcc6d9cd8d50a9c89e731d33dcce4e4c09b45fa15877124478d46e194d5b",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/aliyun"
+    },
+    "dlc/aliyun-drive": {
+      "sha256": "e230bed91412cbd64521c0ac2c8ed309def307c9b37a68ea732c51e196d8c958",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/aliyun-drive"
+    },
+    "dlc/amap": {
+      "sha256": "01495f44167284b3401a8a87f931d2fe08b2ccf8ba82b2e453dd92366e762791",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/amap"
+    },
+    "dlc/android": {
+      "sha256": "1c90653035a7504b5d0b883f9090717ecfe23f8873aee75645071b1c461c4043",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/android"
+    },
+    "dlc/apple": {
+      "sha256": "562ff1082fe162c22bd7cc7c7976b2a145504eedac8c7f4477e1336fca5c17f0",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple"
+    },
+    "dlc/apple-dev": {
+      "sha256": "b5a30bd78a67f5e00e36beed2a0c02158f6559c5e3da45c80c66df0594ceaf34",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-dev"
+    },
+    "dlc/apple-intelligence": {
+      "sha256": "3842f2911d3c4ca2e931a1bab6e1b8ce8d574b874c997656f6cc0de210393666",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-intelligence"
+    },
+    "dlc/apple-music": {
+      "sha256": "1c0d05ca8bb82644c9da541cf30e57b16747da3d6e0b0f80d046729b6f725d15",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-music"
+    },
+    "dlc/apple-pki": {
+      "sha256": "c8633f69cd132440c8ef1fee2dc5e186e01354ea6a2f2a4a664edead33fdd87c",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-pki"
+    },
+    "dlc/apple-podcasts": {
+      "sha256": "6e9590a7734b136019646a8513dd053da5d9c891cf0900906832191f36196af2",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-podcasts"
+    },
+    "dlc/apple-tvplus": {
+      "sha256": "2d622a3150818bf0d2931130c05fec1cac0d3856ca6f7dcc78a27f59dc25ebd1",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-tvplus"
+    },
+    "dlc/apple-update": {
+      "sha256": "560f5749be86dde2b2eab0a9f273edce33752cdc599f10a12a378eba3f620563",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/apple-update"
+    },
+    "dlc/baidu": {
+      "sha256": "013199f456d620e9da5a77681a29f2be37168676633ae0030b074fe9a607b7be",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/baidu"
+    },
+    "dlc/bilibili": {
+      "sha256": "dbe560654836a368cf5c36ed3962f5fe983f07d0f160aa8ca7e48f63cbec527b",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/bilibili"
+    },
+    "dlc/bilibili-cdn": {
+      "sha256": "13f3606396902e6b405afb3c8741ef3a1b574845f366a9181645acb57e60565d",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/bilibili-cdn"
+    },
+    "dlc/bing": {
+      "sha256": "18a0806696219a4847342c9398853819cd1f85523ea43c6a127d5f6cbc0ef182",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/bing"
+    },
+    "dlc/cainiao": {
+      "sha256": "4d016fd68d6ce234fb78ab626ea8dc42019541cb1b2a4d29695967e91d65c09b",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/cainiao"
+    },
+    "dlc/deepseek": {
+      "sha256": "52822c92e87fadcfdc6711133f1270ee77ef030459603a46cf6fa80f75856530",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/deepseek"
+    },
+    "dlc/didi": {
+      "sha256": "86e1750aa2aac5905627557bdcba9550e23d7a4b492789a7e84e7764058a7b53",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/didi"
+    },
+    "dlc/dingtalk": {
+      "sha256": "3e067a02023add491519aa6d0d6714b74e073c01e6572de42e01cca69582da45",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/dingtalk"
+    },
+    "dlc/discord": {
+      "sha256": "6e57668fe3c87895036e1b35ce7110ea1872c41850e1e92258dc20517e3d6dc5",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/discord"
+    },
+    "dlc/disney": {
+      "sha256": "6b23c2d4b9a0cfa1939139ac2ba14295416153943c05d1869d691d3750f6777c",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/disney"
+    },
+    "dlc/docker": {
+      "sha256": "f1b27237e9b861d88aaf80399af5088781e177780ecc7b30dd7795fea404546e",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/docker"
+    },
+    "dlc/douban": {
+      "sha256": "ab4a0ef43ce805b9426af74c339f78f9298fe43b1edb82f1f30b520bda3c5a0c",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/douban"
+    },
+    "dlc/doubao": {
+      "sha256": "bab9cb2a638608c857314a1830e01f800e82015d9dae86ef2f938b796699a5bd",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/doubao"
+    },
+    "dlc/douyin": {
+      "sha256": "4cc0f40fdf3b30314ce1739e24dc83ed1fe1df4eed7d43a44466b77a3bbd75db",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/douyin"
+    },
+    "dlc/eleme": {
+      "sha256": "76d1bcd9b375a6314c3c187c19f601cd2397972f61ebc116d0ba652a75cf393c",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/eleme"
+    },
+    "dlc/facebook": {
+      "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/facebook"
+    },
+    "dlc/feishu": {
+      "sha256": "2af60550b0ee46ac2eae75b7bb9f2a5dbb3ff502dce2d24ba4db4c6e67bbaf85",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/feishu"
+    },
+    "dlc/github": {
+      "sha256": "549a8bf61fd4a673a59e0a0f8794e66e5228d6a8bc759c6f4888a287e728ccc2",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/github"
+    },
+    "dlc/github-copilot": {
+      "sha256": "bd8f1a7a846f1111710c31b13b45262f35220a00e8dfaf4c5830dc618ec51748",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/github-copilot"
+    },
+    "dlc/google": {
+      "sha256": "497172e508e65018c46cbd3071e5014da01f20881b12295eaeabbea7d88441f1",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/google"
+    },
+    "dlc/google-play": {
+      "sha256": "ea1a161c52a443b2c0a105f8a94bcfc86e5c8a267d483f34e53848b7310fc65e",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/google-play"
+    },
+    "dlc/google-scholar": {
+      "sha256": "76eb1c15c0b4fc479d7a88f4f5065ab9de61c7711e3660f2f4f6dc5ff267a31f",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/google-scholar"
+    },
+    "dlc/googlefcm": {
+      "sha256": "6611d2b58eda9737b00e14cebdebb52918709df1fc8b39b95a2966b55a1cfc7b",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/googlefcm"
+    },
+    "dlc/huawei": {
+      "sha256": "b1d2f15b4f0168996ed972009d9c83e5c8073b94d5bb5f1d3bbf97a2fecc03e8",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/huawei"
+    },
+    "dlc/icloud": {
+      "sha256": "047f75f85698b06fcf86167332bfb6cfe6ca2ef3c83f370ea33df28e23326774",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/icloud"
+    },
+    "dlc/icloudprivaterelay": {
+      "sha256": "a51faec6b5aac33682916abaf47df69f7429f016d5c74d8446a11c464e00c93c",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/icloudprivaterelay"
+    },
+    "dlc/instagram": {
+      "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/instagram"
+    },
+    "dlc/iqiyi": {
+      "sha256": "7257a089b5ef077a55733294da1d951420ac31c338a89cf3bb3a974494f2035e",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/iqiyi"
+    },
+    "dlc/itunes": {
+      "sha256": "7901260640fbe7852d15103dc5a979a444f396f5ee1a16ee43e2e7059bff737d",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/itunes"
+    },
+    "dlc/jd": {
+      "sha256": "03a48dfe95eb53ea210f3edf629b2f0f711c535177cc92f7fb4521b97e84aee3",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/jd"
+    },
+    "dlc/kuaishou": {
+      "sha256": "33d2787a5f4085abfa985abae6d756fb97c4811c01b5e762ac72321f7ac20577",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/kuaishou"
+    },
+    "dlc/meituan": {
+      "sha256": "83c6d9e67f918bd59080eaa0d8670dbf7009f38f00b5919131e1c473d6385b8f",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/meituan"
+    },
+    "dlc/microsoft": {
+      "sha256": "5217808a3d2b8076a3a7bfdd229ea8796918c089af6abe49c12d1de20cf12578",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/microsoft"
+    },
+    "dlc/microsoft-pki": {
+      "sha256": "d413d7bbd9c04de796950a3e044930be58bcbd614ae1173edec77a9c06f592e2",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/microsoft-pki"
+    },
+    "dlc/msn": {
+      "sha256": "45f5e8598a18c28ce2c2575b087d73ae717c24f5f5637ab160aa06a967b6fe30",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/msn"
+    },
+    "dlc/netease": {
+      "sha256": "154749a330243f7fcc62d5f8b2fc25da4f9d7f3fe039def883d28e329f599df7",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/netease"
+    },
+    "dlc/netflix": {
+      "sha256": "fbcf90283b3c3482e2178d450793219f9592ea60b2dfa3d16a7a9d40074aa284",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/netflix"
+    },
+    "dlc/onedrive": {
+      "sha256": "373014cf0257b6cd16580226da0c92c76b996257ad1b0b98949694d94f0bfa96",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/onedrive"
+    },
+    "dlc/ookla-speedtest": {
+      "sha256": "7afce58fcf2355bd6031e8c8075eb70a95cc34914cdfee37b242de1d6469b5e9",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/ookla-speedtest"
+    },
+    "dlc/paypal": {
+      "sha256": "bbfc57665bca20cb1f841f7fe3245ab723b2cc10cfb821a9a2da9ec66eeb4040",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/paypal"
+    },
+    "dlc/pikpak": {
+      "sha256": "0e5f365058c388f83973fe03cd32796ff136aeefa27cf9ec6b8ccf21b7892721",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/pikpak"
+    },
+    "dlc/pinduoduo": {
+      "sha256": "34a408854534aecbe62286522b70be5cc6f630bfbaa7023890a2ab2c89f275df",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/pinduoduo"
+    },
+    "dlc/qcloud": {
+      "sha256": "28230bd7a1cd8553363a4390d82fbae33644262e878dba30a8874c53cbe046f5",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/qcloud"
+    },
+    "dlc/reddit": {
+      "sha256": "985f6ce22258dbfc8813ec7441ecaadd2e72b15c35750e234aa1b3c71cd250cc",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/reddit"
+    },
+    "dlc/riot": {
+      "sha256": "0ee6153e75ad2fb90a4f58bec4c9a82ccd80110ed4a86cd242fcc437fb9022da",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/riot"
+    },
+    "dlc/sina": {
+      "sha256": "fbed35750f9254d4be8a580d27a0027be90fa131459523ce220635e638f9971f",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/sina"
+    },
+    "dlc/spotify": {
+      "sha256": "02c79e71b22805e1dafa156c9370760bd7e6295af30eaf1c9004a1be2b35065b",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/spotify"
+    },
+    "dlc/steam": {
+      "sha256": "47b8154be0745a2411d8e0fe981677e874995cc30d195ba36cc7d84237f5d743",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/steam"
+    },
+    "dlc/telegram": {
+      "sha256": "a6b666786b168ceb6135b13352adb54dba133bb73fb063e9ebc571887deff131",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/telegram"
+    },
+    "dlc/tencent": {
+      "sha256": "ced1c622b5070b615e23155dc244a6ecfdf32a99360932c5ca0524be1879f0f4",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/tencent"
+    },
+    "dlc/tencent-tme": {
+      "sha256": "171b2d11edf43722426ffbfcaefba339a63a48a46a50f12a949c5bef924c59ab",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/tencent-tme"
+    },
+    "dlc/tesla": {
+      "sha256": "5bd656d62c1642dea0c96597499d53448cf6e749c001d1bc84c7773ddccba158",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/tesla"
+    },
+    "dlc/threads": {
+      "sha256": "89e3c90ee1900445f0a0acab799d399d9999e39fefd9239b61efb4ac128f7851",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/threads"
+    },
+    "dlc/tiktok": {
+      "sha256": "79786b1f5992e57fa73695805e1994cec4cd91a4b8ca277318079e813a4a6396",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/tiktok"
+    },
+    "dlc/twitter": {
+      "sha256": "410757d79d8f94d0c7f5e4d0fa16d100dad13d15d5519cb218c147c0794545cf",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/twitter"
+    },
+    "dlc/unionpay": {
+      "sha256": "f1468dfb700b0f497296749cb1e37320a8b55708f174b1e74282435cc7df36bb",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/unionpay"
+    },
+    "dlc/whatsapp": {
+      "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/whatsapp"
+    },
+    "dlc/wise": {
+      "sha256": "54282167db7a892eac8447d905a62d7c3ba557e2bcbc5fc6823c7242f85e78f0",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/wise"
+    },
+    "dlc/xiaohongshu": {
+      "sha256": "c02829a3660e6ddcc24e53a86b33735accf42613d493757564b59d217a06065d",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/xiaohongshu"
+    },
+    "dlc/xiaomi": {
+      "sha256": "68b5c8df9d9e665c14f0cfb663a2ee5eafcd46d92d11cb6741de556ed99a09f8",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/xiaomi"
+    },
+    "dlc/youku": {
+      "sha256": "d8b151ffeea153d2d17996052a764e26770241c4af3436d258c45a0b3585dcf6",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/youku"
+    },
+    "dlc/youtube": {
+      "sha256": "1d0e1190be89cee0ce910227e673ec9018244af13b91c255fa1d920579b47427",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/youtube"
+    },
+    "dlc/zhihu": {
+      "sha256": "7de07a5e03879a8a42cf89ff08f4fbd2f1bc6d57ba05d300c391949a25a4b13a",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/zhihu"
+    },
+    "global": {
+      "sha256": "ba3df15fa8461b36c213a858d9c62620814fdef64466b98ad4da11883e22d8b1",
+      "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/global.list"
+    },
+    "google-ai": {
+      "sha256": "d7cf142d73712a1d7ffa869e2074415eaaeba4d6e70f0cd7ea04090b51d7a4b5",
+      "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/google-ai.list"
+    },
+    "openai": {
+      "sha256": "2a3ec44faabefd9e62d9f9b3b248da4944edaa25617bf3c15f7446b6e646e2e4",
+      "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/openai.list"
+    },
+    "proxy": {
+      "sha256": "a0466fe0760c217f23b0d95c451368aa901a0815882c1cfa1308d15ec02d5502",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/da2ff54e8a38f9f4895148688274f0ae404e1642/ruleset/proxy.txt"
+    },
+    "telegramcidr": {
+      "sha256": "0d7d5252552d4dfd75c5b76bab4bfdb3313c1946611e22039d06008c7ef3c678",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/da2ff54e8a38f9f4895148688274f0ae404e1642/ruleset/telegramcidr.txt"
+    }
+  },
+  "pins": {
+    "ai": "a4657916e5260c144eb2053ea74d5c91e9511c04",
+    "base": "da2ff54e8a38f9f4895148688274f0ae404e1642",
+    "dlc": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
+    "syn": "6ac6750a147d183cfe259d1d14b0645f67150156"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "AliPay": {
+    "direct": 19,
+    "geo-or-final": 1,
+    "hosts": 20
+  },
+  "Alibaba": {
+    "direct": 814,
+    "geo-or-final": 535,
+    "hosts": 1356,
+    "policy": 7
+  },
+  "Apns": {
+    "direct": 1,
+    "hosts": 3,
+    "policy": 2
+  },
+  "AppStore": {
+    "direct": 2,
+    "hosts": 2
+  },
+  "Apple": {
+    "direct": 67,
+    "geo-or-final": 136,
+    "hosts": 1558,
+    "policy": 1355
+  },
+  "AppleIntelligence": {
+    "hosts": 6,
+    "policy": 6
+  },
+  "AppleNews": {
+    "hosts": 2,
+    "policy": 2
+  },
+  "AppleTV": {
+    "hosts": 8,
+    "policy": 8
+  },
+  "Baidu": {
+    "direct": 266,
+    "geo-or-final": 24,
+    "hosts": 290
+  },
+  "BiliBili": {
+    "direct": 110,
+    "geo-or-final": 7,
+    "hosts": 120,
+    "policy": 3
+  },
+  "DiDi": {
+    "direct": 23,
+    "geo-or-final": 3,
+    "hosts": 26
+  },
+  "DingTalk": {
+    "direct": 14,
+    "hosts": 14
+  },
+  "Discord": {
+    "hosts": 29,
+    "policy": 29
+  },
+  "Disney": {
+    "geo-or-final": 10,
+    "hosts": 234,
+    "policy": 224
+  },
+  "DouBan": {
+    "direct": 3,
+    "hosts": 3
+  },
+  "DouYin": {
+    "direct": 78,
+    "hosts": 78
+  },
+  "Facebook": {
+    "geo-or-final": 3,
+    "hosts": 548,
+    "policy": 545
+  },
+  "Feishu": {
+    "direct": 43,
+    "hosts": 43
+  },
+  "GitHub": {
+    "direct": 1,
+    "geo-or-final": 1,
+    "hosts": 64,
+    "policy": 62
+  },
+  "Google": {
+    "direct": 6,
+    "geo-or-final": 6,
+    "hosts": 870,
+    "policy": 858
+  },
+  "Googlecn": {
+    "direct": 4,
+    "hosts": 48,
+    "policy": 44
+  },
+  "Huawei": {
+    "direct": 350,
+    "geo-or-final": 9,
+    "hosts": 359
+  },
+  "Instagram": {
+    "geo-or-final": 1,
+    "hosts": 73,
+    "policy": 72
+  },
+  "JingDong": {
+    "direct": 244,
+    "geo-or-final": 3,
+    "hosts": 247
+  },
+  "KuaiShou": {
+    "direct": 196,
+    "geo-or-final": 493,
+    "hosts": 689
+  },
+  "MeiTuan": {
+    "direct": 19,
+    "hosts": 19
+  },
+  "Microsoft": {
+    "direct": 149,
+    "geo-or-final": 96,
+    "hosts": 754,
+    "policy": 509
+  },
+  "NetEase": {
+    "direct": 102,
+    "geo-or-final": 36,
+    "hosts": 138
+  },
+  "NetEaseMusic": {
+    "direct": 9,
+    "geo-or-final": 1,
+    "hosts": 10
+  },
+  "Netflix": {
+    "geo-or-final": 5,
+    "hosts": 32,
+    "policy": 27
+  },
+  "OneDrive": {
+    "hosts": 19,
+    "policy": 19
+  },
+  "PayPal": {
+    "direct": 12,
+    "geo-or-final": 1,
+    "hosts": 246,
+    "policy": 233
+  },
+  "Pinduoduo": {
+    "direct": 7,
+    "hosts": 7
+  },
+  "Reddit": {
+    "hosts": 15,
+    "policy": 15
+  },
+  "Sina": {
+    "direct": 90,
+    "geo-or-final": 17,
+    "hosts": 109,
+    "policy": 2
+  },
+  "Spotify": {
+    "geo-or-final": 4,
+    "hosts": 29,
+    "policy": 25
+  },
+  "Steam": {
+    "direct": 17,
+    "geo-or-final": 2,
+    "hosts": 66,
+    "policy": 47
+  },
+  "Telegram": {
+    "geo-or-final": 4,
+    "hosts": 30,
+    "policy": 26
+  },
+  "TencentVideo": {
+    "direct": 19,
+    "hosts": 19
+  },
+  "TestFlight": {
+    "hosts": 2,
+    "policy": 2
+  },
+  "Threads": {
+    "hosts": 2,
+    "policy": 2
+  },
+  "TikTok": {
+    "direct": 3,
+    "geo-or-final": 9,
+    "hosts": 59,
+    "policy": 47
+  },
+  "Twitter": {
+    "geo-or-final": 2,
+    "hosts": 30,
+    "policy": 28
+  },
+  "WeChat": {
+    "direct": 30,
+    "hosts": 30
+  },
+  "Whatsapp": {
+    "geo-or-final": 1,
+    "hosts": 14,
+    "policy": 13
+  },
+  "Wise": {
+    "hosts": 2,
+    "policy": 2
+  },
+  "XiaoHongShu": {
+    "direct": 12,
+    "geo-or-final": 1,
+    "hosts": 13
+  },
+  "XiaoMi": {
+    "direct": 141,
+    "geo-or-final": 14,
+    "hosts": 155
+  },
+  "YouTube": {
+    "hosts": 180,
+    "policy": 180
+  },
+  "Youku": {
+    "direct": 30,
+    "geo-or-final": 8,
+    "hosts": 38
+  },
+  "Zhihu": {
+    "direct": 4,
+    "hosts": 4
+  }
+}
