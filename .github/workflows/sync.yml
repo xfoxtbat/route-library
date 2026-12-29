@@ -1,0 +1,42 @@
+name: Sync rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 23 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: publish-rules
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: release
+          path: previous
+          fetch-depth: 1
+      - name: Build and test
+        run: |
+          python3 build.py
+          python3 verify.py
+          cat report.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish validated files
+        run: |
+          cp -R surge mihomo audit examples licenses previous/
+          cp README.md LICENSE CATALOG.md sources.lock.json report.json mapping.json cases.txt build.py fetch.py policy.py sources.py verify.py previous/
+          cd previous
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add surge mihomo audit examples licenses README.md LICENSE CATALOG.md sources.lock.json report.json mapping.json cases.txt build.py fetch.py policy.py sources.py verify.py
+          git status --short
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh validated rules $(date -u +%F)"
+            git push origin HEAD:release
+          fi
