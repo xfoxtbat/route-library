@@ -1,5 +1,5 @@
 {
-  "cases": 188,
+  "cases": 232,
   "counts": {
     "Apple": 1054,
     "AppleAI": 12,
@@ -8,7 +8,7 @@
     "AppleTV": 8,
     "China": 108094,
     "ChinaAI": 337,
-    "ChinaApps": 1447,
+    "ChinaApps": 1450,
     "ChinaMedia": 318,
     "Claude": 20,
     "Copilot": 19,
@@ -20,11 +20,13 @@
     "GitHub": 56,
     "Global": 26833,
     "Google": 726,
-    "GoogleCN": 10,
+    "GoogleCN": 11,
+    "GooglePriority": 1,
     "Local": 3,
     "Meta": 484,
     "Microsoft": 314,
     "MicrosoftLocal": 3,
+    "MicrosoftPriority": 3,
     "Netflix": 24,
     "OneDrive": 11,
     "OpenAI": 20,
@@ -48,11 +50,20 @@
     "YouTube": 193
   },
   "overlap": 105,
-  "sets": 45,
+  "sets": 47,
   "skipped": {
+    "comparison:DOMAIN-KEYWORD": 272,
+    "comparison:DOMAIN-WILDCARD": 20,
+    "comparison:IP-ASN": 2,
+    "comparison:IP-CIDR": 1350,
+    "comparison:IP-CIDR6": 113,
+    "comparison:OR": 1,
+    "comparison:PROCESS-NAME": 44,
+    "comparison:URL-REGEX": 7,
+    "comparison:USER-AGENT": 53,
     "include": 80,
     "regexp": 7,
     "shared-cdn": 6
   },
-  "total": 140879
+  "total": 140887
 }

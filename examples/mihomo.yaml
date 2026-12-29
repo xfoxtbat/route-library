@@ -160,6 +160,14 @@
       "type": "http",
       "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/GoogleCN.yaml"
     },
+    "GooglePriority": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/GooglePriority.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/GooglePriority.yaml"
+    },
     "Local": {
       "behavior": "classical",
       "format": "yaml",
@@ -191,6 +199,14 @@
       "path": "./route-library/MicrosoftLocal.yaml",
       "type": "http",
       "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/MicrosoftLocal.yaml"
+    },
+    "MicrosoftPriority": {
+      "behavior": "classical",
+      "format": "yaml",
+      "interval": 86400,
+      "path": "./route-library/MicrosoftPriority.yaml",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/MicrosoftPriority.yaml"
     },
     "Netflix": {
       "behavior": "classical",
@@ -381,6 +397,7 @@
     "RULE-SET,OtherAI,OtherAI",
     "RULE-SET,Telegram,Chat",
     "RULE-SET,YouTube,Video",
+    "RULE-SET,GooglePriority,Search",
     "RULE-SET,GoogleCN,DIRECT",
     "RULE-SET,Discord,Community",
     "RULE-SET,Google,Search",
@@ -394,6 +411,7 @@
     "RULE-SET,GitHub,Code",
     "RULE-SET,Docker,Containers",
     "RULE-SET,OneDrive,Drive",
+    "RULE-SET,MicrosoftPriority,Office",
     "RULE-SET,MicrosoftLocal,DIRECT",
     "RULE-SET,Steam,Games",
     "RULE-SET,Microsoft,Office",

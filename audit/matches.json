@@ -51,6 +51,10 @@
     "ChinaMedia",
     "China"
   ],
+  "api.biliintl.com": [
+    "Overseas",
+    "China"
+  ],
   "api.cloudflare.com": [
     "Global"
   ],
@@ -58,6 +62,10 @@
   "api.deepseek.com": [
     "ChinaAI",
     "China"
+  ],
+  "api.github.com": [
+    "GitHub",
+    "Global"
   ],
   "api.githubcopilot.com": [
     "Copilot",
@@ -78,6 +86,12 @@
   "api.smoot.apple.com": [
     "AppleLocal",
     "Apple",
+    "Global"
+  ],
+  "api.teams.microsoft.com": [
+    "MicrosoftPriority",
+    "MicrosoftLocal",
+    "Microsoft",
     "Global"
   ],
   "api.telegram.org": [
@@ -139,9 +153,19 @@
     "Overseas",
     "Global"
   ],
+  "ccmdl.adobe.com": [
+    "Global"
+  ],
+  "ccmdls.adobe.com": [
+    "China",
+    "Global"
+  ],
   "cdn.oaistatic.com": [
     "OpenAI",
     "Global"
+  ],
+  "challenges.cloudflare-cn.com": [
+    "China"
   ],
   "challenges.cloudflare.com": [
     "Global"
@@ -151,12 +175,31 @@
     "Global"
   ],
   "chatgpt.com.example.org": [],
+  "child.graph.microsoft.com": [
+    "MicrosoftLocal",
+    "Microsoft",
+    "Global"
+  ],
+  "child.scholar.google.cn": [
+    "GoogleCN",
+    "China",
+    "Global"
+  ],
+  "child.services.googleapis.cn": [
+    "Google",
+    "China",
+    "Global"
+  ],
   "claude.ai": [
     "Claude",
     "Global"
   ],
   "claude.com": [
     "Claude",
+    "Global"
+  ],
+  "cloud.microsoft": [
+    "MicrosoftPriority",
     "Global"
   ],
   "cloud.tencent.com": [
@@ -171,6 +214,12 @@
   "copilot-proxy.githubusercontent.com": [
     "Copilot",
     "GitHub",
+    "Global"
+  ],
+  "copilot.cloud.microsoft": [
+    "Copilot",
+    "MicrosoftPriority",
+    "Microsoft",
     "Global"
   ],
   "copilot.microsoft.com": [
@@ -188,6 +237,7 @@
     "OtherAI",
     "Global"
   ],
+  "d2908q01vomqb2.cloudfront.net": [],
   "discord-attachments-uploads-prd.storage.googleapis.com": [
     "Discord",
     "Google",
@@ -195,6 +245,13 @@
   ],
   "discord.com": [
     "Discord",
+    "Global"
+  ],
+  "dl.delivery.mp.microsoft.com": [
+    "ChinaApps",
+    "MicrosoftLocal",
+    "Microsoft",
+    "China",
     "Global"
   ],
   "dl.google.com": [
@@ -210,6 +267,7 @@
     "Docker",
     "Global"
   ],
+  "dualstack.nonssl.global.fastly.net": [],
   "emby.media": [
     "Emby"
   ],
@@ -238,14 +296,28 @@
     "Google",
     "Global"
   ],
+  "ggpht.cn": [
+    "YouTube",
+    "China"
+  ],
   "ghcr.io": [
     "GitHub",
     "Global"
+  ],
+  "github-cloud.s3.amazonaws.com": [
+    "GitHub"
   ],
   "github.com": [
     "GitHub",
     "Global"
   ],
+  "graph.microsoft.com": [
+    "MicrosoftPriority",
+    "MicrosoftLocal",
+    "Microsoft",
+    "Global"
+  ],
+  "graph.microsoft.com.example.org": [],
   "grok.com": [
     "OtherAI",
     "Global"
@@ -267,6 +339,9 @@
   ],
   "hcaptcha.com": [
     "Global"
+  ],
+  "hellogithub.com": [
+    "China"
   ],
   "hklong.weixin.qq.com": [
     "WeChat",
@@ -308,6 +383,11 @@
     "ChinaAI",
     "China"
   ],
+  "leagueoflegends.cn": [
+    "ChinaApps",
+    "Riot",
+    "China"
+  ],
   "lens.google.com": [
     "Gemini",
     "Google",
@@ -323,6 +403,16 @@
   ],
   "login.microsoftonline.com": [
     "Microsoft",
+    "Global"
+  ],
+  "lpl.com.cn": [
+    "ChinaApps",
+    "Riot",
+    "China"
+  ],
+  "mail.google.cn": [
+    "GoogleCN",
+    "China",
     "Global"
   ],
   "mask.icloud.com": [
@@ -349,6 +439,11 @@
   ],
   "mypikpak.com": [
     "PikPak",
+    "Global"
+  ],
+  "myteams.microsoft.com": [
+    "MicrosoftLocal",
+    "Microsoft",
     "Global"
   ],
   "news-client-search.apple.com": [
@@ -390,6 +485,9 @@
   "printer.local": [
     "Local"
   ],
+  "public-test.akamaized.net": [],
+  "public-test.azureedge.net": [],
+  "public-test.azurewebsites.net": [],
   "qwen.ai": [
     "ChinaAI",
     "China"
@@ -407,19 +505,57 @@
     "GitHub",
     "Global"
   ],
+  "reddit.map.fastly.net": [
+    "Reddit"
+  ],
   "registry-1.docker.io": [
     "Docker",
+    "Global"
+  ],
+  "release-assets.githubusercontent.com": [
+    "GitHub",
     "Global"
   ],
   "render.alipay.com": [
     "ChinaApps",
     "China"
   ],
+  "res-1.cdn.office.net": [
+    "Microsoft",
+    "Global"
+  ],
+  "res-2.cdn.office.net": [
+    "Microsoft",
+    "Global"
+  ],
+  "res-h3.public.cdn.office.net": [
+    "Microsoft",
+    "Global"
+  ],
+  "res.cdn.office.net": [
+    "Microsoft",
+    "Global"
+  ],
   "riotgames.com": [
     "Riot",
     "Global"
   ],
+  "s3.us-east-1.amazonaws.com": [],
+  "scholar.google.cn": [
+    "GooglePriority",
+    "GoogleCN",
+    "Google",
+    "China",
+    "Global"
+  ],
+  "scholar.google.cn.example.org": [],
   "sentry.io": [
+    "Global"
+  ],
+  "services.googleapis.cn": [
+    "GoogleCN",
+    "Google",
+    "China",
     "Global"
   ],
   "servicewechat.com": [
@@ -429,6 +565,11 @@
   ],
   "sf16-website-login.neutral.ttwstatic.com.example.ibyteimg.com": [
     "TikTok"
+  ],
+  "shanghaidisneyresort.com": [
+    "ChinaApps",
+    "Disney",
+    "China"
   ],
   "short.weixin.qq.com": [
     "WeChat",
@@ -479,6 +620,16 @@
     "Telegram",
     "Global"
   ],
+  "teams.cloud.microsoft": [
+    "MicrosoftPriority",
+    "Global"
+  ],
+  "teams.microsoft.com": [
+    "MicrosoftPriority",
+    "MicrosoftLocal",
+    "Microsoft",
+    "Global"
+  ],
   "testflight.apple.com": [
     "TestFlight",
     "Apple",
@@ -495,6 +646,9 @@
   "tiktokcdn.com": [
     "TikTok",
     "Global"
+  ],
+  "tiktoknewaccount.com": [
+    "China"
   ],
   "tiktokrow-cdn.com": [
     "TikTok",
@@ -652,6 +806,16 @@
     "ChinaMedia",
     "China"
   ],
+  "www.leagueoflegends.cn": [
+    "ChinaApps",
+    "Riot",
+    "China"
+  ],
+  "www.lpl.com.cn": [
+    "ChinaApps",
+    "Riot",
+    "China"
+  ],
   "www.meituan.com": [
     "ChinaApps",
     "China"
@@ -687,6 +851,11 @@
   "www.reddit.com": [
     "Reddit",
     "Global"
+  ],
+  "www.shanghaidisneyresort.com": [
+    "ChinaApps",
+    "Disney",
+    "China"
   ],
   "www.speedtest.net": [
     "Speedtest"
@@ -741,6 +910,10 @@
   "youtu.be": [
     "YouTube",
     "Global"
+  ],
+  "yt3.ggpht.cn": [
+    "YouTube",
+    "China"
   ],
   "yuanbao.tencent.com": [
     "ChinaAI",

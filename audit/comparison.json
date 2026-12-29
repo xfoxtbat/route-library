@@ -62,9 +62,10 @@
     "policy": 29
   },
   "Disney": {
+    "direct": 1,
     "geo-or-final": 10,
     "hosts": 234,
-    "policy": 224
+    "policy": 223
   },
   "DouBan": {
     "direct": 3,

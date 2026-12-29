@@ -1,0 +1,144 @@
+{
+  "changes": {
+    "*.cloud.microsoft": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "MicrosoftPriority",
+        "Office"
+      ]
+    ],
+    "*.leagueoflegends.cn": [
+      [
+        "Riot",
+        "RiotGames"
+      ],
+      [
+        "ChinaApps",
+        "DIRECT"
+      ]
+    ],
+    "*.lpl.com.cn": [
+      [
+        "Riot",
+        "RiotGames"
+      ],
+      [
+        "ChinaApps",
+        "DIRECT"
+      ]
+    ],
+    "*.shanghaidisneyresort.com": [
+      [
+        "Disney",
+        "DisneyVideo"
+      ],
+      [
+        "ChinaApps",
+        "DIRECT"
+      ]
+    ],
+    "*.teams.microsoft.com": [
+      [
+        "MicrosoftLocal",
+        "DIRECT"
+      ],
+      [
+        "MicrosoftPriority",
+        "Office"
+      ]
+    ],
+    "cloud.microsoft": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "MicrosoftPriority",
+        "Office"
+      ]
+    ],
+    "graph.microsoft.com": [
+      [
+        "MicrosoftLocal",
+        "DIRECT"
+      ],
+      [
+        "MicrosoftPriority",
+        "Office"
+      ]
+    ],
+    "leagueoflegends.cn": [
+      [
+        "Riot",
+        "RiotGames"
+      ],
+      [
+        "ChinaApps",
+        "DIRECT"
+      ]
+    ],
+    "lpl.com.cn": [
+      [
+        "Riot",
+        "RiotGames"
+      ],
+      [
+        "ChinaApps",
+        "DIRECT"
+      ]
+    ],
+    "scholar.google.cn": [
+      [
+        "GoogleCN",
+        "DIRECT"
+      ],
+      [
+        "GooglePriority",
+        "Search"
+      ]
+    ],
+    "services.googleapis.cn": [
+      [
+        "Google",
+        "Search"
+      ],
+      [
+        "GoogleCN",
+        "DIRECT"
+      ]
+    ],
+    "shanghaidisneyresort.com": [
+      [
+        "Disney",
+        "DisneyVideo"
+      ],
+      [
+        "ChinaApps",
+        "DIRECT"
+      ]
+    ],
+    "teams.microsoft.com": [
+      [
+        "MicrosoftLocal",
+        "DIRECT"
+      ],
+      [
+        "MicrosoftPriority",
+        "Office"
+      ]
+    ]
+  },
+  "checkedBases": 136548,
+  "cidrAdded": [],
+  "cidrRemoved": [],
+  "counts": {
+    "multi": 6027,
+    "multiGroup": 5871
+  },
+  "mixedCount": 285,
+  "newBases": 136548,
+  "oldBases": 136545
+}
