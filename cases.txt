@@ -1,0 +1,54 @@
+# First matching library group. ! prohibits the listed groups at every rank.
+Local printer.local home.arpa localhost
+WeChat hklong.weixin.qq.com short.weixin.qq.com weixin.qq.com mp.weixin.qq.com wx.qq.com support.weixin.qq.com servicewechat.com pay.weixin.qq.com wechatos.net wx.gtimg.com weixinbridge.com apd-pcdnwxlogin.teg.tencent-cloud.net wup.imtt.qq.com
+ChinaAI api.deepseek.com www.doubao.com kimi.com kimi.ai api.moonshot.cn qwen.ai qwen.com bigmodel.cn yuanbao.tencent.com
+ChinaMedia www.bilibili.com api.bilibili.com b23.tv www.xiaohongshu.com sns-webpic-qc.xhscdn.com www.douyin.com v.douyin.com aweme.snssdk.com www.kuaishou.com weibo.com music.163.com www.zhihu.com www.iqiyi.com v.youku.com
+ChinaApps v.qq.com www.baidu.com www.taobao.com www.tmall.com api.m.jd.com img10.360buyimg.com mobile.yangkeduo.com www.pinduoduo.com render.alipay.com www.meituan.com www.amap.com www.feishu.cn www.dingtalk.com www.mi.com www.huawei.com www.12306.cn dl.steam.clngaa.com
+China www.gov.cn foo.edu.cn
+AppleLocal iosapps.itunes.apple.com apps.apple.com itunes.apple.com a1.mzstatic.com guzzoni.apple.com api.smoot.apple.com courier.push.apple.com
+TestFlight testflight.apple.com beta.apple.com
+AppleAI apple-relay.apple.com apple-relay.cloudflare.com gspe1-ssl.ls.apple.com mask.icloud.com api-siri-prod.apple.com
+AppleTV tv.apple.com uts-api.itunes.apple.com
+AppleNews news-client-search.apple.com
+Apple www.apple.com www.icloud.com
+OpenAI chatgpt.com api.openai.com auth.openai.com cdn.oaistatic.com files.oaiusercontent.com sora.com
+Claude claude.ai api.anthropic.com claude.com
+Gemini gemini.google.com aistudio.google.com generativelanguage.googleapis.com notebooklm.google.com lens.google.com cloudcode-pa.googleapis.com
+Copilot copilot.microsoft.com api.githubcopilot.com copilot-proxy.githubusercontent.com
+OtherAI grok.x.com grok.com x.ai meta.ai www.perplexity.ai openrouter.ai cursor.com
+Telegram t.me web.telegram.org api.telegram.org
+TelegramIP 149.154.167.50 91.108.4.5 2001:b28:f23c::1
+!TelegramIP 91.108.0.1 8.8.8.8 2001:4860:4860::8888
+YouTube www.youtube.com youtu.be r1.googlevideo.com i.ytimg.com
+GoogleCN fonts.gstatic.com dl.google.com
+Google www.google.com pay.google.com apis.google.com storage.googleapis.com accounts.google.com
+TikTok www.tiktok.com tiktokrow-cdn.com tik-tokapi.com tiktokcdn.com
+Netflix www.netflix.com nflxvideo.net
+Disney www.disneyplus.com
+Spotify open.spotify.com
+X x.com twitter.com t.co
+Meta www.instagram.com www.facebook.com threads.net whatsapp.com
+Discord discord.com discord-attachments-uploads-prd.storage.googleapis.com
+Reddit www.reddit.com
+GitHub github.com raw.githubusercontent.com ghcr.io
+Docker registry-1.docker.io docker.com
+OneDrive onedrive.live.com storage.live.com 1drv.ms
+MicrosoftLocal www.microsoft.com login.microsoft.com
+Microsoft login.microsoftonline.com www.bing.com
+Steam store.steampowered.com steamcloudsweden.blob.core.windows.net
+PayPal www.paypal.com
+Wise wise.com
+Speedtest www.speedtest.net
+Tesla www.tesla.com
+Riot riotgames.com
+Emby emby.media
+PikPak mypikpak.com
+Overseas bilibili.tv www.hoyoverse.com
+Global www.nodeseek.com api.cloudflare.com
+!OpenAI,Claude,Gemini,Copilot,OtherAI challenges.cloudflare.com js.stripe.com sentry.io api.datadoghq.com hcaptcha.com intercom.io fooopenai.com chatgpt.com.example.org
+!WeChat,ChinaApps,ChinaMedia wx.qq.com.example.org faketaobao.com evilbilibili.com
+!Google,Global,China random-bucket.amazonaws.com unassigned.example.org
+AppleLocal www.apple.com.cn apple.cn www.icloud.com.cn
+AppleLocal swcdn.apple.com appldnld.apple.com updates.cdn-apple.com
+TikTok api16-normal-c-useast1a.byteoversea.com sf16-website-login.neutral.ttwstatic.com.example.ibyteimg.com
+ChinaApps aliyun.com cloud.tencent.com
