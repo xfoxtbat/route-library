@@ -40,6 +40,16 @@ python3 build.py --match gemini.google.com www.youtube.com
 
 [统计](https://github.com/xfoxtbat/route-library/blob/release/report.json) 中总量按组相加，组间可重叠。[命中细节](https://github.com/xfoxtbat/route-library/blob/release/audit/matches.json) 与[两张大表的交集](https://github.com/xfoxtbat/route-library/blob/release/audit/overlap.json) 可追溯首选。[交叉检查](https://github.com/xfoxtbat/route-library/blob/release/audit/comparison.json) 仅用第三方列表中带点的精确域名或后缀本身作为样本。`direct` 代表明确直连，`policy` 代表交给策略组，`geo-or-final` 代表仍需 IP 判断或兜底。域名数不代表请求比例。
 
+## 优先规则与升级
+
+从 `b22226c` 升级时，请按新版示例补入下列两张表。手动运行 Sync rules 时勾选 `locked` 可沿用上次发布的上游版本，只更新分类逻辑。定时构建继续获取最新上游。旧配置若只更新原有列表，无法获得两个新增的优先表。`GoogleCN` 和 `ChinaApps` 自身也有增量，跟踪动态版本的订阅者需检查其顺序。
+
+- `GooglePriority` 放在 `GoogleCN` 之前，和 `Google` 共用 Search，精确处理 Scholar。`GoogleCN` 增加精确的 `services.googleapis.cn`。
+- `MicrosoftPriority` 放在 `MicrosoftLocal` 之前、Copilot 和 OneDrive 之后，和 Microsoft 共用 Office。Teams、cloud.microsoft 用后缀，Graph 用精确匹配。登录基线不变。
+- `ChinaApps` 补上海迪士尼、国服英雄联盟及 LPL 后缀。若采用自有组名，按 `mapping.json` 和 `examples` 的顺序对应。客户端模块及已有精确例外优先核查。
+
+`NONE` 要求所有域名表无命中。`python3 review.py` 使用 `previous/` 的既有发布副本比较首项，生成 `audit/first-changes.json` 和 `audit/mixed.json`。`*.` 在此表示去掉精确匹配后的默认子域行为，更具体的子域仍可覆盖。已知变化按前后组和策略成对列在 `reviewed.json`。新覆盖仅记录，原有分类变更或丢失、Telegram 网段变化及明显缩减须复核。网段有意调整时先单独更新网段校验逻辑并评审。只读 PR 工作流锁定上次发布的来源，定时同步工作流按最新来源检查。上线前应重新核对当前发布分支。
+
 ## 数据与许可
 
 本项目代码和整理后的规则按 [GPL-3.0](LICENSE) 分发，保留以下各来源声明。输出经过筛选、重排、去重和格式转换。修改日期见对应发布提交。建议连同源码、来源锁和许可文件一起保存。
