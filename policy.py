@@ -70,3 +70,15 @@ for n,p,f,e in [('Speedtest','Speed','ookla-speedtest',''),('Tesla','DIRECT','te
     group(n,p,f,e)
 for n in ['China','Global','TelegramIP']:
     plan.move_to_end(n)
+
+# New providers reuse existing policy names. Leave legacy providers usable.
+plan['ChinaApps'][2].extend('shanghaidisneyresort.com leagueoflegends.cn lpl.com.cn'.split())
+plan['GoogleCN'][2].append('=services.googleapis.cn')
+for priority, before, parent, patterns in [
+    ('GooglePriority', 'GoogleCN', 'Google', '=scholar.google.cn'),
+    ('MicrosoftPriority', 'MicrosoftLocal', 'Microsoft', 'teams.microsoft.com =graph.microsoft.com cloud.microsoft'),
+]:
+    group(priority, plan[parent][0], extra=patterns)
+    order = list(plan)[:-1]
+    order.insert(order.index(before), priority)
+    plan = OrderedDict((key, plan[key]) for key in order)

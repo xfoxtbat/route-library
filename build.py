@@ -10,10 +10,12 @@ root='https://raw.githubusercontent.com/xfoxtbat/route-library/release'
 def require(ok,msg):
     if not ok: raise ValueError(msg)
 
+SHARED = frozenset('cloudfront.net akamaized.net amazonaws.com azureedge.net azurewebsites.net fastly.net'.split())
+
 def host(s):
     s=s.lower()
     require(1<=len(s)<=253 and all(re.fullmatch(r'[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?',p) for p in s.split('.')),s)
-    require(s not in 'com net org edu gov co.uk com.cn cloudfront.net akamaized.net amazonaws.com azureedge.net azurewebsites.net'.split(),s)
+    require(s not in SHARED and s not in 'com net org edu gov co.uk com.cn'.split(),s)
     return s
 
 def domain(s):
@@ -69,7 +71,7 @@ def collect(pins,inputs,meta):
     for n,source in [('China','direct'),('Global','proxy')]:
         for r in raw(inputs[source][0]):
             require(len(r)==2 and r[0] in ('DOMAIN','DOMAIN-SUFFIX'),r)
-            if r[1] in ('cloudfront.net','akamaized.net','amazonaws.com','azureedge.net','azurewebsites.net','fastly.net'):
+            if r[1].lower() in SHARED:
                 skipped['shared-cdn']+=1
                 continue
             rules[n].add((r[0],host(r[1])))
@@ -77,6 +79,10 @@ def collect(pins,inputs,meta):
         ip=ipaddress.ip_network(v)
         require(ip.is_global and ((typ=='IP-CIDR' and ip.version==4 and ip.prefixlen>=18) or (typ=='IP-CIDR6' and ip.version==6 and ip.prefixlen>=29)),v)
         rules['TelegramIP'].add((typ,str(ip)))
+    for src in cn+world:
+        for record in raw(inputs[src][0]):
+            if record[0] not in ('DOMAIN','DOMAIN-SUFFIX'):
+                skipped['comparison:'+record[0]]+=1
     return rules,dict(skipped)
 
 
@@ -97,7 +103,9 @@ def check(rules):
                 matches=['TelegramIP'] if any(ipaddress.ip_address(h) in ipaddress.ip_network(x) for _,x in rules['TelegramIP']) else []
             else: matches=hits(rules,h)
             out[h]=matches
-            if expected.startswith('!'):
+            if expected=='NONE':
+                require(not matches,[h,expected,matches])
+            elif expected.startswith('!'):
                 require(not set(expected[1:].split(',')).intersection(matches),[h,expected,matches])
             else: require(matches and expected==matches[0],[h,expected,matches])
     return out
@@ -162,12 +170,16 @@ def publish(rules,inputs,meta,pins,skipped,cases):
     print(json.dumps(report))
 
 if __name__=='__main__':
-    if '--match' in sys.argv:
+    if sys.argv[1:] in (['--help'], ['-h']):
+        print('build.py [--locked] | --match HOST [HOST ...]')
+        sys.exit(0)
+    if sys.argv[1:2] == ['--match'] and len(sys.argv)>2:
         sets={n:{tuple(z.split(',')) for z in Path('surge',n+'.list').read_text().splitlines()} for n in plan}
         for h in sys.argv[2:]:
             m=hits(sets,host(h.rstrip('.')))
             print(h,m,plan[m[0]][0] if m else 'GEOIP / FINAL')
         sys.exit()
+    require(sys.argv[1:] in ([], ['--locked']), 'use --help for valid arguments')
     lock=json.loads(Path('sources.lock.json').read_text()) if '--locked' in sys.argv else None
     pins,inputs=fetch(lock['pins'] if lock else None)
     meta={n:v for n,(_,v) in inputs.items()}

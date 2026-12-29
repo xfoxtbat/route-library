@@ -1,0 +1,31 @@
+name: Read-only rule review
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          ref: release
+          path: previous
+      - name: Compare with released sources
+        run: |
+          cp previous/sources.lock.json sources.lock.json
+          python3 build.py --locked
+          python3 verify.py
+          python3 review.py
+      - name: Record ordered changes
+        if: always()
+        run: |
+          if test -f audit/first-changes.json; then
+            head -c 25000 audit/first-changes.json
+          fi

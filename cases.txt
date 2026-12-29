@@ -52,3 +52,21 @@ AppleLocal www.apple.com.cn apple.cn www.icloud.com.cn
 AppleLocal swcdn.apple.com appldnld.apple.com updates.cdn-apple.com
 TikTok api16-normal-c-useast1a.byteoversea.com sf16-website-login.neutral.ttwstatic.com.example.ibyteimg.com
 ChinaApps aliyun.com cloud.tencent.com
+# Public routing, without private overrides or client modules.
+GooglePriority scholar.google.cn
+GoogleCN services.googleapis.cn mail.google.cn child.scholar.google.cn
+Google child.services.googleapis.cn
+MicrosoftPriority teams.microsoft.com api.teams.microsoft.com graph.microsoft.com cloud.microsoft teams.cloud.microsoft
+MicrosoftLocal child.graph.microsoft.com myteams.microsoft.com
+Copilot copilot.cloud.microsoft
+ChinaApps shanghaidisneyresort.com www.shanghaidisneyresort.com leagueoflegends.cn www.leagueoflegends.cn lpl.com.cn www.lpl.com.cn dl.delivery.mp.microsoft.com
+Overseas api.biliintl.com
+YouTube ggpht.cn yt3.ggpht.cn
+China challenges.cloudflare-cn.com ccmdls.adobe.com
+Global ccmdl.adobe.com
+!GitHub hellogithub.com
+!TikTok tiktoknewaccount.com
+GitHub github-cloud.s3.amazonaws.com release-assets.githubusercontent.com api.github.com
+Reddit reddit.map.fastly.net
+NONE s3.us-east-1.amazonaws.com d2908q01vomqb2.cloudfront.net dualstack.nonssl.global.fastly.net public-test.akamaized.net public-test.azureedge.net public-test.azurewebsites.net scholar.google.cn.example.org graph.microsoft.com.example.org
+Microsoft res.cdn.office.net res-1.cdn.office.net res-2.cdn.office.net res-h3.public.cdn.office.net
