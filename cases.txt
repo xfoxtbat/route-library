@@ -123,3 +123,7 @@ NONE vneshtbank.ru sample.vneshtbank.ru
 NONE windows-ppe.net sample.windows-ppe.net
 ChinaAI token-plan.maas.qianwenaiapi.com
 NONE sample.token-plan.maas.qianwenaiapi.com
+
+# Retain both root and child classifications for the upstream AI additions.
+China runninghub.cn sample.runninghub.cn rh-images.xiaoyaoyou.com rh-canvas-files.xiaoyaoyou.com rh-canvas-static.xiaoyaoyou.com
+ChinaMedia updream.cn sample.updream.cn updream.bilibili.com

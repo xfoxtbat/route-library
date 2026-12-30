@@ -90,6 +90,10 @@ for priority, before, parent, patterns in [
 # Keep the published first matches until each new upstream change is reviewed.
 # Exceptions are group-specific and retain the original match type.
 DEFERRED_ADDITIONS = {
+    # Keep the pre-existing China and ChinaMedia matches for this source update.
+    'ChinaAI': {('DOMAIN-SUFFIX', 'runninghub.cn'), ('DOMAIN-SUFFIX', 'updream.cn'),
+                ('DOMAIN', 'updream.bilibili.com'), ('DOMAIN', 'rh-images.xiaoyaoyou.com'),
+                ('DOMAIN', 'rh-canvas-files.xiaoyaoyou.com'), ('DOMAIN', 'rh-canvas-static.xiaoyaoyou.com')},
     'ChinaApps': {('DOMAIN-SUFFIX', h) for h in ('aipage.cn','tencentmaas.com','bcehost.com')},
     'Gemini': {('DOMAIN-SUFFIX', 'google.ai'), ('DOMAIN', 'lh3.googleusercontent.com'),
                ('DOMAIN', 'jetski-webchannel.googleapis.com'),
