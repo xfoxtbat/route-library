@@ -1,4 +1,4 @@
-name: Read-only rule review
+name: PR checks
 on:
   pull_request:
     branches: [main]
@@ -7,25 +7,58 @@ permissions:
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [locked, fresh]
+    env:
+      MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          persist-credentials: false
           ref: release
           path: previous
-      - name: Compare with released sources
+          persist-credentials: false
+      - name: Capture release commit
+        run: echo "BASE_SHA=$(git -C previous rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Build and compare both formats
         run: |
-          cp previous/sources.lock.json sources.lock.json
-          python3 build.py --locked
+          set -euo pipefail
+          if [[ "$MODE" == locked ]]; then
+            cp previous/sources.lock.json sources.lock.json
+            python3 build.py --locked
+          else
+            python3 build.py
+          fi
           python3 verify.py
           python3 review.py
-      - name: Record ordered changes
+      - name: Report even if blocked
         if: always()
         run: |
-          if test -f audit/first-changes.json; then
-            head -c 25000 audit/first-changes.json
-          fi
+          for f in run.json approval.json audit/inputs.json audit/build.json audit/review.json pending.json; do
+            if test -f "$f"; then
+              echo "### $f"
+              head -c 25000 "$f" | sed 's/^/    /'
+              echo
+            fi
+          done >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: evidence-${{ env.MODE }}-${{ github.run_attempt }}
+          retention-days: 14
+          path: |
+            run.json
+            approval.json
+            pending.json
+            sources.lock.json
+            audit/
+            report.json
+            mapping.json
+            examples/
+            surge/
+            mihomo/

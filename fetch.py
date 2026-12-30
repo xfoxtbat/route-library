@@ -15,11 +15,14 @@ def download(url):
             if attempt==3: raise
             time.sleep(2**attempt)
 
+def resolve():
+    return {k:json.loads(download(f'https://api.github.com/repos/{repo}/commits/{branch}'))['sha'] for k,(repo,branch) in repos.items()}
+
 def fetch(pins=None):
     cache = Path('.cache')
     cache.mkdir(exist_ok=True)
     if pins is None:
-        pins = {k:json.loads(download(f'https://api.github.com/repos/{repo}/commits/{branch}'))['sha'] for k,(repo,branch) in repos.items()}
+        pins = resolve()
     def get(item):
         (k,n),path = item
         commit = pins[k]

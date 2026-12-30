@@ -1,0 +1,86 @@
+name: Manual approved distribution
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Successful main Inspect candidate run ID
+        type: string
+        required: true
+      baseline:
+        description: Reviewed baseline SHA-256
+        type: string
+        required: true
+      candidate:
+        description: Reviewed candidate SHA-256
+        type: string
+        required: true
+      lock:
+        description: Reviewed source lock SHA-256
+        type: string
+        required: true
+      confirm:
+        description: Type APPROVE to publish the exact reviewed package
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: manual-distribution
+  cancel-in-progress: false
+jobs:
+  approve:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    environment: approved-release
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CONFIRM: ${{ inputs.confirm }}
+      BASELINE: ${{ inputs.baseline }}
+      CANDIDATE: ${{ inputs.candidate }}
+      LOCK: ${{ inputs.lock }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: release
+          path: previous
+          persist-credentials: false
+      - name: Capture release commit
+        run: echo "BASE_SHA=$(git -C previous rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Use only a successful review from the current main commit
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$CONFIRM" == APPROVE && "$RUN_ID" =~ ^[1-9][0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" > run-meta.json
+          jq -e --arg sha "$GITHUB_SHA" --arg repo "$GITHUB_REPOSITORY" '
+            .head_sha==$sha and .head_branch=="main" and .head_repository.full_name==$repo and
+            .path==".github/workflows/sync.yml" and .conclusion=="success" and
+            (.event=="schedule" or .event=="workflow_dispatch")' run-meta.json
+          attempt=$(jq -er '.run_attempt' run-meta.json)
+          gh run download "$RUN_ID" --name "reviewed-$attempt" --dir reviewed
+          python3 release.py prepare
+      - name: Locked replay
+        run: |
+          set -euo pipefail
+          python3 build.py --locked
+          python3 verify.py
+          python3 review.py
+      - name: Recheck current references and distribute only an exact match
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/release" --jq .object.sha)" == "$BASE_SHA" ]]
+          python3 release.py package
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: approved-${{ inputs.candidate }}-${{ github.run_attempt }}
+          path: distribution/
+          if-no-files-found: error

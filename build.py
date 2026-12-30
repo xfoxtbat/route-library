@@ -1,9 +1,19 @@
 import json, re, tarfile, ipaddress, hashlib, sys
 from pathlib import Path
+import guard
 from collections import Counter
-from fetch import fetch, download
+from fetch import fetch, download, resolve
 from sources import repos, cn, world
-from policy import plan, filters
+from policy import plan, filters, GITHUB_RESULTS
+
+DLC_RESULTS = r'regexp:^productionresultssa\d+\.blob\.core\.windows\.net$'
+SYN_RESULTS = r'URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$)'
+
+def digest(hosts):
+    return hashlib.sha256('\n'.join(sorted(hosts)).encode()).hexdigest()
+
+def comparison(text):
+    return {r[1].lower() for r in raw(text) if len(r)==2 and r[0] in ('DOMAIN','DOMAIN-SUFFIX') and '.' in r[1]}
 
 root='https://raw.githubusercontent.com/xfoxtbat/route-library/release'
 
@@ -37,7 +47,20 @@ def collect(pins,inputs,meta):
             if entry.isfile() and re.fullmatch('[^/]+/data/[^/]+',entry.name):
                 require(entry.size<3_000_000,entry.name)
                 files[entry.name.split('/')[-1]]=f.extractfile(entry).read().decode()
+    trust=guard.inspect(files,inputs)
+    save('audit/inputs.json',dict(pins=pins,trust=trust))
     skipped=Counter()
+    migrations={}
+    for key,text,pattern in [('dlc/github',files['github'],DLC_RESULTS),
+                             ('syn/GitHub',inputs['GitHub'][0],SYN_RESULTS),
+                             ('syn/Microsoft',inputs['Microsoft'][0],SYN_RESULTS)]:
+        for line_no,line in enumerate(text.splitlines(),1):
+            if line.strip()==pattern:
+                migrations[key]={'line':line_no,'skipped':pattern}
+    for source,_ in [*filters.values(),('cn','')]:
+        for record in raw(inputs[source][0]):
+            if record[0] not in ('DOMAIN','DOMAIN-SUFFIX'):
+                skipped['ai:'+record[0]]+=1
     for n,(_,sources,_) in plan.items():
         for src in sources:
             text=files[src]
@@ -83,6 +106,23 @@ def collect(pins,inputs,meta):
         for record in raw(inputs[src][0]):
             if record[0] not in ('DOMAIN','DOMAIN-SUFFIX'):
                 skipped['comparison:'+record[0]]+=1
+    gh=comparison(inputs['GitHub'][0])
+    save('audit/inputs.json',dict(pins=pins,skipped=skipped,migrations=migrations,trust=trust,
+        githubLiteralDigest=digest(gh), githubWithLegacyDigest=digest(gh | GITHUB_RESULTS),
+        githubLegacyMissing=len(GITHUB_RESULTS-gh)))
+    require(not trust['errors'],trust['errors'])
+    # These policy decisions never contribute to upstream comparison counts.
+    from policy import DEFERRED_ADDITIONS, RETAINED_RULES
+    impact = {}
+    for action, table in [('defer', DEFERRED_ADDITIONS), ('retain', RETAINED_RULES)]:
+        for name, exceptions in table.items():
+            delta = exceptions & rules[name] if action == 'defer' else exceptions - rules[name]
+            impact[action + '/' + name] = sorted(','.join(row) for row in delta)
+            if action == 'defer':
+                rules[name].difference_update(exceptions)
+            else:
+                rules[name].update(exceptions)
+    save('audit/preserved.json', impact)
     return rules,dict(skipped)
 
 
@@ -107,7 +147,7 @@ def check(rules):
                 require(not matches,[h,expected,matches])
             elif expected.startswith('!'):
                 require(not set(expected[1:].split(',')).intersection(matches),[h,expected,matches])
-            else: require(matches and expected==matches[0],[h,expected,matches])
+            else: require(matches and matches[0] in expected.split('|'),[h,expected,matches])
     return out
 
 def write(path,body):
@@ -117,27 +157,43 @@ def write(path,body):
 def save(path,data):
     write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,indent=2)+'\n')
 
-def publish(rules,inputs,meta,pins,skipped,cases):
+def publish(rules,inputs,meta,pins,skipped):
     surge=['[Rule]','RULE-SET,LAN,DIRECT,no-resolve']
     lite=surge[:]
     providers={}; mi=['GEOIP,private,DIRECT,no-resolve']
     counts={}; catalog=['# 规则目录','', '按表中顺序使用。可将多个策略占位名映射到同一个组。','', '|顺序|规则集|条目|策略占位|Surge|Mihomo|','|---:|---|---:|---|---|---|']
     previous=Path('previous/report.json')
-    old=json.loads(previous.read_text()) if previous.exists() else {}
+    old=json.loads(previous.read_text())
     exact_overlap=sorted(rules['China'] & rules['Global'])
-    require(len(exact_overlap)<500,'check overlap')
     rules['Global'].difference_update(exact_overlap)
-    require(check(rules).keys()==cases.keys(),'regression')
-    save('audit/matches.json',check(rules))
+    errors=[] if len(exact_overlap)<500 else ['check overlap']
+    changes={}
+    for n,items in rules.items():
+        count=len(items)
+        baseline=old['counts'][n]
+        if not (count>0 and baseline*.75<=count<=baseline*1.35+4):
+            errors.append(f'{n}: {baseline} -> {count}, range {baseline*.75}..{baseline*1.35+4}')
+        if count<{'Global':20000,'China':90000,'TelegramIP':8}.get(n,1):
+            errors.append(n+' below minimum')
+        if n in old.get('counts',{}):
+            before=set(Path('previous/surge',n+'.list').read_text().splitlines())
+            after={','.join(x) for x in items}
+            if before!=after:
+                changes[n]=dict(added=sorted(after-before),removed=sorted(before-after))
+            if n in ('China','Global') and len(before^after)>=.08*baseline:
+                errors.append(n+' high churn')
+    summary={n:[len(v['added']),len(v['removed'])] for n,v in changes.items()}
+    save('audit/group-changes.json',changes)
+    save('audit/build.json',dict(addedRemoved=summary,errors=errors))
+    print('group additions/removals',summary,'errors',errors)
+    require(not errors,errors)
+    cases=check({**rules,'Global':rules['Global'].union(exact_overlap)})
+    matches=check(rules)
+    require(matches.keys()==cases.keys(),'regression')
+    save('audit/matches.json',matches)
     save('audit/overlap.json',{h:hits(rules,h)[0] for _,h in exact_overlap})
     for i,(n,items) in enumerate(rules.items(),1):
         count=counts[n]=len(items)
-        baseline=old.get('counts',{}).get(n,count)
-        require(count>0 and baseline*.75<=count<=baseline*1.35+4,[n,count,baseline])
-        require(count>={'Global':20000,'China':90000,'TelegramIP':8}.get(n,1),n)
-        if n in ['China','Global'] and old:
-            oldrows=set(Path('previous/surge',n+'.list').read_text().splitlines())
-            require(len(oldrows ^ {','.join(x) for x in items}) < .08*baseline,n+' high churn')
         sp=plan[n][0]; url=f'{root}/surge/{n}.list'; murl=f'{root}/mihomo/{n}.yaml'
         catalog.append(f'|{i}|{n}|{count}|{sp}|[list]({url})|[yaml]({murl})|')
         rows=[','.join(x) for x in sorted(items)]
@@ -155,7 +211,7 @@ def publish(rules,inputs,meta,pins,skipped,cases):
     save('examples/mihomo.yaml',{'rule-providers':providers,'rules':mi+['GEOIP,CN,DIRECT','MATCH,Proxy']})
     comp={}
     for n in cn+world:
-        hosts={x[1].lower() for x in raw(inputs[n][0]) if x[0] in ('DOMAIN','DOMAIN-SUFFIX') and len(x)==2 and '.' in x[1]}
+        hosts=comparison(inputs[n][0])
         require(hosts,n)
         outcomes=Counter()
         for h in sorted(hosts):
@@ -180,9 +236,22 @@ if __name__=='__main__':
             print(h,m,plan[m[0]][0] if m else 'GEOIP / FINAL')
         sys.exit()
     require(sys.argv[1:] in ([], ['--locked']), 'use --help for valid arguments')
-    lock=json.loads(Path('sources.lock.json').read_text()) if '--locked' in sys.argv else None
-    pins,inputs=fetch(lock['pins'] if lock else None)
-    meta={n:v for n,(_,v) in inputs.items()}
-    rules,skipped=collect(pins,inputs,meta)
-    if lock: require(meta==lock['files'],'locked content changed')
-    publish(rules,inputs,meta,pins,skipped,check(rules))
+    guard.start()
+    try:
+        base,_=guard.baseline()
+        locked='--locked' in sys.argv
+        lock=guard.load('sources.lock.json') if locked else None
+        if locked:
+            require(isinstance(lock,dict) and set(lock)=={'pins','files'},'invalid lock')
+        pins=guard.validate_pins(lock['pins'] if locked else resolve())
+        save('audit/inputs.json',{'pins':pins})
+        pins,inputs=fetch(pins)
+        print('source pins', pins, flush=True)
+        meta={n:v for n,(_,v) in inputs.items()}
+        rules,skipped=collect(pins,inputs,meta)
+        if lock: require(meta==lock['files'],'locked content changed')
+        publish(rules,inputs,meta,pins,skipped)
+        guard.record('built',base)
+    except Exception as exc:
+        guard.fail('build',exc)
+        raise

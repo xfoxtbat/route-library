@@ -70,3 +70,56 @@ GitHub github-cloud.s3.amazonaws.com release-assets.githubusercontent.com api.gi
 Reddit reddit.map.fastly.net
 NONE s3.us-east-1.amazonaws.com d2908q01vomqb2.cloudfront.net dualstack.nonssl.global.fastly.net public-test.akamaized.net public-test.azureedge.net public-test.azurewebsites.net scholar.google.cn.example.org graph.microsoft.com.example.org
 Microsoft res.cdn.office.net res-1.cdn.office.net res-2.cdn.office.net res-h3.public.cdn.office.net
+# Only the published exact GitHub storage hosts belong to Code.
+GitHub productionresultssa0.blob.core.windows.net productionresultssa19.blob.core.windows.net
+Microsoft productionresultssa20.blob.core.windows.net blob.core.windows.net child.productionresultssa0.blob.core.windows.net child.productionresultssa19.blob.core.windows.net child.productionresultssa20.blob.core.windows.net
+Copilot copilotprodattachments.blob.core.windows.net
+ChinaApps github-avatars.oss-cn-hongkong.aliyuncs.com
+ChinaApps statics.teams.cdn.office.net shell.cdn.office.net alibaba.cdn.steampipe.steamcontent.com
+Steam steam.apac.qtlglb.com
+Google qiao-cn.com
+China child.qiao-cn.com
+# Both fonts hosts stay DIRECT in the public library. Children use Search.
+GoogleCN fonts.googleapis.com
+Google child.fonts.googleapis.com child.fonts.gstatic.com lh4.googleusercontent.com child.lh3.googleusercontent.com
+# Hold shared media on the current group until a separate review.
+Google lh3.googleusercontent.com
+Apple device-config.pcms.apple.com
+AppleLocal init.itunes.apple.com
+WeChat login.weixin.qq.com pay.wechat.com
+ChinaApps item.taobao.com item.jd.com img.pddpic.com
+Global lovart.ai
+China example.wang
+Global google.ai
+Google jetski-webchannel.googleapis.com
+China rsshub.henry.wang
+China aipage.cn
+China tencentmaas.com
+China bcehost.com
+Google antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+# Unassigned roots and children remain on the existing fallback path.
+NONE allsaints.group sample.allsaints.group
+NONE allsaints.site sample.allsaints.site
+NONE allsaints.tv sample.allsaints.tv
+NONE allsaintsm.com sample.allsaintsm.com
+NONE asofme.com sample.asofme.com
+NONE asofone.com sample.asofone.com
+NONE asofone.xyz sample.asofone.xyz
+NONE baiduyijian.com sample.baiduyijian.com
+NONE cddyjy.com sample.cddyjy.com
+NONE cgsan.com sample.cgsan.com
+NONE cysuo.com sample.cysuo.com
+NONE doubao.link sample.doubao.link
+NONE int-azure-api.net sample.int-azure-api.net
+NONE kdgalaxy.com sample.kdgalaxy.com
+NONE nano.org sample.nano.org
+NONE qianwenaiapi.com sample.qianwenaiapi.com
+NONE regprivate.ru sample.regprivate.ru
+NONE tencentcloudmaas.com sample.tencentcloudmaas.com
+NONE utopia.cool sample.utopia.cool
+NONE v2ex.pro sample.v2ex.pro
+NONE vneshtbank.ru sample.vneshtbank.ru
+NONE windows-ppe.net sample.windows-ppe.net
+ChinaAI token-plan.maas.qianwenaiapi.com
+NONE sample.token-plan.maas.qianwenaiapi.com

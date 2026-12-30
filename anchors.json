@@ -1,0 +1,78 @@
+{
+  "comparison": {
+    "AliPay": 20,
+    "Alibaba": 1356,
+    "Apns": 3,
+    "AppStore": 2,
+    "Apple": 1558,
+    "AppleIntelligence": 6,
+    "AppleNews": 2,
+    "AppleTV": 8,
+    "Baidu": 290,
+    "BiliBili": 120,
+    "DiDi": 26,
+    "DingTalk": 14,
+    "Discord": 29,
+    "Disney": 234,
+    "DouBan": 3,
+    "DouYin": 78,
+    "Facebook": 548,
+    "Feishu": 43,
+    "GitHub": 64,
+    "Google": 870,
+    "Googlecn": 48,
+    "Huawei": 359,
+    "Instagram": 73,
+    "JingDong": 247,
+    "KuaiShou": 689,
+    "MeiTuan": 19,
+    "Microsoft": 754,
+    "NetEase": 138,
+    "NetEaseMusic": 10,
+    "Netflix": 32,
+    "OneDrive": 19,
+    "PayPal": 246,
+    "Pinduoduo": 7,
+    "Reddit": 15,
+    "Sina": 109,
+    "Spotify": 29,
+    "Steam": 66,
+    "Telegram": 30,
+    "TencentVideo": 19,
+    "TestFlight": 2,
+    "Threads": 2,
+    "TikTok": 59,
+    "Twitter": 30,
+    "WeChat": 30,
+    "Whatsapp": 14,
+    "Wise": 2,
+    "XiaoHongShu": 13,
+    "XiaoMi": 155,
+    "YouTube": 180,
+    "Youku": 38,
+    "Zhihu": 4
+  },
+  "forms": {
+    "new": {
+      "dlc/github": "1dd37f35801be5f9f5573112d3182a28c51f518a3f27d07ff2bf52f60ecc8caa",
+      "syn/GitHub": "257a25435bc53303e50b6960ef9f526778d491830a8c68b5d99fa05bad0617c8",
+      "syn/Microsoft": "469d9d1b60c783ece1cfe4d1cdf7f5ae80c50be1654d276787cee2c7a3dbeaaf"
+    },
+    "old": {
+      "dlc/github": "bfba84043366d1797c3bb9cfe40d76d4eb9bccdac22b6dfd0b4359c4c66bc98c",
+      "syn/GitHub": "8ff8d98f3bdca4987598fa68102e34548430ffcd59d892d71c7b4a00340212eb",
+      "syn/Microsoft": "ec3d22b88c87ce3acfd3e172c4a9124f7ee423fda041b88ed89d6e01375b8ed1"
+    }
+  },
+  "legacy": "6c1ca65d04e461827c28cf3376425cab2a965adc7ba9b6117cec97b6dbe9e540",
+  "otherRegex": [
+    {
+      "Disney": "9082a4594753643bb46b120bb536ae0a80dff4abe9474f833993dfb82d929f55",
+      "Google": "c6a0fe506375cd0cd19b4ab9188e20afea23417900428634028cd9067716e0ee",
+      "Netflix": "7b50e7ad3120c539026e5f8b7e3a4027adface043967858549b960f9a17b1ed1",
+      "dlc/google-play": "220d4502f93e4da1c249aabc93183f35fdf4e4673ef8304713573d520fef5642",
+      "dlc/netflix": "d3736e1058caba706ba7c088c0d752973019776460780dfb261ccb3471547661",
+      "dlc/ookla-speedtest": "39f4822521dd8ddc5903635c788d71f443d5636016ba2739530c4dfcede2ebb4"
+    }
+  ]
+}
