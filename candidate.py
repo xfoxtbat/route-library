@@ -1,0 +1,76 @@
+"""Read only reviewed inputs from the checked-out main commit. Never dispatch or push."""
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import sys
+import gate
+from guard import load, need, sha, validate_pins
+
+
+def unique(pairs):
+    need(len(dict(pairs)) == len(pairs), 'duplicate field')
+    return dict(pairs)
+
+
+def contract(key, base):
+    need(re.fullmatch('[a-f0-9]{64}', key), 'expected a complete request ID')
+    folder = Path('candidates') / key
+    need(not folder.parent.is_symlink() and not folder.is_symlink(), 'linked candidate')
+    def read(name):
+        path = folder / name
+        need(path.is_file() and not path.is_symlink(), 'missing or linked input')
+        return json.loads(path.read_bytes(), object_pairs_hook=unique)
+    meta = read('status.json')
+    need(meta['request'] == key and meta['BASE_SHA'] == base and meta['mode'] == 'fresh'
+         and meta['published'] is False and meta['state'] in ('HOLD', 'REVIEWED')
+         and re.fullmatch('[0-9a-f]{40}', meta['GITHUB_SHA'])
+         and type(meta['items']) is int and meta['items'] > 0, 'stale or invalid candidate')
+    source = read('sources.lock.json')
+    need(set(source) == {'pins','files'} and source['files'], 'empty input lock')
+    validate_pins(source['pins'])
+    decision = json.loads(Path('decisions.json').read_bytes(), object_pairs_hook=unique).get(key)
+    need(decision and decision.get('request') == key and decision.get('decisions'),
+         'candidate requires a dedicated review')
+    need(decision.get('reviewer','').strip() and decision.get('scope','').strip(), 'missing reviewer or scope')
+    return meta, folder / 'sources.lock.json', decision
+
+
+def verify(key, base):
+    meta, lock, decision = contract(key, base)
+    status = load('status.json')
+    delta = load('audit/delta.json')
+    receipt = load('receipt.json')
+    need(status['BASE_SHA'] == receipt['BASE_SHA'] == base and status['mode'] == 'candidate'
+         and status['GITHUB_SHA'] == receipt['GITHUB_SHA'] == os.environ['GITHUB_SHA']
+         and status['request'] == delta['request'] == key and status['state'] == 'REVIEWED'
+         and status['items'] == meta['items'] == len(delta['items']) and status['published'] is False,
+         'rebuilt candidate mismatch')
+    need(receipt['passed'] is True and receipt['changed'] is True
+         and receipt['lock'] == delta['sourceLock'] == sha(lock.read_bytes())
+         and receipt['baseline'] == delta['baseline'] and delta['manifest'] == sha(Path('manifest.json').read_bytes()),
+         'receipt mismatch')
+    gate.check(delta, decision)
+    need(load('audit/decisions.json')['decision'] == decision, 'review evidence mismatch')
+
+
+def execute(command, key):
+    base = os.environ['BASE_SHA']
+    need(re.fullmatch('[0-9a-f]{40}', base), 'invalid base')
+    if command == 'prepare':
+        source = contract(key, base)[1] if key else Path('previous/sources.lock.json')
+        target = Path('sources.lock.json')
+        need(not target.is_symlink() and not source.is_symlink(), 'linked input lock')
+        shutil.copyfile(source, target)
+    elif command == 'verify':
+        if key:
+            verify(key, base)
+        else:
+            need(load('status.json')['mode'] == 'locked', 'missing request ID')
+    else:
+        raise ValueError('expected prepare or verify')
+
+
+if __name__ == '__main__':
+    execute(sys.argv[1], os.environ.get('CANDIDATE_REQUEST', ''))
