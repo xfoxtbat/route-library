@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,microsoft.com"
+  - "DOMAIN-SUFFIX,windowsupdate.com"
+  - "DOMAIN-SUFFIX,windowsupdate.microsoft.com"

@@ -1,0 +1,4 @@
+payload:
+  - "+.home.arpa"
+  - "+.local"
+  - "+.localhost"

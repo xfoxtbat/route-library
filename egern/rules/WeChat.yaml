@@ -1,0 +1,16 @@
+domain_set:
+  - "apd-pcdnwxlogin.teg.tencent-cloud.net"
+  - "wup.imtt.qq.com"
+domain_suffix_set:
+  - "qlogo.cn"
+  - "qpic.cn"
+  - "servicewechat.com"
+  - "tenpay.com"
+  - "wechat.com"
+  - "wechatos.net"
+  - "wechatpay.com"
+  - "weixin.com"
+  - "weixin.qq.com"
+  - "weixinbridge.com"
+  - "wx.gtimg.com"
+  - "wx.qq.com"

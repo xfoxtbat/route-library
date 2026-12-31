@@ -24,14 +24,30 @@
     "Google",
     "Global"
   ],
+  "aipage.cn": [
+    "China"
+  ],
   "aistudio.google.com": [
     "Gemini",
     "Google",
     "Global"
   ],
+  "alibaba.cdn.steampipe.steamcontent.com": [
+    "ChinaApps",
+    "Steam",
+    "Global"
+  ],
   "aliyun.com": [
     "ChinaApps",
     "China"
+  ],
+  "allsaints.group": [],
+  "allsaints.site": [],
+  "allsaints.tv": [],
+  "allsaintsm.com": [],
+  "antigravity-cli-auto-updater-974169037036.us-central1.run.app": [
+    "Google",
+    "Global"
   ],
   "apd-pcdnwxlogin.teg.tencent-cloud.net": [
     "WeChat",
@@ -105,10 +121,22 @@
     "Google",
     "Global"
   ],
+  "app.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
   "appldnld.apple.com": [
     "AppleLocal",
     "Apple",
     "Global"
+  ],
+  "apple-carry-relay.cloudflare.com": [
+    "AppleAI",
+    "Global"
+  ],
+  "apple-relay.akamaized.net": [
+    "AppleAI"
   ],
   "apple-relay.apple.com": [
     "AppleAI",
@@ -117,6 +145,16 @@
   ],
   "apple-relay.cloudflare.com": [
     "AppleAI",
+    "Global"
+  ],
+  "apple-relay.cloudflare.com.example.org": [],
+  "apple-relay.fastly-edge.com": [
+    "AppleAI",
+    "Global"
+  ],
+  "apple-relay.mask.apple-dns.net": [
+    "AppleAI",
+    "Apple",
     "Global"
   ],
   "apple.cn": [
@@ -128,6 +166,9 @@
     "Apple",
     "Global"
   ],
+  "asofme.com": [],
+  "asofone.com": [],
+  "asofone.xyz": [],
   "auth.openai.com": [
     "OpenAI",
     "Global"
@@ -138,6 +179,10 @@
   ],
   "b23.tv": [
     "ChinaMedia",
+    "China"
+  ],
+  "baiduyijian.com": [],
+  "bcehost.com": [
     "China"
   ],
   "beta.apple.com": [
@@ -153,6 +198,10 @@
     "Overseas",
     "Global"
   ],
+  "blob.core.windows.net": [
+    "Microsoft",
+    "Global"
+  ],
   "ccmdl.adobe.com": [
     "Global"
   ],
@@ -160,10 +209,12 @@
     "China",
     "Global"
   ],
+  "cddyjy.com": [],
   "cdn.oaistatic.com": [
     "OpenAI",
     "Global"
   ],
+  "cgsan.com": [],
   "challenges.cloudflare-cn.com": [
     "China"
   ],
@@ -175,10 +226,46 @@
     "Global"
   ],
   "chatgpt.com.example.org": [],
+  "child.fonts.googleapis.com": [
+    "Google",
+    "Global"
+  ],
+  "child.fonts.gstatic.com": [
+    "Google",
+    "Global"
+  ],
   "child.graph.microsoft.com": [
     "MicrosoftLocal",
     "Microsoft",
     "Global"
+  ],
+  "child.gspe1-ssl.ls.apple.com": [
+    "Apple",
+    "Global"
+  ],
+  "child.issuer.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "child.lh3.googleusercontent.com": [
+    "Google",
+    "Global"
+  ],
+  "child.productionresultssa0.blob.core.windows.net": [
+    "Microsoft",
+    "Global"
+  ],
+  "child.productionresultssa19.blob.core.windows.net": [
+    "Microsoft",
+    "Global"
+  ],
+  "child.productionresultssa20.blob.core.windows.net": [
+    "Microsoft",
+    "Global"
+  ],
+  "child.qiao-cn.com": [
+    "China"
   ],
   "child.scholar.google.cn": [
     "GoogleCN",
@@ -188,6 +275,11 @@
   "child.services.googleapis.cn": [
     "Google",
     "China",
+    "Global"
+  ],
+  "child.smp-device-content.apple.com": [
+    "AppleAI",
+    "Apple",
     "Global"
   ],
   "claude.ai": [
@@ -211,6 +303,9 @@
     "Google",
     "Global"
   ],
+  "cloudflare.com": [
+    "Global"
+  ],
   "copilot-proxy.githubusercontent.com": [
     "Copilot",
     "GitHub",
@@ -228,16 +323,35 @@
     "Microsoft",
     "Global"
   ],
+  "copilotprodattachments.blob.core.windows.net": [
+    "Copilot",
+    "Microsoft",
+    "Global"
+  ],
   "courier.push.apple.com": [
     "AppleLocal",
     "Apple",
+    "Global"
+  ],
+  "cp4.cloudflare.com": [
+    "AppleAI",
     "Global"
   ],
   "cursor.com": [
     "OtherAI",
     "Global"
   ],
+  "cysuo.com": [],
   "d2908q01vomqb2.cloudfront.net": [],
+  "dejavu.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "device-config.pcms.apple.com": [
+    "Apple",
+    "Global"
+  ],
   "discord-attachments-uploads-prd.storage.googleapis.com": [
     "Discord",
     "Google",
@@ -267,14 +381,31 @@
     "Docker",
     "Global"
   ],
+  "doubao.link": [],
   "dualstack.nonssl.global.fastly.net": [],
   "emby.media": [
     "Emby"
   ],
   "evilbilibili.com": [],
+  "example.apps.apple.com": [
+    "Apple",
+    "Global"
+  ],
+  "example.wang": [
+    "China"
+  ],
+  "fakeapp.apple.com": [
+    "Apple",
+    "Global"
+  ],
   "faketaobao.com": [],
   "files.oaiusercontent.com": [
     "OpenAI",
+    "Global"
+  ],
+  "fonts.googleapis.com": [
+    "GoogleCN",
+    "Google",
     "Global"
   ],
   "fonts.gstatic.com": [
@@ -282,10 +413,16 @@
     "Google",
     "Global"
   ],
+  "foo.akamaized.net": [],
   "foo.edu.cn": [
     "China"
   ],
   "fooopenai.com": [],
+  "gateway.guzzoni.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
   "gemini.google.com": [
     "Gemini",
     "Google",
@@ -304,11 +441,18 @@
     "GitHub",
     "Global"
   ],
+  "github-avatars.oss-cn-hongkong.aliyuncs.com": [
+    "ChinaApps",
+    "China"
+  ],
   "github-cloud.s3.amazonaws.com": [
     "GitHub"
   ],
   "github.com": [
     "GitHub",
+    "Global"
+  ],
+  "google.ai": [
     "Global"
   ],
   "graph.microsoft.com": [
@@ -355,10 +499,24 @@
     "YouTube",
     "Global"
   ],
+  "identity.apple.com": [
+    "Apple",
+    "Global"
+  ],
+  "img.pddpic.com": [
+    "ChinaApps",
+    "China"
+  ],
   "img10.360buyimg.com": [
     "ChinaApps",
     "China"
   ],
+  "init.itunes.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "int-azure-api.net": [],
   "intercom.io": [
     "Global"
   ],
@@ -367,14 +525,32 @@
     "Apple",
     "Global"
   ],
+  "issuer.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "item.jd.com": [
+    "ChinaApps",
+    "China"
+  ],
+  "item.taobao.com": [
+    "ChinaApps",
+    "China"
+  ],
   "itunes.apple.com": [
     "AppleLocal",
     "Apple",
     "Global"
   ],
+  "jetski-webchannel.googleapis.com": [
+    "Google",
+    "Global"
+  ],
   "js.stripe.com": [
     "Global"
   ],
+  "kdgalaxy.com": [],
   "kimi.ai": [
     "ChinaAI",
     "China"
@@ -393,6 +569,14 @@
     "Google",
     "Global"
   ],
+  "lh3.googleusercontent.com": [
+    "Google",
+    "Global"
+  ],
+  "lh4.googleusercontent.com": [
+    "Google",
+    "Global"
+  ],
   "localhost": [
     "Local"
   ],
@@ -405,6 +589,14 @@
     "Microsoft",
     "Global"
   ],
+  "login.weixin.qq.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
+  "lovart.ai": [
+    "Global"
+  ],
   "lpl.com.cn": [
     "ChinaApps",
     "Riot",
@@ -413,6 +605,21 @@
   "mail.google.cn": [
     "GoogleCN",
     "China",
+    "Global"
+  ],
+  "mask-api.fe2.apple-dns.net": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "mask-api.icloud.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "mask-h2.icloud.com": [
+    "AppleAI",
+    "Apple",
     "Global"
   ],
   "mask.icloud.com": [
@@ -446,6 +653,7 @@
     "Microsoft",
     "Global"
   ],
+  "nano.org": [],
   "news-client-search.apple.com": [
     "AppleNews",
     "Apple",
@@ -477,6 +685,11 @@
     "Google",
     "Global"
   ],
+  "pay.wechat.com": [
+    "WeChat",
+    "ChinaApps",
+    "China"
+  ],
   "pay.weixin.qq.com": [
     "WeChat",
     "ChinaApps",
@@ -485,9 +698,33 @@
   "printer.local": [
     "Local"
   ],
+  "productionresultssa0.blob.core.windows.net": [
+    "GitHub",
+    "Microsoft",
+    "Global"
+  ],
+  "productionresultssa19.blob.core.windows.net": [
+    "GitHub",
+    "Microsoft",
+    "Global"
+  ],
+  "productionresultssa20.blob.core.windows.net": [
+    "Microsoft",
+    "Global"
+  ],
   "public-test.akamaized.net": [],
   "public-test.azureedge.net": [],
   "public-test.azurewebsites.net": [],
+  "push.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "qianwenaiapi.com": [],
+  "qiao-cn.com": [
+    "Google",
+    "China"
+  ],
   "qwen.ai": [
     "ChinaAI",
     "China"
@@ -512,6 +749,7 @@
     "Docker",
     "Global"
   ],
+  "regprivate.ru": [],
   "release-assets.githubusercontent.com": [
     "GitHub",
     "Global"
@@ -536,11 +774,62 @@
     "Microsoft",
     "Global"
   ],
+  "rh-canvas-files.xiaoyaoyou.com": [
+    "China"
+  ],
+  "rh-canvas-static.xiaoyaoyou.com": [
+    "China"
+  ],
+  "rh-images.xiaoyaoyou.com": [
+    "China"
+  ],
   "riotgames.com": [
     "Riot",
     "Global"
   ],
+  "ropes.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "rsshub.henry.wang": [
+    "China",
+    "Global"
+  ],
+  "runninghub.cn": [
+    "China"
+  ],
   "s3.us-east-1.amazonaws.com": [],
+  "sample.allsaints.group": [],
+  "sample.allsaints.site": [],
+  "sample.allsaints.tv": [],
+  "sample.allsaintsm.com": [],
+  "sample.asofme.com": [],
+  "sample.asofone.com": [],
+  "sample.asofone.xyz": [],
+  "sample.baiduyijian.com": [],
+  "sample.cddyjy.com": [],
+  "sample.cgsan.com": [],
+  "sample.cysuo.com": [],
+  "sample.doubao.link": [],
+  "sample.int-azure-api.net": [],
+  "sample.kdgalaxy.com": [],
+  "sample.nano.org": [],
+  "sample.qianwenaiapi.com": [],
+  "sample.regprivate.ru": [],
+  "sample.runninghub.cn": [
+    "China"
+  ],
+  "sample.tencentcloudmaas.com": [],
+  "sample.token-plan.maas.qianwenaiapi.com": [],
+  "sample.updream.cn": [
+    "ChinaMedia",
+    "China"
+  ],
+  "sample.utopia.cool": [],
+  "sample.v2ex.pro": [],
+  "sample.vneshtbank.ru": [],
+  "sample.windows-ppe.net": [],
   "scholar.google.cn": [
     "GooglePriority",
     "GoogleCN",
@@ -549,7 +838,17 @@
     "Global"
   ],
   "scholar.google.cn.example.org": [],
+  "seed.siri.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
   "sentry.io": [
+    "Global"
+  ],
+  "sequoia.apple.com": [
+    "AppleLocal",
+    "Apple",
     "Global"
   ],
   "services.googleapis.cn": [
@@ -571,10 +870,31 @@
     "Disney",
     "China"
   ],
+  "shell.cdn.office.net": [
+    "ChinaApps",
+    "Microsoft",
+    "Global"
+  ],
   "short.weixin.qq.com": [
     "WeChat",
     "ChinaApps",
     "China"
+  ],
+  "siri.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "siri.apple.com.example.org": [],
+  "smoot.apple.com": [
+    "AppleLocal",
+    "Apple",
+    "Global"
+  ],
+  "smp-device-content.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
   ],
   "sns-webpic-qc.xhscdn.com": [
     "ChinaMedia",
@@ -582,6 +902,21 @@
   ],
   "sora.com": [
     "OpenAI",
+    "Global"
+  ],
+  "ss-cleanup-proxy-prod.us-east-1m.app.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "statics.teams.cdn.office.net": [
+    "ChinaApps",
+    "Microsoft",
+    "Global"
+  ],
+  "steam.apac.qtlglb.com": [
+    "Steam",
+    "China",
     "Global"
   ],
   "steamcloudsweden.blob.core.windows.net": [
@@ -630,6 +965,10 @@
     "Microsoft",
     "Global"
   ],
+  "tencentcloudmaas.com": [],
+  "tencentmaas.com": [
+    "China"
+  ],
   "testflight.apple.com": [
     "TestFlight",
     "Apple",
@@ -654,6 +993,9 @@
     "TikTok",
     "China"
   ],
+  "token-plan.maas.qianwenaiapi.com": [
+    "ChinaAI"
+  ],
   "tv.apple.com": [
     "AppleTV",
     "Apple",
@@ -669,6 +1011,15 @@
     "Apple",
     "Global"
   ],
+  "updream.bilibili.com": [
+    "ChinaMedia",
+    "China"
+  ],
+  "updream.cn": [
+    "ChinaMedia",
+    "China"
+  ],
+  "utopia.cool": [],
   "uts-api.itunes.apple.com": [
     "AppleTV",
     "Apple",
@@ -686,6 +1037,8 @@
     "ChinaMedia",
     "China"
   ],
+  "v2ex.pro": [],
+  "vneshtbank.ru": [],
   "web.telegram.org": [
     "Telegram",
     "Global"
@@ -710,6 +1063,7 @@
     "Meta",
     "Global"
   ],
+  "windows-ppe.net": [],
   "wise.com": [
     "Wise",
     "Global"
@@ -903,8 +1257,76 @@
     "OtherAI",
     "Global"
   ],
+  "x.api-siri-prod.apple.com": [
+    "Apple",
+    "Global"
+  ],
+  "x.app.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "x.apple-carry-relay.cloudflare.com": [
+    "Global"
+  ],
+  "x.apple-relay.akamaized.net": [
+    "AppleAI"
+  ],
+  "x.apple-relay.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "x.apple-relay.cloudflare.com": [
+    "AppleAI",
+    "Global"
+  ],
+  "x.apple-relay.fastly-edge.com": [
+    "AppleAI",
+    "Global"
+  ],
+  "x.apple-relay.mask.apple-dns.net": [
+    "Apple",
+    "Global"
+  ],
   "x.com": [
     "X",
+    "Global"
+  ],
+  "x.cp4.cloudflare.com": [
+    "AppleAI",
+    "Global"
+  ],
+  "x.dejavu.apple.com": [
+    "Apple",
+    "Global"
+  ],
+  "x.mask-api.fe2.apple-dns.net": [
+    "Apple",
+    "Global"
+  ],
+  "x.mask-api.icloud.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "x.mask-h2.icloud.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "x.mask.icloud.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "x.ropes.apple.com": [
+    "AppleAI",
+    "Apple",
+    "Global"
+  ],
+  "x.sequoia.apple.com": [
+    "Apple",
     "Global"
   ],
   "youtu.be": [

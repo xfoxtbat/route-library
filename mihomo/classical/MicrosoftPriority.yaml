@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,graph.microsoft.com"
+  - "DOMAIN-SUFFIX,cloud.microsoft"
+  - "DOMAIN-SUFFIX,teams.microsoft.com"

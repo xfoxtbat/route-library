@@ -1,0 +1,73 @@
+{
+  "decision": {
+    "decisions": [
+      {
+        "evidence": "https://github.com/Kianuni/AppleFlow/blob/cdd942851159229da6e461864e3d3400d67866b6/rules/surge/Apple-PCC.list#L2-L23",
+        "impact": "仅 mask-api.fe2.apple-dns.net 精确主机转入 AppleAI。",
+        "items": [
+          "1a208d204e9e05f574765bad30bc8feb84c3b2047e44c139ac750ac4838c469e",
+          "e7f510d3feef19c327e35a19f815f0d9fa12c8a44b64c5a7d4b59eb1ca749539"
+        ],
+        "negative": "子域及同一 apple-dns.net 下的无关域名不扩大。",
+        "result": "accept",
+        "tests": "Core 同版模块逐项比对，回归与全表首命中、单表增删及子域边界复核。Surge 配置检查和 Mihomo 加载通过。"
+      },
+      {
+        "evidence": "https://github.com/Kianuni/AppleFlow/blob/cdd942851159229da6e461864e3d3400d67866b6/rules/surge/Apple-PCC.list#L2-L23",
+        "impact": "smp-device-content.apple.com、app.apple.com 及子域匹配官方后缀。清理主机有官方精确项，其子域已落入上级后缀。",
+        "items": [
+          "095e63ca3d4e0300d91026342ce949e607e34338447b14dde270e9702d4c91e6",
+          "15f61ea6a90b61c11e4b342c23e44bb59f9f826b786df678617e3424b7774170",
+          "1b3a82e1c4453ff5d677dd643bedd0f2390e056db908dd28c0c47e40883abb4f",
+          "36ded85ba2e298ce04ee99744b65856998d903d76bce23d7379ea273b021fedd",
+          "535290bb9bf9b9ff933ab1a1fa33d11678904f83941f3c70bbdaa0d575252597",
+          "a32a28ac2d426af5031a87b331c194e4a57c5ae3c3e9f3265279964540dba0ae",
+          "b23121aeb1ba7e20a8ff5756336ab2c8a955ece1dc7fc4933c68bf3fd8104ae4",
+          "befbcc5a26c9461e3ab0453938895e97034551267e47bc99b9884d6b3ac45183",
+          "f948f9fc1e6516ab111ba1a55ee37a95a59f4990f919ec7f2205e4a50d69f817"
+        ],
+        "negative": "apps.apple.com 和 fakeapp.apple.com 均不属于 app.apple.com。普通 Apple 服务保留原策略。",
+        "result": "accept",
+        "tests": "Core 同版模块逐项比对，回归与全表首命中、单表增删及子域边界复核。Surge 配置检查和 Mihomo 加载通过。"
+      },
+      {
+        "evidence": "https://github.com/Kianuni/AppleFlow/blob/cdd942851159229da6e461864e3d3400d67866b6/rules/surge/Apple-PCC.list#L2-L23",
+        "impact": "已有 Cloudflare、Fastly 两个专用 Apple Relay 精确项按官方升级为后缀，删除冗余精确项，本域保持原组。",
+        "items": [
+          "048222a29d8ec897b44feb74793f04b8c3a74d8a8339c453c487bc58bde0383a",
+          "140d4dd98c63657ada8e84acfdfdcad18021de20b22ca5d365670a38d5fd8506",
+          "6381613b2aa8be426ef7103de2cb2ef7517f745531d758ac77ed080ca8310da3",
+          "6be0a09528935127756ceee061a2a7addfead8921878f3c749beaa91ca278c67",
+          "a4c2a75ff20704e39ba0bf8030f047500120c4eb472999124c4fa5029b6f5a55",
+          "e27a7c3dc6b279d0e6e250ce255f2d66bf382d0138941a6554d541b4638426da"
+        ],
+        "negative": "绝不扩大到整个 cloudflare.com 或 fastly-edge.com。冒名后缀不匹配。",
+        "result": "accept",
+        "tests": "Core 同版模块逐项比对，回归与全表首命中、单表增删及子域边界复核。Surge 配置检查和 Mihomo 加载通过。"
+      },
+      {
+        "evidence": "https://github.com/Kianuni/AppleFlow/blob/cdd942851159229da6e461864e3d3400d67866b6/rules/surge/Apple-PCC.list#L2-L23",
+        "impact": "仅将 apple-relay.akamaized.net 和 cp4.cloudflare.com 及其子域纳入 AppleAI。",
+        "items": [
+          "2d53cc26948670c4808797d98629cbcd68d8378605ee8684123e3d5a9d0c8db4",
+          "5ef8fcb9b52065fc0121049afc6b2eb8d58647533c56499ccdcab1784f86053b",
+          "6e1fb6dde34301ab940e8b97e3dc241c61f907cc63c8fa6054e72bac139ee1eb",
+          "86ea2eb6ed418ad16bf33eb3fa7772e85db1d70c00dc36828b6bb9d270b768d8",
+          "acb1b2426d3e2cd11311da8c897411dfca08172343e134bc7b64947b95bc7b83",
+          "c70bda3615ecc4876904439ee78f201efd43b39cdaae87723be3063a34be5ac5"
+        ],
+        "negative": "普通 Cloudflare 验证、其他 Akamai 客户域名均保持原分组。",
+        "result": "accept",
+        "tests": "Core 同版模块逐项比对，回归与全表首命中、单表增删及子域边界复核。Surge 配置检查和 Mihomo 加载通过。"
+      }
+    ],
+    "module": "https://github.com/Kianuni/AppleFlow/blob/cdd942851159229da6e461864e3d3400d67866b6/modules/AppleFlow.sgmodule#L10-L40",
+    "request": "f93e0473b5735242b0dd021dba79708b609042fb0fc5672cc26cfa4d1939f99f",
+    "reviewer": "AI technical review",
+    "scope": "Core only, locked inputs and 47 public tables. No claim of live service or external module validation."
+  },
+  "items": 23,
+  "reasons": [],
+  "request": "f93e0473b5735242b0dd021dba79708b609042fb0fc5672cc26cfa4d1939f99f",
+  "state": "REVIEWED"
+}

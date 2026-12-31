@@ -1,0 +1,225 @@
+{
+  "baseline": "6c1ca65d04e461827c28cf3376425cab2a965adc7ba9b6117cec97b6dbe9e540",
+  "items": {
+    "048222a29d8ec897b44feb74793f04b8c3a74d8a8339c453c487bc58bde0383a": [
+      "changes",
+      "*.apple-relay.fastly-edge.com",
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "095e63ca3d4e0300d91026342ce949e607e34338447b14dde270e9702d4c91e6": [
+      "changes",
+      "smp-device-content.apple.com",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "140d4dd98c63657ada8e84acfdfdcad18021de20b22ca5d365670a38d5fd8506": [
+      "changes",
+      "*.apple-relay.cloudflare.com",
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "15f61ea6a90b61c11e4b342c23e44bb59f9f826b786df678617e3424b7774170": [
+      "changes",
+      "app.apple.com",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "1a208d204e9e05f574765bad30bc8feb84c3b2047e44c139ac750ac4838c469e": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN,mask-api.fe2.apple-dns.net"
+    ],
+    "1b3a82e1c4453ff5d677dd643bedd0f2390e056db908dd28c0c47e40883abb4f": [
+      "changes",
+      "*.app.apple.com",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "2d53cc26948670c4808797d98629cbcd68d8378605ee8684123e3d5a9d0c8db4": [
+      "changes",
+      "apple-relay.akamaized.net",
+      [
+        "-",
+        "-"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "36ded85ba2e298ce04ee99744b65856998d903d76bce23d7379ea273b021fedd": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN-SUFFIX,smp-device-content.apple.com"
+    ],
+    "535290bb9bf9b9ff933ab1a1fa33d11678904f83941f3c70bbdaa0d575252597": [
+      "derived",
+      "*.ss-cleanup-proxy-prod.us-east-1m.app.apple.com",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "5ef8fcb9b52065fc0121049afc6b2eb8d58647533c56499ccdcab1784f86053b": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN-SUFFIX,apple-relay.akamaized.net"
+    ],
+    "6381613b2aa8be426ef7103de2cb2ef7517f745531d758ac77ed080ca8310da3": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN-SUFFIX,apple-relay.fastly-edge.com"
+    ],
+    "6be0a09528935127756ceee061a2a7addfead8921878f3c749beaa91ca278c67": [
+      "rule",
+      "AppleAI",
+      "removed",
+      "DOMAIN,apple-relay.cloudflare.com"
+    ],
+    "6e1fb6dde34301ab940e8b97e3dc241c61f907cc63c8fa6054e72bac139ee1eb": [
+      "changes",
+      "*.cp4.cloudflare.com",
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "86ea2eb6ed418ad16bf33eb3fa7772e85db1d70c00dc36828b6bb9d270b768d8": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN-SUFFIX,cp4.cloudflare.com"
+    ],
+    "a32a28ac2d426af5031a87b331c194e4a57c5ae3c3e9f3265279964540dba0ae": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com"
+    ],
+    "a4c2a75ff20704e39ba0bf8030f047500120c4eb472999124c4fa5029b6f5a55": [
+      "rule",
+      "AppleAI",
+      "removed",
+      "DOMAIN,apple-relay.fastly-edge.com"
+    ],
+    "acb1b2426d3e2cd11311da8c897411dfca08172343e134bc7b64947b95bc7b83": [
+      "changes",
+      "*.apple-relay.akamaized.net",
+      [
+        "-",
+        "-"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "b23121aeb1ba7e20a8ff5756336ab2c8a955ece1dc7fc4933c68bf3fd8104ae4": [
+      "changes",
+      "*.smp-device-content.apple.com",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "befbcc5a26c9461e3ab0453938895e97034551267e47bc99b9884d6b3ac45183": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN-SUFFIX,app.apple.com"
+    ],
+    "c70bda3615ecc4876904439ee78f201efd43b39cdaae87723be3063a34be5ac5": [
+      "changes",
+      "cp4.cloudflare.com",
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "e27a7c3dc6b279d0e6e250ce255f2d66bf382d0138941a6554d541b4638426da": [
+      "rule",
+      "AppleAI",
+      "added",
+      "DOMAIN-SUFFIX,apple-relay.cloudflare.com"
+    ],
+    "e7f510d3feef19c327e35a19f815f0d9fa12c8a44b64c5a7d4b59eb1ca749539": [
+      "changes",
+      "mask-api.fe2.apple-dns.net",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "f948f9fc1e6516ab111ba1a55ee37a95a59f4990f919ec7f2205e4a50d69f817": [
+      "changes",
+      "ss-cleanup-proxy-prod.us-east-1m.app.apple.com",
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ]
+  },
+  "manifest": "1253793468e7ef10f07bbf8786ab843d7c71a64f0156dc20c5a02110ed4ff679",
+  "policy": "full-delta-v1",
+  "request": "f93e0473b5735242b0dd021dba79708b609042fb0fc5672cc26cfa4d1939f99f",
+  "sourceLock": "e3526b581da3d79202a5f702959a965e01c03bb303175c522819763ec3f2dc14"
+}

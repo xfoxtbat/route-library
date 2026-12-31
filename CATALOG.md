@@ -11,7 +11,7 @@
 |5|ChinaApps|1450|DIRECT|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/ChinaApps.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/ChinaApps.yaml)|
 |6|AppleLocal|70|DIRECT|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/AppleLocal.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleLocal.yaml)|
 |7|TestFlight|2|Beta|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/TestFlight.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/TestFlight.yaml)|
-|8|AppleAI|12|Intelligence|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/AppleAI.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleAI.yaml)|
+|8|AppleAI|18|Intelligence|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/AppleAI.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleAI.yaml)|
 |9|AppleTV|8|AppleVideo|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/AppleTV.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleTV.yaml)|
 |10|AppleNews|2|News|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/AppleNews.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/AppleNews.yaml)|
 |11|Apple|1054|AppleServices|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/Apple.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Apple.yaml)|

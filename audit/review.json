@@ -1,0 +1,18 @@
+{
+  "addedRoots": [],
+  "changed": 12,
+  "checked": 136553,
+  "comparison": {},
+  "derived": 1,
+  "errors": [],
+  "mixed": 285,
+  "newCoverage": 2,
+  "pins": {
+    "af": "cdd942851159229da6e461864e3d3400d67866b6",
+    "ai": "a4657916e5260c144eb2053ea74d5c91e9511c04",
+    "base": "da2ff54e8a38f9f4895148688274f0ae404e1642",
+    "dlc": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
+    "syn": "6ac6750a147d183cfe259d1d14b0645f67150156"
+  },
+  "unreviewed": 0
+}

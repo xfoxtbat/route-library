@@ -1,144 +1,146 @@
 {
   "changes": {
-    "*.cloud.microsoft": [
+    "*.app.apple.com": [
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "*.apple-relay.akamaized.net": [
+      [
+        "-",
+        "-"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "*.apple-relay.cloudflare.com": [
       [
         "Global",
         "Proxy"
       ],
       [
-        "MicrosoftPriority",
-        "Office"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "*.leagueoflegends.cn": [
-      [
-        "Riot",
-        "RiotGames"
-      ],
-      [
-        "ChinaApps",
-        "DIRECT"
-      ]
-    ],
-    "*.lpl.com.cn": [
-      [
-        "Riot",
-        "RiotGames"
-      ],
-      [
-        "ChinaApps",
-        "DIRECT"
-      ]
-    ],
-    "*.shanghaidisneyresort.com": [
-      [
-        "Disney",
-        "DisneyVideo"
-      ],
-      [
-        "ChinaApps",
-        "DIRECT"
-      ]
-    ],
-    "*.teams.microsoft.com": [
-      [
-        "MicrosoftLocal",
-        "DIRECT"
-      ],
-      [
-        "MicrosoftPriority",
-        "Office"
-      ]
-    ],
-    "cloud.microsoft": [
+    "*.apple-relay.fastly-edge.com": [
       [
         "Global",
         "Proxy"
       ],
       [
-        "MicrosoftPriority",
-        "Office"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "graph.microsoft.com": [
+    "*.cp4.cloudflare.com": [
       [
-        "MicrosoftLocal",
-        "DIRECT"
+        "Global",
+        "Proxy"
       ],
       [
-        "MicrosoftPriority",
-        "Office"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "leagueoflegends.cn": [
+    "*.smp-device-content.apple.com": [
       [
-        "Riot",
-        "RiotGames"
+        "Apple",
+        "AppleServices"
       ],
       [
-        "ChinaApps",
-        "DIRECT"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "lpl.com.cn": [
+    "app.apple.com": [
       [
-        "Riot",
-        "RiotGames"
+        "Apple",
+        "AppleServices"
       ],
       [
-        "ChinaApps",
-        "DIRECT"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "scholar.google.cn": [
+    "apple-relay.akamaized.net": [
       [
-        "GoogleCN",
-        "DIRECT"
+        "-",
+        "-"
       ],
       [
-        "GooglePriority",
-        "Search"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "services.googleapis.cn": [
+    "cp4.cloudflare.com": [
       [
-        "Google",
-        "Search"
+        "Global",
+        "Proxy"
       ],
       [
-        "GoogleCN",
-        "DIRECT"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "shanghaidisneyresort.com": [
+    "mask-api.fe2.apple-dns.net": [
       [
-        "Disney",
-        "DisneyVideo"
+        "Apple",
+        "AppleServices"
       ],
       [
-        "ChinaApps",
-        "DIRECT"
+        "AppleAI",
+        "Intelligence"
       ]
     ],
-    "teams.microsoft.com": [
+    "smp-device-content.apple.com": [
       [
-        "MicrosoftLocal",
-        "DIRECT"
+        "Apple",
+        "AppleServices"
       ],
       [
-        "MicrosoftPriority",
-        "Office"
+        "AppleAI",
+        "Intelligence"
+      ]
+    ],
+    "ss-cleanup-proxy-prod.us-east-1m.app.apple.com": [
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
       ]
     ]
   },
-  "checkedBases": 136548,
+  "checkedBases": 136553,
   "cidrAdded": [],
   "cidrRemoved": [],
   "counts": {
-    "multi": 6027,
-    "multiGroup": 5871
+    "multi": 6031,
+    "multiGroup": 5875
+  },
+  "derived": {
+    "*.ss-cleanup-proxy-prod.us-east-1m.app.apple.com": [
+      [
+        "Apple",
+        "AppleServices"
+      ],
+      [
+        "AppleAI",
+        "Intelligence"
+      ]
+    ]
   },
   "mixedCount": 285,
-  "newBases": 136548,
-  "oldBases": 136545
+  "newBases": 136553,
+  "oldBases": 136548
 }

@@ -204,6 +204,22 @@
       "sha256": "2a506ba63d660af0132da3baf18994b144752150531a3c7c2eaa30f76b459439",
       "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/6ac6750a147d183cfe259d1d14b0645f67150156/Rules/Surge/Zhihu/Zhihu.list"
     },
+    "afCore": {
+      "sha256": "135726273da1fa99bd40f8992c6eb9aa1af40e1f04d9e39bcfddb261b15ba6fa",
+      "url": "https://raw.githubusercontent.com/Kianuni/AppleFlow/cdd942851159229da6e461864e3d3400d67866b6/modules/AppleFlow.sgmodule"
+    },
+    "afLicense": {
+      "sha256": "4803344798b735e303ef2ceea920f733b357b50ab1d23f3798762d80e82900cd",
+      "url": "https://raw.githubusercontent.com/Kianuni/AppleFlow/cdd942851159229da6e461864e3d3400d67866b6/LICENSE"
+    },
+    "afPCC": {
+      "sha256": "f50cf720140bd30ccf8452e4ffc38cc7ef5ab438194253530a888393190da13d",
+      "url": "https://raw.githubusercontent.com/Kianuni/AppleFlow/cdd942851159229da6e461864e3d3400d67866b6/rules/surge/Apple-PCC.list"
+    },
+    "afSiri": {
+      "sha256": "e13c279fdf377d23848fb51a3452a350730574bf091ef3ec000f7ba959c49d22",
+      "url": "https://raw.githubusercontent.com/Kianuni/AppleFlow/cdd942851159229da6e461864e3d3400d67866b6/rules/surge/Siri-Direct.list"
+    },
     "anthropic": {
       "sha256": "8ab4efdfd3df532a1544c58f76a20171590bdedea17a549ed058fd3e0f08103b",
       "url": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/a4657916e5260c144eb2053ea74d5c91e9511c04/rules/surge/anthropic.list"
@@ -546,6 +562,7 @@
     }
   },
   "pins": {
+    "af": "cdd942851159229da6e461864e3d3400d67866b6",
     "ai": "a4657916e5260c144eb2053ea74d5c91e9511c04",
     "base": "da2ff54e8a38f9f4895148688274f0ae404e1642",
     "dlc": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",

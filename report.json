@@ -1,8 +1,8 @@
 {
-  "cases": 232,
+  "cases": 369,
   "counts": {
     "Apple": 1054,
-    "AppleAI": 12,
+    "AppleAI": 18,
     "AppleLocal": 70,
     "AppleNews": 2,
     "AppleTV": 8,
@@ -52,6 +52,11 @@
   "overlap": 105,
   "sets": 47,
   "skipped": {
+    "ai:DOMAIN-KEYWORD": 10,
+    "ai:IP-ASN": 4,
+    "ai:IP-CIDR": 8,
+    "ai:IP-CIDR6": 4,
+    "ai:PROCESS-NAME": 37,
     "comparison:DOMAIN-KEYWORD": 272,
     "comparison:DOMAIN-WILDCARD": 20,
     "comparison:IP-ASN": 2,
@@ -65,5 +70,5 @@
     "regexp": 7,
     "shared-cdn": 6
   },
-  "total": 140887
+  "total": 140893
 }

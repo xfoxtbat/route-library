@@ -1,0 +1,4 @@
+domain_set:
+  - "news-client-search.apple.com"
+domain_suffix_set:
+  - "news.apple.com"

@@ -1,0 +1,49 @@
+{
+  "githubLegacyMissing": 0,
+  "githubLiteralDigest": "a7cd46169dbd76ec24345ccb4ef6a171a5e650fe32bd988288e5b02810ff6f52",
+  "githubWithLegacyDigest": "a7cd46169dbd76ec24345ccb4ef6a171a5e650fe32bd988288e5b02810ff6f52",
+  "migrations": {},
+  "pins": {
+    "af": "cdd942851159229da6e461864e3d3400d67866b6",
+    "ai": "a4657916e5260c144eb2053ea74d5c91e9511c04",
+    "base": "da2ff54e8a38f9f4895148688274f0ae404e1642",
+    "dlc": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
+    "syn": "6ac6750a147d183cfe259d1d14b0645f67150156"
+  },
+  "skipped": {
+    "ai:DOMAIN-KEYWORD": 10,
+    "ai:IP-ASN": 4,
+    "ai:IP-CIDR": 8,
+    "ai:IP-CIDR6": 4,
+    "ai:PROCESS-NAME": 37,
+    "comparison:DOMAIN-KEYWORD": 272,
+    "comparison:DOMAIN-WILDCARD": 20,
+    "comparison:IP-ASN": 2,
+    "comparison:IP-CIDR": 1350,
+    "comparison:IP-CIDR6": 113,
+    "comparison:OR": 1,
+    "comparison:PROCESS-NAME": 44,
+    "comparison:URL-REGEX": 7,
+    "comparison:USER-AGENT": 53,
+    "include": 80,
+    "regexp": 7,
+    "shared-cdn": 6
+  },
+  "trust": {
+    "errors": [],
+    "form": "old",
+    "otherRegex": {
+      "Disney": "9082a4594753643bb46b120bb536ae0a80dff4abe9474f833993dfb82d929f55",
+      "Google": "c6a0fe506375cd0cd19b4ab9188e20afea23417900428634028cd9067716e0ee",
+      "Netflix": "7b50e7ad3120c539026e5f8b7e3a4027adface043967858549b960f9a17b1ed1",
+      "dlc/google-play": "220d4502f93e4da1c249aabc93183f35fdf4e4673ef8304713573d520fef5642",
+      "dlc/netflix": "d3736e1058caba706ba7c088c0d752973019776460780dfb261ccb3471547661",
+      "dlc/ookla-speedtest": "39f4822521dd8ddc5903635c788d71f443d5636016ba2739530c4dfcede2ebb4"
+    },
+    "signatures": {
+      "dlc/github": "bfba84043366d1797c3bb9cfe40d76d4eb9bccdac22b6dfd0b4359c4c66bc98c",
+      "syn/GitHub": "8ff8d98f3bdca4987598fa68102e34548430ffcd59d892d71c7b4a00340212eb",
+      "syn/Microsoft": "ec3d22b88c87ce3acfd3e172c4a9124f7ee423fda041b88ed89d6e01375b8ed1"
+    }
+  }
+}

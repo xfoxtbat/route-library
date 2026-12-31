@@ -1,0 +1,12 @@
+payload:
+  - "dl.google.com"
+  - "dl.l.google.com"
+  - "fonts.googleapis.com"
+  - "fonts.gstatic.com"
+  - "services.googleapis.cn"
+  - "+.g.cn"
+  - "+.gkecnapps.cn"
+  - "+.google.cn"
+  - "+.googlecnapps.cn"
+  - "+.gstatic.cn"
+  - "+.gstaticcnapps.cn"

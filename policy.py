@@ -34,6 +34,10 @@ group('Meta','SocialOther','facebook instagram threads whatsapp')
 group('Discord','Community','discord')
 group('Reddit','Community','reddit')
 group('GitHub','Code','github','github.com githubusercontent.com githubassets.com ghcr.io')
+# DLC github and Synlence GitHub now use numeric regexes. Preserve only
+# the 20 previously published exact hosts, never the shared storage suffix.
+GITHUB_RESULTS = {f'productionresultssa{i}.blob.core.windows.net' for i in range(20)}
+plan['GitHub'][2].extend('='+h for h in sorted(GITHUB_RESULTS))
 group('Docker','Containers','docker','docker.com docker.io')
 group('OneDrive','Drive','onedrive')
 group('MicrosoftLocal','DIRECT',extra='microsoft.com windowsupdate.com windowsupdate.microsoft.com')
@@ -82,3 +86,62 @@ for priority, before, parent, patterns in [
     order = list(plan)[:-1]
     order.insert(order.index(before), priority)
     plan = OrderedDict((key, plan[key]) for key in order)
+
+# Keep the published first matches until each new upstream change is reviewed.
+# Exceptions are group-specific and retain the original match type.
+DEFERRED_ADDITIONS = {
+    # Keep the pre-existing China and ChinaMedia matches for this source update.
+    'ChinaAI': {('DOMAIN-SUFFIX', 'runninghub.cn'), ('DOMAIN-SUFFIX', 'updream.cn'),
+                ('DOMAIN', 'updream.bilibili.com'), ('DOMAIN', 'rh-images.xiaoyaoyou.com'),
+                ('DOMAIN', 'rh-canvas-files.xiaoyaoyou.com'), ('DOMAIN', 'rh-canvas-static.xiaoyaoyou.com')},
+    'ChinaApps': {('DOMAIN-SUFFIX', h) for h in ('aipage.cn','tencentmaas.com','bcehost.com')},
+    'Gemini': {('DOMAIN-SUFFIX', 'google.ai'), ('DOMAIN', 'lh3.googleusercontent.com'),
+               ('DOMAIN', 'jetski-webchannel.googleapis.com'),
+               ('DOMAIN', 'antigravity-cli-auto-updater-974169037036.us-central1.run.app')},
+    'China': {('DOMAIN-SUFFIX', 'lovart.ai')},
+}
+RETAINED_RULES = {'Global': {('DOMAIN-SUFFIX', 'lovart.ai')},
+                  'China': {('DOMAIN-SUFFIX', 'wang')}}
+
+# Hold reviewed candidates outside the published set pending a separate decision.
+STAGED_SUFFIXES = {
+    "China": [
+        "allsaints.group",
+        "allsaints.site",
+        "allsaints.tv",
+        "allsaintsm.com",
+        "asofme.com",
+        "asofone.com",
+        "asofone.xyz",
+        "baiduyijian.com",
+        "cddyjy.com",
+        "cgsan.com",
+        "cysuo.com",
+        "doubao.link",
+        "kdgalaxy.com",
+        "qianwenaiapi.com",
+        "tencentcloudmaas.com"
+    ],
+    "ChinaAI": [
+        "doubao.link"
+    ],
+    "ChinaApps": [
+        "baiduyijian.com",
+        "cysuo.com",
+        "tencentcloudmaas.com"
+    ],
+    "Global": [
+        "int-azure-api.net",
+        "nano.org",
+        "regprivate.ru",
+        "utopia.cool",
+        "v2ex.pro",
+        "vneshtbank.ru",
+        "windows-ppe.net"
+    ],
+    "Microsoft": [
+        "windows-ppe.net"
+    ]
+}
+for category, suffixes in STAGED_SUFFIXES.items():
+    DEFERRED_ADDITIONS.setdefault(category, set()).update(('DOMAIN-SUFFIX', item) for item in suffixes)

@@ -1,0 +1,4 @@
+domain_suffix_set:
+  - "microsoft.com"
+  - "windowsupdate.com"
+  - "windowsupdate.microsoft.com"

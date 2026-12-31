@@ -1,0 +1,4 @@
+domain_set:
+  - "beta.apple.com"
+domain_suffix_set:
+  - "testflight.apple.com"

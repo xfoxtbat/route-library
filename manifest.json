@@ -1,0 +1,4843 @@
+{
+  "resources": [
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 1054,
+      "format": "text",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Apple.list",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "e78b0c5073116b319b4a38fde0bfbade2e50aec8a861d6d087db8be5b985067b"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 18,
+      "format": "text",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/AppleAI.list",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "d1acb348497ab0d7ee7f6ca8fa9391bcf417cf9cb2bed8949d6f0ce893beb70c"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 70,
+      "format": "text",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/AppleLocal.list",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "8a1ddad69f4ba51a23ba128a4e4e942354baba2668a2e3bee1c12d014d3d8bc3"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "text",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/AppleNews.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "38c15d5c5d1bc43bd40b4e6714198862ad93d68fe9296362394148d1a0f8be6d"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 8,
+      "format": "text",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/AppleTV.list",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "d2bc7938d66987903cf77126ba02ff3b3ecdf78b368612cf81749c1efa1ef4a0"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 108094,
+      "format": "text",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/China.list",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "90f759d91067af36bcde628b493771a7434d1a498a35910a77fcf46444fe9bfe"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 337,
+      "format": "text",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/ChinaAI.list",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "c0028115c4fe21f23ad4c1ee3d8cbaa6503891f6bff53fe415d6b8f8d35c702f"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 1450,
+      "format": "text",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/ChinaApps.list",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "6d8b1169e37b9978540479cfdd203b23ecbb5ece49c3551f5c1a79f530ed1a1b"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 318,
+      "format": "text",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/ChinaMedia.list",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "e933666ca4b76360b4cf020e75547b0c36ca3568aac67cf3c12475df3fd362ad"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 20,
+      "format": "text",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Claude.list",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "0c23788ad93e9de3c28a5432c9b162bb183f5fe2c7013a8bed5088fb0ab57ef7"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 19,
+      "format": "text",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Copilot.list",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "11bd3c623673a05b9cf5580363a9d150841bc6fc9bf043d194788796f049a722"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 28,
+      "format": "text",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Discord.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "e0cb050b8df52a5aa682cc39ac91d2b613c2975b77fdde7a1214820a7392ded4"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 137,
+      "format": "text",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Disney.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "6a43a7b3d4853c75eaa47f0d551baada81f04e09c3c484a1740a5830f8709c11"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 6,
+      "format": "text",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Docker.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "fa48990e25bde4b0339f425346878da88c2d56be8ae139e000ddc077d6718f23"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "text",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Emby.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "35f25c49d692dec923fb56d6ef1a7b0656c0327488c28fdb2452cd1d20ef4e20"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 65,
+      "format": "text",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Gemini.list",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "6f6301bc5cb28b072eff1110c33622aa292c83d90b5ba425e99d4d879b9f47e6"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 56,
+      "format": "text",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/GitHub.list",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "7f87636ca1c98db3a936cd269cb9d806edd8f2eab938e6229f8a4c625ea7f74b"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 26833,
+      "format": "text",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Global.list",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "11503c4cf6380d107409d0a666cc9ceed4c82f09a277cbcb85bbc1e4525e031c"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 726,
+      "format": "text",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Google.list",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "10656853c99b6cf56647a8beb0d17ede117f6b1c9358b5090bfb5f8a016e8302"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 11,
+      "format": "text",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/GoogleCN.list",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "efbb310b1c7369b2d933a095a3db6ff167edf0a6f098df78bc83d6d27cff5a66"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 1,
+      "format": "text",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/GooglePriority.list",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "ec9bf0d5f8f89c6764dccdd5b9629616a7bc78f6281a887430385fad7823f34a"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 3,
+      "format": "text",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Local.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "7af1728b23558da87a365cf2d9924448e53e772cd9fedebbd966a2356dda8ea0"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 484,
+      "format": "text",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Meta.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "616f9d5d9d03ca3981f0d309677d92a7d68f66a38aa643728f3782ebb37e5c30"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 314,
+      "format": "text",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Microsoft.list",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "7f8e413bbda5e600818f874ccbc41daa483e4efd65172d10ed3732a96ccebc1d"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 3,
+      "format": "text",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/MicrosoftLocal.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "f2db907111bd2ad2038238afd8ccb14df34fac3fba505744e243638fbdcfe060"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 3,
+      "format": "text",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/MicrosoftPriority.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "84179fc4ad28efeed3890ca0366eb80cf2b55a735b70445851ceb5e7ae835e4e"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 24,
+      "format": "text",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Netflix.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 11,
+      "format": "text",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/OneDrive.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 20,
+      "format": "text",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/OpenAI.list",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "5fa0c92226bf239988c2205ccabe38f98f433888a9ae458f5fef853ccbb32a5d"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 25,
+      "format": "text",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/OtherAI.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "ead9ba351dd49b2e97b816f9432f1e0042e1ab010866175150dc7c9f6a6c90ac"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 6,
+      "format": "text",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Overseas.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "38a848fe774db6b58d0769a122985de01111bbd41aa10b81ec2f91c19ca021b1"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 233,
+      "format": "text",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/PayPal.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "e56ad732d813435c8f5f011499b1ff6d3082b314cfdef228c7f28fe7ec4ae272"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 7,
+      "format": "text",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/PikPak.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "8d4a8254dc3d26bae8133c64f174aebfed4f0192f64c6455404bdecb05ab61b8"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 13,
+      "format": "text",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Reddit.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "b201ae4b09541c00bb168f341d4615d65688f068a7bd515ade44ce3d4b2e17de"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 76,
+      "format": "text",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Riot.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "bf9a351136fe28be35a2dd06f57f5e92081419e4d67109ad38989fe55932e0bc"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 20,
+      "format": "text",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Speedtest.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "e70fd38f0ffcd2f43a43601f796c194973b20872cfd8b7d4b2fd52c22d171059"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 28,
+      "format": "text",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Spotify.list",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "f3454fbe8e07e8e143b273332bac6a9965862390d98c80f275f58c77e2fd2e94"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 44,
+      "format": "text",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Steam.list",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "cbb2bb3c9b49c021513f8b0ca67d80aef8d8fee80200b8f8d40db6000b2e2be3"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 18,
+      "format": "text",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Telegram.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "ec660a11f28123b0368c06cf1f3eaa917525c1019cc4e74e4f24107f0aabf9ce"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 11,
+      "format": "text",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Tesla.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "3e8c3aa8ba62f1dce90e0261b0285e6d58666955d0f939602a0f4200d7c7238a"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "text",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/TestFlight.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "79bd648e5d3268f676b9e1a2a71b68ccf87f9b1126b27868eb6e24dde75f3dd3"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 47,
+      "format": "text",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/TikTok.list",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "daa2a25102ef6b973107aff3753ed4bbcfaedfbaf1ee55fedcdd2f7e6daff1f3"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 14,
+      "format": "text",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/WeChat.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "d09858953ee8d3e4d2ce21a3b9ba6dd0c38131351f2b6c97a32811c04bf3dcaa"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "text",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/Wise.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "3d8d43b685c3323e007a041c8d41a24f0b5d65235324bb26a8eae67362c6663f"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 25,
+      "format": "text",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/X.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "03bb0359c4bb51eed179883d36d0aaee193bb307b8c8d05272856d1b76b57c24"
+    },
+    {
+      "behavior": "proxy_rule_set",
+      "client": "Egern",
+      "count": 193,
+      "format": "text",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/dns/YouTube.list",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "4aba744369dd96f9a2bce5136c8f1d278920c7861bfdc8246c5f51f456632063"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 1054,
+      "format": "yaml",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Apple.yaml",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "8f4401a5d72e452daf3fdb264442613b3c8992b8f7b9f8499905c354b875f4f3"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 18,
+      "format": "yaml",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/AppleAI.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "70fba6e74d9ff9665e8eda20a8aedd8694c12f0a5239a8e8bf3b241f673b2493"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 70,
+      "format": "yaml",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/AppleLocal.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "66d1d3174142de22d14132228ba8fec20977e039b7e8bd0df570128094af679f"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "yaml",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/AppleNews.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "87feee7ea7ceb2361ea7a62fe9b39a736625ecdecde70c4b2e9965e4ca4a7d67"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 8,
+      "format": "yaml",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/AppleTV.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "e06112ec970d66a54a556811f62e9c05889fd942f130b2a804a08191daa815ba"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 108094,
+      "format": "yaml",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/China.yaml",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "31304cdb7535d95026664a2b9d44c21538af0f5b079143fa586b8c69e8ca2254"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 337,
+      "format": "yaml",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/ChinaAI.yaml",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "454a9ab96bf460b4bcf63e29d76f2865d7f922ea0950301be017e7090cd39336"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 1450,
+      "format": "yaml",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/ChinaApps.yaml",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "e0b8a25759dfe99e2a051ef52096d46b5087f02a4b88b83b02a5310ae8cdf3e7"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 318,
+      "format": "yaml",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/ChinaMedia.yaml",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "50452b095e5011c4cafcaff5b72bebe55b3196cecb8514bb853aefe16f4b069c"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 20,
+      "format": "yaml",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Claude.yaml",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "2ab1286cb1a61d604f7de986730048114b0d9ee03b7bc091e6ad2a42ed1acc68"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 19,
+      "format": "yaml",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Copilot.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "b8009d9e7ba63003fa961accf463e2ccf98b7d9e0a6c575d6008a5f207f666a8"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 28,
+      "format": "yaml",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Discord.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "b56178650319c0448e32af4d007b2992946802475eb5e132b0fee0aeb210e59d"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 137,
+      "format": "yaml",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Disney.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "b2528444d92c15883bdaf4b736191e9d52dad87367b90b796be4caaad1c1fb59"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 6,
+      "format": "yaml",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Docker.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "980c4afbf52c3a2ac6dce2a718565491975f7c5e3bba324c26d11b0cfb7fdc0e"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "yaml",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Emby.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "ce1ca52b38bb5123f9843fdc8206a43afae5cca466a75903d6d4002fa697a96d"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 65,
+      "format": "yaml",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Gemini.yaml",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "2b6afb3d3a33a157f6ab4d192cfd40f809b90d7def77e039285bb519c675ade7"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 56,
+      "format": "yaml",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/GitHub.yaml",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "df459029cdefa0ff63f1babd99e8da5dd6716eb7994a08a7058d7b0a2b496d09"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 26833,
+      "format": "yaml",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Global.yaml",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "6b7d8677bffdd6a8318b7978d5fd1e4af5d0ac0e452a88865b62ece8b3d13612"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 726,
+      "format": "yaml",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Google.yaml",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "dda18a8fa3fe39e9c9edc1fbd2aa1dca55421ceaaa167e5a41b3c17ffca35659"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 11,
+      "format": "yaml",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/GoogleCN.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "c6bc447d443a4c3e57752d5e08f1537aa2855c977f07f6d4083fa1c767b4f375"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 1,
+      "format": "yaml",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/GooglePriority.yaml",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "4e5ef4c000e30db17d4e741be01234be7a2bc68e9ae1c7a3e656813a50c98597"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 3,
+      "format": "yaml",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Local.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "66a911cd4d57544da98f87315a847a14b7a5cb914d56961636e41384d54f67c5"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 484,
+      "format": "yaml",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Meta.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "15b435704d785bcb3bae7397953bd4471d916c350c53dcf99569d16075f146e1"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 314,
+      "format": "yaml",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Microsoft.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "d88b655d6d51c2c4fb57bb7782a8e1d3864f85d498ccc63df55ee86bf9511ced"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/MicrosoftLocal.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "98f8cdaee076e00f0cc0390fb81ff00268c33c56abb73adbf1f023ebd1e4f5f4"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/MicrosoftPriority.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "4e2b49d845d1c0ab3cd24d3f5484565c17b8e60e4dd8ed671792177f0d766313"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 24,
+      "format": "yaml",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Netflix.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "2a150b228580eecb133a5d91980f72b008b2f5572a7587716434a9c8660f1aa2"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 11,
+      "format": "yaml",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/OneDrive.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "a56c557f5ebbd0175ca0e7cf92311ffe431784cb7f0717bbc0f68ab4eabe07e8"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 20,
+      "format": "yaml",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/OpenAI.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "2105bf9edd845953488f7b8ae2de1ee75fcb61bedf59b6aba9d462e7d1fb7d41"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 25,
+      "format": "yaml",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/OtherAI.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "01dabe474039b0326903272e2a20b6506ffe45e6ddc4212d38ffd7aef776bc08"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 6,
+      "format": "yaml",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Overseas.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "4443fac7a33b11367abc00d445d504b5a818293071e523901475d1710fdf07ec"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 233,
+      "format": "yaml",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/PayPal.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "4f8f648cfa99cb966be555951c487fc9fe12b55384d63bdc4593cdd46a76eb68"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 7,
+      "format": "yaml",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/PikPak.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "54cf90d39ed243cec7ea7f09789c8d78e4fc652e763ae195caa09ce417a36a18"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 13,
+      "format": "yaml",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Reddit.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "589eab0783239cb20ac51269111afec374cf8c870cf58a7a5c653788c0e11305"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 76,
+      "format": "yaml",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Riot.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "3875ead238ed3cb2015b90c89b6f1bd07e6a4c6f359eb9eeca4bb3e79eef88b2"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 20,
+      "format": "yaml",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Speedtest.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "1efde329c16e4790ec558e5bf142717bb4f8673f04a6d162936d18c03380516e"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 28,
+      "format": "yaml",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Spotify.yaml",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "8beb862d46902bc12fa197823ad112fe800cf4c748e5540e243982cb6fdd03ec"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 44,
+      "format": "yaml",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Steam.yaml",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "b50d702db588726c0ac8e48e1b8e50c65fb68273c355ff7844481851ad46bd29"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 18,
+      "format": "yaml",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Telegram.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "fe498be4f879fc0339ebd1a550b23310096168e6f0c64c8276edca8863f8993a"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 12,
+      "format": "yaml",
+      "group": "TelegramIP",
+      "no_resolve": true,
+      "no_resolve_at": "root",
+      "path": "egern/rules/TelegramIP.yaml",
+      "semantics": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "sha256": "1fe837523b39878a385117914ffe3158c88611f30cb12382f10a9938c2a4dc6e"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 11,
+      "format": "yaml",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Tesla.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "564cb10d7fda3b43c0cc2b4b242577cd30dfc620aaea2a73afdc928239097a73"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "yaml",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/TestFlight.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "56fe39edc1612d3be15909d366c4161123d7ae23d9b779f6a83a94b63e617a4a"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 47,
+      "format": "yaml",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/TikTok.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "fe6d218ebf8193e977c3a27b65c0296b8cf2e4f91b2ace868c543960917a74d6"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 14,
+      "format": "yaml",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/WeChat.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "7fc9f7d003fcfe83a585f7a311195ce2b4b4feadf17f9417d87713e0399745ee"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 2,
+      "format": "yaml",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/Wise.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "2e9972901e6e5293fd1c373e2d3b65162dd9d6e948525e40c3b8bebfe32556e9"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 25,
+      "format": "yaml",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/X.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "9af79ba225621455047b41b8a94514b212bb1dc5391ea576abc7f492b7f84c9f"
+    },
+    {
+      "behavior": "rule_set",
+      "client": "Egern",
+      "count": 193,
+      "format": "yaml",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "egern/rules/YouTube.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "9d4837f2806d858334db04a25ca486adb3e9a328db867ebcaf963a5038dbab61"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 1054,
+      "format": "yaml",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Apple.yaml",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "0bebaba01308fe1939523a4d502fbd3b43b557e96391b51c52506bc2a9f99d9f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 18,
+      "format": "yaml",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/AppleAI.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "4f1fe0d01e0d65046dc23dbe1ea36c2613a865941113e0c1a1b278b838099406"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 70,
+      "format": "yaml",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/AppleLocal.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "3da5e57056c2f3bcd16e9f2f0f7de7f76159c202a356d13ffc4b3d3386ee6b63"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/AppleNews.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "2f6e5f40a5456b9309b48b77209294f6ac80e138c8c1c0418fa4f3c30cc6ab2a"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 8,
+      "format": "yaml",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/AppleTV.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "fef01ebd4e911956e22064fd0e5bcffa37161a91afbdd6a8739a8eda41297bcb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 108094,
+      "format": "yaml",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/China.yaml",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "07a6952d1e03d87dc135a6f741bf07fbbfe58daa4ea9fee036dc7bbfe6c60f7b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 337,
+      "format": "yaml",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/ChinaAI.yaml",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "e549d9c12c7bb22e19d1d36315cb7007821c0114e85460cd7bcf89f2c828c0cb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 1450,
+      "format": "yaml",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/ChinaApps.yaml",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "f410b99c18f96a3f0a0759edb7cd59965fc560ea8dd96a12502b77561f1b7f66"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 318,
+      "format": "yaml",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/ChinaMedia.yaml",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "67d812214419c08014ee194f698c53d91370d45689960630309e3ad3bafa5461"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Claude.yaml",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "5ad479e75d6efabf1a80082cd9d3490427c3b6db6c28f8b81bef887809c1b448"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 19,
+      "format": "yaml",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Copilot.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "6cc83b0a2b75b2e52b17c43143967cab6927923562ad5edab5199286077ae04e"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 28,
+      "format": "yaml",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Discord.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "00e96c3516a207812ad9e87cc312c661cf9c1a1092cfe5e466e2f35fc1f1dff9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 137,
+      "format": "yaml",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Disney.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "9b20b59249bf964e548cc72c88f57dc1b701f5e60da60f60b32195581115313f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 6,
+      "format": "yaml",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Docker.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "0c562e523a4966b8d07ebe6c750ffcc6739a74efdfeee7193bf88f2149dbb392"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Emby.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "19a55625e9430f57fc627963ae0477af0baa1b8269bcbfbb73a0f2c4b94551ee"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 65,
+      "format": "yaml",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Gemini.yaml",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "3603de72a8bf443a604ffc8925f9e8b08ac12cb3102a9ea32e516a54b4b7c23b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 56,
+      "format": "yaml",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/GitHub.yaml",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "b82fb36730c8aad7c3e18d3642ddc0740f37c76e28a2c49356329cddfc2f9ba9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 26833,
+      "format": "yaml",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Global.yaml",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "3505fd5e6cbf431d2d1937b9f5a34a9f26584946aabf6e5c611c45cb4d580410"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 726,
+      "format": "yaml",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Google.yaml",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "b218f77c7c39be5a679e3970ef7e1f2a9b18e858c4b9e9bb41d8450507b94c09"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/GoogleCN.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "cc8e0aab717faa749f0f5cc9c2732fda9ec3b366cc5b60275ac9d6b24ab0f419"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 1,
+      "format": "yaml",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/GooglePriority.yaml",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "2e769e281e880d50010460cafc4d387188a18ac61a2e19205c32d789a8283fd4"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Local.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "79036eff66f00b0b5b19234a558d0610d854734d114e2698e801658fb8e12a43"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 484,
+      "format": "yaml",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Meta.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "c700f0c5c3e7a1532a5f8c1b24d301b8f854ca86063ec67a53b6d73010fc3917"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 314,
+      "format": "yaml",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Microsoft.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "9fe9541f459f75c4e4d8d6c90c16bb9b5cec7b43163b92d614de37f9613fbe0d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/MicrosoftLocal.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "c6ead65a6ed02ae3384b1e0875864daf468ea872c47906fdaf9521f55f9bffd9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/MicrosoftPriority.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "8a82002e9c9e08e05bce3fb9d5af1da36366bae480baf800f73af2689ffe18eb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 24,
+      "format": "yaml",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Netflix.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/OneDrive.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "562df2b4a29b73621649989278b94bba30311e000a4d9dd40286fcf39244a3dd"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/OpenAI.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "47d17cf837de08e861fa9a4bdec2c29f689062edd5eecc55fcd850a60476f949"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 25,
+      "format": "yaml",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/OtherAI.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "b13feebdd9ffb9400bde6324958e9365b8a3163c702c982872ba556bc19d1a2f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 6,
+      "format": "yaml",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Overseas.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "74c4ebf721f69638e2865a82bfc99f297ae69018ac0e69956231f7674e49cece"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 233,
+      "format": "yaml",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/PayPal.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "b694869f5deb3dc2e765ba36c6a704e21635d19177a11d06b9fa38e1322f44ad"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 7,
+      "format": "yaml",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/PikPak.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "793ce2d46be73aa3d7c14f039e267ebdc181055a91c9978d1bc7f7647c0429ce"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 13,
+      "format": "yaml",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Reddit.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "08bb935a4f0d1455e16cdfa2880e2f1a7d2f9b619590c4c94bdbd9d38b74c238"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 76,
+      "format": "yaml",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Riot.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "4f691381231bc5c539d4b1eff99871a76afe08da2d3d9206198d083fb26aeb30"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Speedtest.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "ab5662935fd9ff8d3b57842eb6529b615379cd7e3fe272ec22a0f7bb23839b94"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 28,
+      "format": "yaml",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Spotify.yaml",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "bad4057dff33766acf07ef04ad08e5c69035c10b816b7f0a29e82341a939d17f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 44,
+      "format": "yaml",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Steam.yaml",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "03342f8781964aca8393a51c6c4b78e8c28ca5dc5b7bc708fbc66a5aafda8e92"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 18,
+      "format": "yaml",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Telegram.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "31dc7e6384143413081e7cfaa7258e96eb018cf16cd13478d97a3f68b6cc346b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 12,
+      "format": "yaml",
+      "group": "TelegramIP",
+      "no_resolve": true,
+      "no_resolve_at": "reference",
+      "path": "mihomo/TelegramIP.yaml",
+      "semantics": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "sha256": "698d42036bac2945634270292b2dbd700c263862a909e5c565e702a9cdc4bd03"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Tesla.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "fe1c8001a5dc3bd7629222660e2029123f099719d12567d1146fd2cfead43d7d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/TestFlight.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "b6d76496b42067e0a642dc5b0c300bbf5aa8bfc8b5b9df35959ba9e2da8c57d2"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 47,
+      "format": "yaml",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/TikTok.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "66b3263376bbae80842d7f9b619f6e8c4ce03426e138b277b3398d36a2b95a4b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 14,
+      "format": "yaml",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/WeChat.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "684ea6f1605e29dcbdc3e4f83709a22d11dbc89752fc952c147c01cc1bf259ac"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/Wise.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "7599ed36b5529e00ed38689d251a9f27ca938a5d11adfb2e98a3362cc5231fb9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 25,
+      "format": "yaml",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/X.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "add4838252d68d8f2ee5991a5db67c8a8dcf8d166208f4ed53f5a74bf722d34b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 193,
+      "format": "yaml",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/YouTube.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "4960e8675e0c18bc23aafcb73bd7c0e3bce18a2f5139fa2c82bb37292b15e4bb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 1054,
+      "format": "yaml",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Apple.yaml",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "0bebaba01308fe1939523a4d502fbd3b43b557e96391b51c52506bc2a9f99d9f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 18,
+      "format": "yaml",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/AppleAI.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "4f1fe0d01e0d65046dc23dbe1ea36c2613a865941113e0c1a1b278b838099406"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 70,
+      "format": "yaml",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/AppleLocal.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "3da5e57056c2f3bcd16e9f2f0f7de7f76159c202a356d13ffc4b3d3386ee6b63"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/AppleNews.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "2f6e5f40a5456b9309b48b77209294f6ac80e138c8c1c0418fa4f3c30cc6ab2a"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 8,
+      "format": "yaml",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/AppleTV.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "fef01ebd4e911956e22064fd0e5bcffa37161a91afbdd6a8739a8eda41297bcb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 108094,
+      "format": "yaml",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/China.yaml",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "07a6952d1e03d87dc135a6f741bf07fbbfe58daa4ea9fee036dc7bbfe6c60f7b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 337,
+      "format": "yaml",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/ChinaAI.yaml",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "e549d9c12c7bb22e19d1d36315cb7007821c0114e85460cd7bcf89f2c828c0cb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 1450,
+      "format": "yaml",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/ChinaApps.yaml",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "f410b99c18f96a3f0a0759edb7cd59965fc560ea8dd96a12502b77561f1b7f66"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 318,
+      "format": "yaml",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/ChinaMedia.yaml",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "67d812214419c08014ee194f698c53d91370d45689960630309e3ad3bafa5461"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Claude.yaml",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "5ad479e75d6efabf1a80082cd9d3490427c3b6db6c28f8b81bef887809c1b448"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 19,
+      "format": "yaml",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Copilot.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "6cc83b0a2b75b2e52b17c43143967cab6927923562ad5edab5199286077ae04e"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 28,
+      "format": "yaml",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Discord.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "00e96c3516a207812ad9e87cc312c661cf9c1a1092cfe5e466e2f35fc1f1dff9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 137,
+      "format": "yaml",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Disney.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "9b20b59249bf964e548cc72c88f57dc1b701f5e60da60f60b32195581115313f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 6,
+      "format": "yaml",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Docker.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "0c562e523a4966b8d07ebe6c750ffcc6739a74efdfeee7193bf88f2149dbb392"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Emby.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "19a55625e9430f57fc627963ae0477af0baa1b8269bcbfbb73a0f2c4b94551ee"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 65,
+      "format": "yaml",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Gemini.yaml",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "3603de72a8bf443a604ffc8925f9e8b08ac12cb3102a9ea32e516a54b4b7c23b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 56,
+      "format": "yaml",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/GitHub.yaml",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "b82fb36730c8aad7c3e18d3642ddc0740f37c76e28a2c49356329cddfc2f9ba9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 26833,
+      "format": "yaml",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Global.yaml",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "3505fd5e6cbf431d2d1937b9f5a34a9f26584946aabf6e5c611c45cb4d580410"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 726,
+      "format": "yaml",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Google.yaml",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "b218f77c7c39be5a679e3970ef7e1f2a9b18e858c4b9e9bb41d8450507b94c09"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/GoogleCN.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "cc8e0aab717faa749f0f5cc9c2732fda9ec3b366cc5b60275ac9d6b24ab0f419"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 1,
+      "format": "yaml",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/GooglePriority.yaml",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "2e769e281e880d50010460cafc4d387188a18ac61a2e19205c32d789a8283fd4"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Local.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "79036eff66f00b0b5b19234a558d0610d854734d114e2698e801658fb8e12a43"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 484,
+      "format": "yaml",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Meta.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "c700f0c5c3e7a1532a5f8c1b24d301b8f854ca86063ec67a53b6d73010fc3917"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 314,
+      "format": "yaml",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Microsoft.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "9fe9541f459f75c4e4d8d6c90c16bb9b5cec7b43163b92d614de37f9613fbe0d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/MicrosoftLocal.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "c6ead65a6ed02ae3384b1e0875864daf468ea872c47906fdaf9521f55f9bffd9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/MicrosoftPriority.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "8a82002e9c9e08e05bce3fb9d5af1da36366bae480baf800f73af2689ffe18eb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 24,
+      "format": "yaml",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Netflix.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/OneDrive.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "562df2b4a29b73621649989278b94bba30311e000a4d9dd40286fcf39244a3dd"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/OpenAI.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "47d17cf837de08e861fa9a4bdec2c29f689062edd5eecc55fcd850a60476f949"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 25,
+      "format": "yaml",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/OtherAI.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "b13feebdd9ffb9400bde6324958e9365b8a3163c702c982872ba556bc19d1a2f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 6,
+      "format": "yaml",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Overseas.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "74c4ebf721f69638e2865a82bfc99f297ae69018ac0e69956231f7674e49cece"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 233,
+      "format": "yaml",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/PayPal.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "b694869f5deb3dc2e765ba36c6a704e21635d19177a11d06b9fa38e1322f44ad"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 7,
+      "format": "yaml",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/PikPak.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "793ce2d46be73aa3d7c14f039e267ebdc181055a91c9978d1bc7f7647c0429ce"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 13,
+      "format": "yaml",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Reddit.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "08bb935a4f0d1455e16cdfa2880e2f1a7d2f9b619590c4c94bdbd9d38b74c238"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 76,
+      "format": "yaml",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Riot.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "4f691381231bc5c539d4b1eff99871a76afe08da2d3d9206198d083fb26aeb30"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Speedtest.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "ab5662935fd9ff8d3b57842eb6529b615379cd7e3fe272ec22a0f7bb23839b94"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 28,
+      "format": "yaml",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Spotify.yaml",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "bad4057dff33766acf07ef04ad08e5c69035c10b816b7f0a29e82341a939d17f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 44,
+      "format": "yaml",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Steam.yaml",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "03342f8781964aca8393a51c6c4b78e8c28ca5dc5b7bc708fbc66a5aafda8e92"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 18,
+      "format": "yaml",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Telegram.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "31dc7e6384143413081e7cfaa7258e96eb018cf16cd13478d97a3f68b6cc346b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 12,
+      "format": "yaml",
+      "group": "TelegramIP",
+      "no_resolve": true,
+      "no_resolve_at": "reference",
+      "path": "mihomo/classical/TelegramIP.yaml",
+      "semantics": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "sha256": "698d42036bac2945634270292b2dbd700c263862a909e5c565e702a9cdc4bd03"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Tesla.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "fe1c8001a5dc3bd7629222660e2029123f099719d12567d1146fd2cfead43d7d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/TestFlight.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "b6d76496b42067e0a642dc5b0c300bbf5aa8bfc8b5b9df35959ba9e2da8c57d2"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 47,
+      "format": "yaml",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/TikTok.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "66b3263376bbae80842d7f9b619f6e8c4ce03426e138b277b3398d36a2b95a4b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 14,
+      "format": "yaml",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/WeChat.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "684ea6f1605e29dcbdc3e4f83709a22d11dbc89752fc952c147c01cc1bf259ac"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/Wise.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "7599ed36b5529e00ed38689d251a9f27ca938a5d11adfb2e98a3362cc5231fb9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 25,
+      "format": "yaml",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/X.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "add4838252d68d8f2ee5991a5db67c8a8dcf8d166208f4ed53f5a74bf722d34b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Mihomo",
+      "count": 193,
+      "format": "yaml",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/classical/YouTube.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "4960e8675e0c18bc23aafcb73bd7c0e3bce18a2f5139fa2c82bb37292b15e4bb"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 1054,
+      "format": "yaml",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Apple.yaml",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "4374c5d68342c5682745c61a05a18ab0c940ba9a8cc6f8e22bb0e2abbee18ed2"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 18,
+      "format": "yaml",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/AppleAI.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "f8d1a45158424d22d39c717803e996e7d483a3e2ea27b132eedafe745fa8ca3f"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 70,
+      "format": "yaml",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/AppleLocal.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "c495debaf885c4764b101d0953607ca3dba56de6602f40c027b564a11725d565"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/AppleNews.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "b4febd734c0bc257280f0dcb675e8eceb1fa48796106d2145c2eec33a341d984"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 8,
+      "format": "yaml",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/AppleTV.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "6afc0b384991c389b705d7f444676c2384c4a45ae11e7e1c04a0b57fb055a620"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 108094,
+      "format": "yaml",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/China.yaml",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "b6192a3ff9400489ed3747771facc181626382ec7143e23daecb66fa2dffaffb"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 337,
+      "format": "yaml",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/ChinaAI.yaml",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "fd1d18e9da8a5bfc322909c72d4847042756fbbfae5dbb527157c3516163a008"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 1450,
+      "format": "yaml",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/ChinaApps.yaml",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "e87de334fec2a12725471c1b15322d3dcb05c8ea9884c7ef87e83667ada78727"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 318,
+      "format": "yaml",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/ChinaMedia.yaml",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "c9362c3a2605d11221e63dc930b687fb7bdeaa5f0dd59acbbb561e7dacfffc5d"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Claude.yaml",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "4174541fc6286fc7f394cb5c8ec7f419d22bb965d738e53cda53d8ff76fe147f"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 19,
+      "format": "yaml",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Copilot.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "7c5e452c5b15e850c79712fd408c32cb1a4770cfa64ab27a6026fef3b90e0da7"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 28,
+      "format": "yaml",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Discord.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "28cb251b40dcd368077fd942db3343e02e44ebe849bf97513f73c2cdcb564411"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 137,
+      "format": "yaml",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Disney.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "6e94204ac975c49d152be9a859cd9945746a0e7069097f231e0fc74ca801fbc9"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 6,
+      "format": "yaml",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Docker.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "de5f2d8bb068b54d5d02b7aa6a62bc4d4285577d7def3a6d9830277ed3c0a340"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Emby.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "a5e4daed09e14d002aa642eb25c9e722eda2080b521ac9ebeb567afcb3d99f35"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 65,
+      "format": "yaml",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Gemini.yaml",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "c9d072968c9dca8d3a62d1abc6b1c74e80d6de2353c967685bc49d779d8cf484"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 56,
+      "format": "yaml",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/GitHub.yaml",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "86f17d4783619761a8167a5035e45c4c5506bc89424f05e7c99b780ab4ebf2ed"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 26833,
+      "format": "yaml",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Global.yaml",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "157ccef35d97520f7e84f78157f33c59bb10430edd3bca118fd09f6a7bd70656"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 726,
+      "format": "yaml",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Google.yaml",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "4046bdbb873e738ac1fa37fbd73784ba2e7383ffd6e037bebaebe7168bd99520"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/GoogleCN.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "b1c3b91a7ce8b87844a01cd172a4db977db32a2092a0ad565c985d1f1b704a02"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 1,
+      "format": "yaml",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/GooglePriority.yaml",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "9aae53905b3beb1f31af1135ebb3613f7f1d1323f0fbcfa601fd31c92b702afa"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Local.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "481bc0d8f3e4ae9f7316220b3dde7ae133731ccc47ee9e237af8cf5b43c4c529"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 484,
+      "format": "yaml",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Meta.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "f813ae0588ab2455a9ecc30e803258dc5534be4d2ca1c4ff4edb2aa3e8338fd0"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 314,
+      "format": "yaml",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Microsoft.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "5d780a495653932188eda5cab58bae96d02d57fd61357d137275ca61a9fb6143"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/MicrosoftLocal.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "dc76f2d2f478b18158a7d16f753e02c3c4dd0de39642f210da6caf6b78516bc5"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/MicrosoftPriority.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "d035f6245a55abf2f91b1033e67327088ab40b1fe1d520f09ef40aee221a68e8"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 24,
+      "format": "yaml",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Netflix.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "057e54b7103bb3403819d61cab2b2f55f3b2ed8b7f462c5083386c5a8367e706"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/OneDrive.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "608ad6a9a0e31fb5742e31630dbf56df9577e621a2320b0b2d922f2f22c9db31"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/OpenAI.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "dc12e903fa1f9c5f7f7ca8124ea3b48148a3945cfa7d16b420840d975b190e7f"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 25,
+      "format": "yaml",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/OtherAI.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "c08aa304fd79975619a504d1af41d6afbccb4c5f70053ab58cd9b1722477b42f"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 6,
+      "format": "yaml",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Overseas.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "c9142a1281c647de9835a369ecbd0b6f822bab307728fbf3fb72602ae479623d"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 233,
+      "format": "yaml",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/PayPal.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "a8f1e961460c52f919deed24e4c026789a79d231218c84c56593a18b3cafaee8"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 7,
+      "format": "yaml",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/PikPak.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "e22089326b79582afa146ce4222258ca89cd5222eac3ab7225c0527a0c39b0c4"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 13,
+      "format": "yaml",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Reddit.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "7b767f1d17888274354a0cc41cedad302965a554575310d436f511b1a1dd2822"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 76,
+      "format": "yaml",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Riot.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "74dbc96b726e8e42fa6cb92c6a9026596f066868467141db267feabe1fac49b1"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 20,
+      "format": "yaml",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Speedtest.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "fe21054ebc0ef23f81714619419041c230b0a6128ca8975cc7e5c583f61675aa"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 28,
+      "format": "yaml",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Spotify.yaml",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "2e9b146c1f9a2b5f1f77e23d21ee04a3fb309ec9a96912d2fcc6a51b93a92ad8"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 44,
+      "format": "yaml",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Steam.yaml",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "34adacf670c23bd7d56a6348ed2e7f0b26a178e9153a0c28a7a6b55cc3bf489c"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 18,
+      "format": "yaml",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Telegram.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "c0756f6bd29a70276be59db915cfa69a06f1366de3ec0183027adb2a6e241493"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 11,
+      "format": "yaml",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Tesla.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "406c1e02336c7bd2b8780ba37f7fe9301d43474b54d57ca7ac406a098958a5e6"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/TestFlight.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "6dc671ca8b4c20fb2c31d42125fd52bf8bd63f3c1357fe4b43bd41644381d7b2"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 47,
+      "format": "yaml",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/TikTok.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "7e5827cf4875362bbd6e82444019b7a8daf612e768b375e36366d1504d352398"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 14,
+      "format": "yaml",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/WeChat.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "ed374fc9a61bef624948a781ea73c2c7f9e44ee600c3b7b97807d790f7b09a17"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 2,
+      "format": "yaml",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/Wise.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "a6038e634acd35f6561e6deaf43e292573c1fe4f4605961a702cf155a5cc55bf"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 25,
+      "format": "yaml",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/X.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "3070d0a7c4776c91fd8aa7423d695ede51f7e2f6bb35fd83ea2b3fe09546ade0"
+    },
+    {
+      "behavior": "domain",
+      "client": "Mihomo",
+      "count": 193,
+      "format": "yaml",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "mihomo/domain/YouTube.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "1c18b3fe263f42221672e814907d4306b83258cbac20d78214c56eb18d98d43e"
+    },
+    {
+      "behavior": "ipcidr",
+      "client": "Mihomo",
+      "count": 12,
+      "format": "yaml",
+      "group": "TelegramIP",
+      "no_resolve": true,
+      "no_resolve_at": "reference",
+      "path": "mihomo/ipcidr/TelegramIP.yaml",
+      "semantics": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "sha256": "8468e572889c5d55e7dbf398b2666f0237d5a327d6e4b51352a76f6f26b25333"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 1054,
+      "format": "yaml",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Apple.yaml",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "0bebaba01308fe1939523a4d502fbd3b43b557e96391b51c52506bc2a9f99d9f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 18,
+      "format": "yaml",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/AppleAI.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "4f1fe0d01e0d65046dc23dbe1ea36c2613a865941113e0c1a1b278b838099406"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 70,
+      "format": "yaml",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/AppleLocal.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "3da5e57056c2f3bcd16e9f2f0f7de7f76159c202a356d13ffc4b3d3386ee6b63"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 2,
+      "format": "yaml",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/AppleNews.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "2f6e5f40a5456b9309b48b77209294f6ac80e138c8c1c0418fa4f3c30cc6ab2a"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 8,
+      "format": "yaml",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/AppleTV.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "fef01ebd4e911956e22064fd0e5bcffa37161a91afbdd6a8739a8eda41297bcb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 108094,
+      "format": "yaml",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/China.yaml",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "07a6952d1e03d87dc135a6f741bf07fbbfe58daa4ea9fee036dc7bbfe6c60f7b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 337,
+      "format": "yaml",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/ChinaAI.yaml",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "e549d9c12c7bb22e19d1d36315cb7007821c0114e85460cd7bcf89f2c828c0cb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 1450,
+      "format": "yaml",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/ChinaApps.yaml",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "f410b99c18f96a3f0a0759edb7cd59965fc560ea8dd96a12502b77561f1b7f66"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 318,
+      "format": "yaml",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/ChinaMedia.yaml",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "67d812214419c08014ee194f698c53d91370d45689960630309e3ad3bafa5461"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 20,
+      "format": "yaml",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Claude.yaml",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "5ad479e75d6efabf1a80082cd9d3490427c3b6db6c28f8b81bef887809c1b448"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 19,
+      "format": "yaml",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Copilot.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "6cc83b0a2b75b2e52b17c43143967cab6927923562ad5edab5199286077ae04e"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 28,
+      "format": "yaml",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Discord.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "00e96c3516a207812ad9e87cc312c661cf9c1a1092cfe5e466e2f35fc1f1dff9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 137,
+      "format": "yaml",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Disney.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "9b20b59249bf964e548cc72c88f57dc1b701f5e60da60f60b32195581115313f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 6,
+      "format": "yaml",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Docker.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "0c562e523a4966b8d07ebe6c750ffcc6739a74efdfeee7193bf88f2149dbb392"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 2,
+      "format": "yaml",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Emby.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "19a55625e9430f57fc627963ae0477af0baa1b8269bcbfbb73a0f2c4b94551ee"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 65,
+      "format": "yaml",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Gemini.yaml",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "3603de72a8bf443a604ffc8925f9e8b08ac12cb3102a9ea32e516a54b4b7c23b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 56,
+      "format": "yaml",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/GitHub.yaml",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "b82fb36730c8aad7c3e18d3642ddc0740f37c76e28a2c49356329cddfc2f9ba9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 26833,
+      "format": "yaml",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Global.yaml",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "3505fd5e6cbf431d2d1937b9f5a34a9f26584946aabf6e5c611c45cb4d580410"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 726,
+      "format": "yaml",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Google.yaml",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "b218f77c7c39be5a679e3970ef7e1f2a9b18e858c4b9e9bb41d8450507b94c09"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 11,
+      "format": "yaml",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/GoogleCN.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "cc8e0aab717faa749f0f5cc9c2732fda9ec3b366cc5b60275ac9d6b24ab0f419"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 1,
+      "format": "yaml",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/GooglePriority.yaml",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "2e769e281e880d50010460cafc4d387188a18ac61a2e19205c32d789a8283fd4"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 3,
+      "format": "yaml",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Local.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "79036eff66f00b0b5b19234a558d0610d854734d114e2698e801658fb8e12a43"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 484,
+      "format": "yaml",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Meta.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "c700f0c5c3e7a1532a5f8c1b24d301b8f854ca86063ec67a53b6d73010fc3917"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 314,
+      "format": "yaml",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Microsoft.yaml",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "9fe9541f459f75c4e4d8d6c90c16bb9b5cec7b43163b92d614de37f9613fbe0d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/MicrosoftLocal.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "c6ead65a6ed02ae3384b1e0875864daf468ea872c47906fdaf9521f55f9bffd9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 3,
+      "format": "yaml",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/MicrosoftPriority.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "8a82002e9c9e08e05bce3fb9d5af1da36366bae480baf800f73af2689ffe18eb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 24,
+      "format": "yaml",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Netflix.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 11,
+      "format": "yaml",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/OneDrive.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "562df2b4a29b73621649989278b94bba30311e000a4d9dd40286fcf39244a3dd"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 20,
+      "format": "yaml",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/OpenAI.yaml",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "47d17cf837de08e861fa9a4bdec2c29f689062edd5eecc55fcd850a60476f949"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 25,
+      "format": "yaml",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/OtherAI.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "b13feebdd9ffb9400bde6324958e9365b8a3163c702c982872ba556bc19d1a2f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 6,
+      "format": "yaml",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Overseas.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "74c4ebf721f69638e2865a82bfc99f297ae69018ac0e69956231f7674e49cece"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 233,
+      "format": "yaml",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/PayPal.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "b694869f5deb3dc2e765ba36c6a704e21635d19177a11d06b9fa38e1322f44ad"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 7,
+      "format": "yaml",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/PikPak.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "793ce2d46be73aa3d7c14f039e267ebdc181055a91c9978d1bc7f7647c0429ce"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 13,
+      "format": "yaml",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Reddit.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "08bb935a4f0d1455e16cdfa2880e2f1a7d2f9b619590c4c94bdbd9d38b74c238"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 76,
+      "format": "yaml",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Riot.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "4f691381231bc5c539d4b1eff99871a76afe08da2d3d9206198d083fb26aeb30"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 20,
+      "format": "yaml",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Speedtest.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "ab5662935fd9ff8d3b57842eb6529b615379cd7e3fe272ec22a0f7bb23839b94"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 28,
+      "format": "yaml",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Spotify.yaml",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "bad4057dff33766acf07ef04ad08e5c69035c10b816b7f0a29e82341a939d17f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 44,
+      "format": "yaml",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Steam.yaml",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "03342f8781964aca8393a51c6c4b78e8c28ca5dc5b7bc708fbc66a5aafda8e92"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 18,
+      "format": "yaml",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Telegram.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "31dc7e6384143413081e7cfaa7258e96eb018cf16cd13478d97a3f68b6cc346b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 12,
+      "format": "yaml",
+      "group": "TelegramIP",
+      "no_resolve": true,
+      "no_resolve_at": "reference",
+      "path": "reka/TelegramIP.yaml",
+      "semantics": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "sha256": "d52fcb08282c3e008fcfbb2caeca90225217ab94eb33d15f3056c4da17d32154"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 11,
+      "format": "yaml",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Tesla.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "fe1c8001a5dc3bd7629222660e2029123f099719d12567d1146fd2cfead43d7d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 2,
+      "format": "yaml",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/TestFlight.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "b6d76496b42067e0a642dc5b0c300bbf5aa8bfc8b5b9df35959ba9e2da8c57d2"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 47,
+      "format": "yaml",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/TikTok.yaml",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "66b3263376bbae80842d7f9b619f6e8c4ce03426e138b277b3398d36a2b95a4b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 14,
+      "format": "yaml",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/WeChat.yaml",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "684ea6f1605e29dcbdc3e4f83709a22d11dbc89752fc952c147c01cc1bf259ac"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 2,
+      "format": "yaml",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/Wise.yaml",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "7599ed36b5529e00ed38689d251a9f27ca938a5d11adfb2e98a3362cc5231fb9"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 25,
+      "format": "yaml",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/X.yaml",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "add4838252d68d8f2ee5991a5db67c8a8dcf8d166208f4ed53f5a74bf722d34b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Reka",
+      "count": 193,
+      "format": "yaml",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "reka/YouTube.yaml",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "4960e8675e0c18bc23aafcb73bd7c0e3bce18a2f5139fa2c82bb37292b15e4bb"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 1054,
+      "format": "text",
+      "group": "Apple",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Apple.list",
+      "semantics": {
+        "DOMAIN": 247,
+        "DOMAIN-SUFFIX": 807
+      },
+      "sha256": "e78b0c5073116b319b4a38fde0bfbade2e50aec8a861d6d087db8be5b985067b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 18,
+      "format": "text",
+      "group": "AppleAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/AppleAI.list",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "d1acb348497ab0d7ee7f6ca8fa9391bcf417cf9cb2bed8949d6f0ce893beb70c"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 70,
+      "format": "text",
+      "group": "AppleLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/AppleLocal.list",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 63
+      },
+      "sha256": "8a1ddad69f4ba51a23ba128a4e4e942354baba2668a2e3bee1c12d014d3d8bc3"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 2,
+      "format": "text",
+      "group": "AppleNews",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/AppleNews.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "38c15d5c5d1bc43bd40b4e6714198862ad93d68fe9296362394148d1a0f8be6d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 8,
+      "format": "text",
+      "group": "AppleTV",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/AppleTV.list",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "d2bc7938d66987903cf77126ba02ff3b3ecdf78b368612cf81749c1efa1ef4a0"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 108094,
+      "format": "text",
+      "group": "China",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/China.list",
+      "semantics": {
+        "DOMAIN": 44,
+        "DOMAIN-SUFFIX": 108050
+      },
+      "sha256": "90f759d91067af36bcde628b493771a7434d1a498a35910a77fcf46444fe9bfe"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 337,
+      "format": "text",
+      "group": "ChinaAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/ChinaAI.list",
+      "semantics": {
+        "DOMAIN": 159,
+        "DOMAIN-SUFFIX": 178
+      },
+      "sha256": "c0028115c4fe21f23ad4c1ee3d8cbaa6503891f6bff53fe415d6b8f8d35c702f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 1450,
+      "format": "text",
+      "group": "ChinaApps",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/ChinaApps.list",
+      "semantics": {
+        "DOMAIN": 51,
+        "DOMAIN-SUFFIX": 1399
+      },
+      "sha256": "6d8b1169e37b9978540479cfdd203b23ecbb5ece49c3551f5c1a79f530ed1a1b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 318,
+      "format": "text",
+      "group": "ChinaMedia",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/ChinaMedia.list",
+      "semantics": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 315
+      },
+      "sha256": "e933666ca4b76360b4cf020e75547b0c36ca3568aac67cf3c12475df3fd362ad"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 20,
+      "format": "text",
+      "group": "Claude",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Claude.list",
+      "semantics": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 16
+      },
+      "sha256": "0c23788ad93e9de3c28a5432c9b162bb183f5fe2c7013a8bed5088fb0ab57ef7"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 19,
+      "format": "text",
+      "group": "Copilot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Copilot.list",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 5
+      },
+      "sha256": "11bd3c623673a05b9cf5580363a9d150841bc6fc9bf043d194788796f049a722"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 28,
+      "format": "text",
+      "group": "Discord",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Discord.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 26
+      },
+      "sha256": "e0cb050b8df52a5aa682cc39ac91d2b613c2975b77fdde7a1214820a7392ded4"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 137,
+      "format": "text",
+      "group": "Disney",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Disney.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 135
+      },
+      "sha256": "6a43a7b3d4853c75eaa47f0d551baada81f04e09c3c484a1740a5830f8709c11"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 6,
+      "format": "text",
+      "group": "Docker",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Docker.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 4
+      },
+      "sha256": "fa48990e25bde4b0339f425346878da88c2d56be8ae139e000ddc077d6718f23"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 2,
+      "format": "text",
+      "group": "Emby",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Emby.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "35f25c49d692dec923fb56d6ef1a7b0656c0327488c28fdb2452cd1d20ef4e20"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 65,
+      "format": "text",
+      "group": "Gemini",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Gemini.list",
+      "semantics": {
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 32
+      },
+      "sha256": "6f6301bc5cb28b072eff1110c33622aa292c83d90b5ba425e99d4d879b9f47e6"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 56,
+      "format": "text",
+      "group": "GitHub",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/GitHub.list",
+      "semantics": {
+        "DOMAIN": 27,
+        "DOMAIN-SUFFIX": 29
+      },
+      "sha256": "7f87636ca1c98db3a936cd269cb9d806edd8f2eab938e6229f8a4c625ea7f74b"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 26833,
+      "format": "text",
+      "group": "Global",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Global.list",
+      "semantics": {
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 26579
+      },
+      "sha256": "11503c4cf6380d107409d0a666cc9ceed4c82f09a277cbcb85bbc1e4525e031c"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 726,
+      "format": "text",
+      "group": "Google",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Google.list",
+      "semantics": {
+        "DOMAIN": 195,
+        "DOMAIN-SUFFIX": 531
+      },
+      "sha256": "10656853c99b6cf56647a8beb0d17ede117f6b1c9358b5090bfb5f8a016e8302"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 11,
+      "format": "text",
+      "group": "GoogleCN",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/GoogleCN.list",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "efbb310b1c7369b2d933a095a3db6ff167edf0a6f098df78bc83d6d27cff5a66"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 1,
+      "format": "text",
+      "group": "GooglePriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/GooglePriority.list",
+      "semantics": {
+        "DOMAIN": 1
+      },
+      "sha256": "ec9bf0d5f8f89c6764dccdd5b9629616a7bc78f6281a887430385fad7823f34a"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 3,
+      "format": "text",
+      "group": "Local",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Local.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "7af1728b23558da87a365cf2d9924448e53e772cd9fedebbd966a2356dda8ea0"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 484,
+      "format": "text",
+      "group": "Meta",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Meta.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 483
+      },
+      "sha256": "616f9d5d9d03ca3981f0d309677d92a7d68f66a38aa643728f3782ebb37e5c30"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 314,
+      "format": "text",
+      "group": "Microsoft",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Microsoft.list",
+      "semantics": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 300
+      },
+      "sha256": "7f8e413bbda5e600818f874ccbc41daa483e4efd65172d10ed3732a96ccebc1d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 3,
+      "format": "text",
+      "group": "MicrosoftLocal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/MicrosoftLocal.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "sha256": "f2db907111bd2ad2038238afd8ccb14df34fac3fba505744e243638fbdcfe060"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 3,
+      "format": "text",
+      "group": "MicrosoftPriority",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/MicrosoftPriority.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "84179fc4ad28efeed3890ca0366eb80cf2b55a735b70445851ceb5e7ae835e4e"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 24,
+      "format": "text",
+      "group": "Netflix",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Netflix.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 11,
+      "format": "text",
+      "group": "OneDrive",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/OneDrive.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 20,
+      "format": "text",
+      "group": "OpenAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/OpenAI.list",
+      "semantics": {
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 15
+      },
+      "sha256": "5fa0c92226bf239988c2205ccabe38f98f433888a9ae458f5fef853ccbb32a5d"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 25,
+      "format": "text",
+      "group": "OtherAI",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/OtherAI.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 25
+      },
+      "sha256": "ead9ba351dd49b2e97b816f9432f1e0042e1ab010866175150dc7c9f6a6c90ac"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 6,
+      "format": "text",
+      "group": "Overseas",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Overseas.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "38a848fe774db6b58d0769a122985de01111bbd41aa10b81ec2f91c19ca021b1"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 233,
+      "format": "text",
+      "group": "PayPal",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/PayPal.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 232
+      },
+      "sha256": "e56ad732d813435c8f5f011499b1ff6d3082b314cfdef228c7f28fe7ec4ae272"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 7,
+      "format": "text",
+      "group": "PikPak",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/PikPak.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 6
+      },
+      "sha256": "8d4a8254dc3d26bae8133c64f174aebfed4f0192f64c6455404bdecb05ab61b8"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 13,
+      "format": "text",
+      "group": "Reddit",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Reddit.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 13
+      },
+      "sha256": "b201ae4b09541c00bb168f341d4615d65688f068a7bd515ade44ce3d4b2e17de"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 76,
+      "format": "text",
+      "group": "Riot",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Riot.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 74
+      },
+      "sha256": "bf9a351136fe28be35a2dd06f57f5e92081419e4d67109ad38989fe55932e0bc"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 20,
+      "format": "text",
+      "group": "Speedtest",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Speedtest.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 19
+      },
+      "sha256": "e70fd38f0ffcd2f43a43601f796c194973b20872cfd8b7d4b2fd52c22d171059"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 28,
+      "format": "text",
+      "group": "Spotify",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Spotify.list",
+      "semantics": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "f3454fbe8e07e8e143b273332bac6a9965862390d98c80f275f58c77e2fd2e94"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 44,
+      "format": "text",
+      "group": "Steam",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Steam.list",
+      "semantics": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 28
+      },
+      "sha256": "cbb2bb3c9b49c021513f8b0ca67d80aef8d8fee80200b8f8d40db6000b2e2be3"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 18,
+      "format": "text",
+      "group": "Telegram",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Telegram.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "sha256": "ec660a11f28123b0368c06cf1f3eaa917525c1019cc4e74e4f24107f0aabf9ce"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 12,
+      "format": "text",
+      "group": "TelegramIP",
+      "no_resolve": true,
+      "no_resolve_at": "reference",
+      "path": "surge/TelegramIP.list",
+      "semantics": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "sha256": "50fb4b6396d2f49288d3b1158793e7c3008e8dfbc151d9a5f4b9d5f39c9798af"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 11,
+      "format": "text",
+      "group": "Tesla",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Tesla.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 11
+      },
+      "sha256": "3e8c3aa8ba62f1dce90e0261b0285e6d58666955d0f939602a0f4200d7c7238a"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 2,
+      "format": "text",
+      "group": "TestFlight",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/TestFlight.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "sha256": "79bd648e5d3268f676b9e1a2a71b68ccf87f9b1126b27868eb6e24dde75f3dd3"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 47,
+      "format": "text",
+      "group": "TikTok",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/TikTok.list",
+      "semantics": {
+        "DOMAIN": 6,
+        "DOMAIN-SUFFIX": 41
+      },
+      "sha256": "daa2a25102ef6b973107aff3753ed4bbcfaedfbaf1ee55fedcdd2f7e6daff1f3"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 14,
+      "format": "text",
+      "group": "WeChat",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/WeChat.list",
+      "semantics": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 12
+      },
+      "sha256": "d09858953ee8d3e4d2ce21a3b9ba6dd0c38131351f2b6c97a32811c04bf3dcaa"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 2,
+      "format": "text",
+      "group": "Wise",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/Wise.list",
+      "semantics": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "sha256": "3d8d43b685c3323e007a041c8d41a24f0b5d65235324bb26a8eae67362c6663f"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 25,
+      "format": "text",
+      "group": "X",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/X.list",
+      "semantics": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 24
+      },
+      "sha256": "03bb0359c4bb51eed179883d36d0aaee193bb307b8c8d05272856d1b76b57c24"
+    },
+    {
+      "behavior": "classical",
+      "client": "Surge",
+      "count": 193,
+      "format": "text",
+      "group": "YouTube",
+      "no_resolve": false,
+      "no_resolve_at": null,
+      "path": "surge/YouTube.list",
+      "semantics": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 186
+      },
+      "sha256": "4aba744369dd96f9a2bce5136c8f1d278920c7861bfdc8246c5f51f456632063"
+    }
+  ],
+  "schema": 1,
+  "sets": 47,
+  "total": 140893
+}
