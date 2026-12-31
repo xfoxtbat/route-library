@@ -124,6 +124,14 @@ NONE windows-ppe.net sample.windows-ppe.net
 ChinaAI token-plan.maas.qianwenaiapi.com
 NONE sample.token-plan.maas.qianwenaiapi.com
 
+# AppleFlow Core. Test exact, descendant, adjacent and independent groups.
+AppleLocal siri.apple.com dejavu.apple.com sequoia.apple.com smoot.apple.com gateway.guzzoni.apple.com seed.siri.apple.com push.apple.com
+AppleAI smp-device-content.apple.com issuer.apple.com ropes.apple.com mask-api.icloud.com mask-api.fe2.apple-dns.net mask-h2.icloud.com ss-cleanup-proxy-prod.us-east-1m.app.apple.com app.apple.com apple-relay.mask.apple-dns.net apple-carry-relay.cloudflare.com apple-relay.fastly-edge.com apple-relay.akamaized.net cp4.cloudflare.com
+AppleAI child.smp-device-content.apple.com child.issuer.apple.com x.ropes.apple.com x.app.apple.com x.apple-relay.apple.com x.apple-relay.cloudflare.com x.apple-relay.akamaized.net x.apple-relay.fastly-edge.com x.cp4.cloudflare.com
+AppleAI x.mask.icloud.com x.mask-api.icloud.com x.mask-h2.icloud.com
+!AppleAI child.gspe1-ssl.ls.apple.com x.mask-api.fe2.apple-dns.net x.apple-relay.mask.apple-dns.net x.apple-carry-relay.cloudflare.com x.api-siri-prod.apple.com cloudflare.com apple-relay.cloudflare.com.example.org foo.akamaized.net fakeapp.apple.com example.apps.apple.com
+Apple identity.apple.com
+!AppleLocal x.dejavu.apple.com x.sequoia.apple.com siri.apple.com.example.org
 # Retain both root and child classifications for the upstream AI additions.
 China runninghub.cn sample.runninghub.cn rh-images.xiaoyaoyou.com rh-canvas-files.xiaoyaoyou.com rh-canvas-static.xiaoyaoyou.com
 ChinaMedia updream.cn sample.updream.cn updream.bilibili.com

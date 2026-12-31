@@ -13,7 +13,9 @@ AUDITS = 'comparison first-changes matches mixed overlap'.split()
 EXTRA = 'inputs preserved build review group-changes'.split()
 ROOT = ('LICENSE README.md CATALOG.md build.py fetch.py policy.py sources.py verify.py review.py '
         'reviewed.json cases.txt sources.lock.json report.json mapping.json').split()
-NEW = 'guard.py anchors.json release.py coverage.json'.split()
+NEW = 'guard.py anchors.json release.py coverage.json appleflow.py licenses/AppleFlow.txt'.split()
+EXTRA += ['appleflow','delta','decisions']
+NEW += ['decisions.json']
 MANIFEST = 'snapshot.json'
 
 
@@ -47,6 +49,10 @@ def names(legacy=False):
             'licenses/V2Ray.txt','licenses/VPSDance.txt']
     for group in plan:
         out += ['surge/'+group+'.list','mihomo/'+group+'.yaml']
+    if not legacy:
+        from native import resource_paths
+        out += ['native.py','test_native.py','gate.py','test_gate.py','manifest.json','NOTICE.md']
+        out += sorted(set(resource_paths())-set(out))
     return sorted(out)
 
 
@@ -57,9 +63,13 @@ def hashes(root, legacy=False):
         f = root/name
         need(f.is_file() and not f.is_symlink() and not f.parent.is_symlink(), 'missing or linked: '+name)
         out[name] = sha(f.read_bytes())
-    for sub in ('surge','mihomo','examples','audit','licenses'):
-        need({sub+'/'+f.name for f in (root/sub).iterdir()} ==
-             {x for x in out if x.startswith(sub+'/')}, 'unexpected files: '+sub)
+    for sub in {Path(n).parts[0] for n in out if '/' in n}:
+        folder = root/sub
+        need(not folder.is_symlink(), 'linked folder: '+sub)
+        want = {root/n for n in out if n.startswith(sub+'/')}
+        want |= {q for n in want for q in n.parents if folder in q.parents}
+        got = set(folder.rglob('*'))
+        need(want == got and all(not q.is_symlink() for q in got), 'unexpected files: '+sub)
     return out
 
 
@@ -79,8 +89,13 @@ def baseline():
     report = load(PREV/'report.json')
     counts = report['counts']
     lock = load(PREV/'sources.lock.json')
-    validate_pins(lock['pins'])
-    need(set(lock['files'])=={n for _,n in paths} | {'dlc/'+n for _,ls,_ in plan.values() for n in ls},
+    if legacy:
+        from sources import APPLE_SEED
+        need('af' not in lock['pins'],'invalid legacy conversion')
+        validate_pins({**lock['pins'],'af':APPLE_SEED})
+    else:
+        validate_pins(lock['pins'])
+    need(set(lock['files'])=={n for k,n in paths if not legacy or k!='af'} | {'dlc/'+n for _,ls,_ in plan.values() for n in ls},
          'previous source set')
     need(report['sets']==len(plan)==47 and set(counts)==set(plan) and
          sum(counts.values())==report['total'],'baseline report')
@@ -158,7 +173,7 @@ def fail(stage, exc):
 
 
 def stage_hash(stage):
-    keys = set(names())-{'audit/'+x+'.json' for x in ('review','mixed','first-changes')}
+    keys = set(names())-{'audit/'+x+'.json' for x in ('review','mixed','first-changes','delta','decisions')}
     return digest({k:sha(Path(k).read_bytes()) for k in sorted(keys)})
 
 

@@ -123,7 +123,15 @@ def review():
             errors.append(f'review shrinking input: {k} {before} -> {after} < {reference*.75}')
         if before!=after:
             deltas[k]=[before,after,reason]
-    if unreviewed: errors.append('review audit/first-changes.json before publication')
+    import gate
+    decision=gate.inspect(base, old, new, out)
+    # Historic annotations are informational. Only the complete, version-bound review counts.
+    if decision['state']=='HOLD':
+        errors.append('HOLD: complete the delta review')
+    else:
+        unreviewed={}
+    save('pending.json',dict(baselineLock=key,unreviewed=unreviewed,newCoverage=additions,
+                             state=decision['state'], outstanding=decision['items'] if decision['reasons'] else 0))
     if out['cidrAdded'] or out['cidrRemoved']: errors.append('review Telegram CIDR changes')
     summary=dict(derived=len(out['derived']),newCoverage=len(additions),addedRoots=addedRoots,pins=audit['pins'],checked=out['checkedBases'],mixed=len(mixed),
                  changed=len(out['changes']),unreviewed=len(unreviewed),comparison=deltas,errors=errors)

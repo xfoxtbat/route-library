@@ -12,3 +12,8 @@ paths = {('syn',n): f'Rules/Surge/{n}/{n}.list' for n in cn+world}
 paths.update({('ai',n):f'rules/surge/{n}.list' for n in providers})
 paths.update({('base',n):f'ruleset/{n}.txt' for n in ['direct','proxy','telegramcidr']})
 repos['dlc'] = ('v2fly/domain-list-community','master')
+repos['af'] = ('Kianuni/AppleFlow', 'main')
+APPLE_SEED = 'cdd942851159229da6e461864e3d3400d67866b6'
+AF_FILES = {'afSiri':'rules/surge/Siri-Direct.list','afPCC':'rules/surge/Apple-PCC.list',
+            'afCore':'modules/AppleFlow.sgmodule','afLicense':'LICENSE'}
+paths.update({('af', name):path for name,path in AF_FILES.items()})

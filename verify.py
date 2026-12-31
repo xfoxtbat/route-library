@@ -32,6 +32,9 @@ try:
     require(not (rules['China']&rules['Global']),'duplicates')
     require(len(read('audit/comparison.json'))>40,'audit')
     print('PASS',len(rules),'sets',sum(map(len,rules.values())),'records',report['cases'],'cases')
+    import native
+    manifest=native.run(check=True)
+    print('Native resources',len(manifest['resources']))
     guard.record('verified',base)
 except Exception as exc:
     guard.fail('verify',exc)

@@ -122,6 +122,8 @@ def collect(pins,inputs,meta):
                 rules[name].difference_update(exceptions)
             else:
                 rules[name].update(exceptions)
+    import appleflow
+    appleflow.merge(pins, inputs, rules, host)
     save('audit/preserved.json', impact)
     return rules,dict(skipped)
 
@@ -243,6 +245,8 @@ if __name__=='__main__':
         lock=guard.load('sources.lock.json') if locked else None
         if locked:
             require(isinstance(lock,dict) and set(lock)=={'pins','files'},'invalid lock')
+            import appleflow
+            lock=appleflow.upgrade_legacy(lock)
         pins=guard.validate_pins(lock['pins'] if locked else resolve())
         save('audit/inputs.json',{'pins':pins})
         pins,inputs=fetch(pins)
@@ -251,6 +255,8 @@ if __name__=='__main__':
         rules,skipped=collect(pins,inputs,meta)
         if lock: require(meta==lock['files'],'locked content changed')
         publish(rules,inputs,meta,pins,skipped)
+        import native
+        native.run()
         guard.record('built',base)
     except Exception as exc:
         guard.fail('build',exc)

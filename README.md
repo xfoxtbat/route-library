@@ -1,6 +1,6 @@
 # Route Library · 应用分流库
 
-国内应用优先直连，海外服务独立选择出口。同一份分类生成 Surge `RULE-SET` 和 Mihomo `classical`。只提供规则和配置片段。
+国内应用优先直连，海外服务独立选择出口。同一份分类生成 Surge、Reka、Egern、Mihomo 原生规则。只提供规则和配置片段。
 
 [规则目录](https://github.com/xfoxtbat/route-library/blob/release/CATALOG.md) · [Surge 简版](https://github.com/xfoxtbat/route-library/blob/release/examples/surge-simple.conf) · [Surge 分组版](https://github.com/xfoxtbat/route-library/blob/release/examples/surge.conf) · [Mihomo](https://github.com/xfoxtbat/route-library/blob/release/examples/mihomo.yaml) · [同步记录](https://github.com/xfoxtbat/route-library/actions/workflows/sync.yml) · [来源和哈希](https://github.com/xfoxtbat/route-library/blob/release/sources.lock.json)
 
@@ -18,6 +18,22 @@ RULE-SET,https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/
 ```
 
 3. Mihomo 示例用 JSON 兼容 YAML 表示。合并 `rule-providers` 和 `rules`，替换策略名并提供 GeoIP 数据库。不要直接粘贴到 Stash、Reka 或 sing-box。订阅固定版本时，把各 URL 中的 `release` 换成[发布历史](https://github.com/xfoxtbat/route-library/commits/release/)里同一提交的完整 SHA。需要回退时换回上一个通过验证的 SHA，刷新外部资源并验证命中。
+
+## 原生订阅
+
+同一分组 ID 在各目录保持一致。下表使用 `AppleAI` 示范，完整文件路径、摘要、类型和数量见 [manifest](https://github.com/xfoxtbat/route-library/blob/release/manifest.json)。先确认所选提交包含该目录。订阅基础地址为 `https://raw.githubusercontent.com/xfoxtbat/route-library/<完整发布提交或 release>/`。跨表迁移应先固定同一版本，逐表加载失败时保留原配置。
+
+| 客户端 | 相对路径 | 引用要求 |
+|---|---|---|
+| Surge | `surge/AppleAI.list` | RULE-SET |
+| [Reka](https://getreka.com/zh/docs/config/rules) | `reka/AppleAI.yaml` | `behavior: classical` 与 `format: yaml`，DNS 仅使用域名表 |
+| [Egern](https://egernapp.com/zh-CN/docs/configuration/rules/) | `egern/rules/AppleAI.yaml` | `rule_set`，根级集合 |
+| [Egern DNS](https://egernapp.com/zh-CN/docs/configuration/dns/) | `egern/dns/AppleAI.list` | `proxy_rule_set`，需在客户端核实实际导入和解析 |
+| Mihomo | `mihomo/AppleAI.yaml` 或 `mihomo/classical/AppleAI.yaml` | classical。纯域名和纯地址另见 `domain/`、`ipcidr/` |
+
+`TelegramIP` 不参与 DNS。Surge、Mihomo 和 Reka 在引用处加 `no-resolve`。Egern 已写入 `no_resolve`。请按客户端能力分别配置 DNS、真实地址例外、系统代理绕过。匹配 `AppleLocal` 先于 `AppleAI`，后者先于 `Apple`。检查前置模块是否已接管同一业务。
+
+[AppleFlow Core](https://github.com/Kianuni/AppleFlow) 的 Siri 与 PCC 分别合入 AppleLocal 和 AppleAI。三条既有 iCloud mask 后缀保留子域覆盖，其他条件按上游精确或后缀匹配。完整例外和差异见 `audit/appleflow.json`。不引入 Full、特殊地区版本或独立 APNs 整包。规则不会自动设置真实 IP 或系统代理绕过。
 
 ## 匹配依据
 
@@ -39,7 +55,7 @@ python3 review.py
 python3 build.py --match gemini.google.com www.youtube.com
 ```
 
-使用 Python 3.11 或更新版本。另将已审 `sources.lock.json` 复制到源码副本，第一步用 `python3 build.py --locked` 可按锁定版本重建，依赖上游仍提供对应对象。`--match` 离线列出域名命中的所有组，首项优先，不模拟 DNS、IP、模块或客户端状态。调整分类改 `policy.py`，同时改 `cases.txt`。`!` 开头的测试禁止指定分类命中。
+使用 Python 3.11 或更新版本及 PyYAML 6.0.2，可运行 `python3 -m unittest -q test_native test_gate`。另将已审 `sources.lock.json` 复制到源码副本，第一步用 `python3 build.py --locked` 可按锁定版本重建，依赖上游仍提供对应对象。`--match` 离线列出域名命中的所有组，首项优先，不模拟 DNS、IP、模块或客户端状态。调整分类改 `policy.py`，同时改 `cases.txt`。`!` 开头的测试禁止指定分类命中。
 
 [统计](https://github.com/xfoxtbat/route-library/blob/release/report.json) 中总量按组相加，组间可重叠。[命中细节](https://github.com/xfoxtbat/route-library/blob/release/audit/matches.json) 与[两张大表的交集](https://github.com/xfoxtbat/route-library/blob/release/audit/overlap.json) 可追溯首选。[交叉检查](https://github.com/xfoxtbat/route-library/blob/release/audit/comparison.json) 仅用第三方列表中带点的精确域名或后缀本身作为样本。`direct` 代表明确直连，`policy` 代表交给策略组，`geo-or-final` 代表仍需 IP 判断或兜底。域名数不代表请求比例。
 
@@ -51,17 +67,19 @@ python3 build.py --match gemini.google.com www.youtube.com
 - `MicrosoftPriority` 放在 `MicrosoftLocal` 之前、Copilot 和 OneDrive 之后，和 Microsoft 共用 Office。Teams、cloud.microsoft 用后缀，Graph 用精确匹配。登录基线不变。
 - `ChinaApps` 补上海迪士尼、国服英雄联盟及 LPL 后缀。若采用自有组名，按 `mapping.json` 和 `examples` 的顺序对应。客户端模块及已有精确例外优先核查。
 
-`NONE` 要求所有域名表无命中。`python3 review.py` 使用 `previous/` 的既有发布副本比较首项，生成 `audit/first-changes.json` 和 `audit/mixed.json`。`*.` 在此表示去掉精确匹配后的默认子域行为，更具体的子域仍可覆盖。已知变化按前后组和策略成对列在 `reviewed.json`。新增边界逐项审查，查看 `pending.json` 中的 `baselineLock` 和 `newCoverage`。经人工确认的条目写入 `coverage.json`，外层键采用完整 `baselineLock`，内层键为基名或默认子域，值为其原始前后组和策略数组。每项分别评审，基线或锁改变需重新确认。`derived` 单列其他精确主机下的继承变化。新增单标签后缀和网段变化须独立修订策略。
+`NONE` 要求所有域名表无命中。`python3 review.py` 使用 `previous/` 的既有发布副本比较首项，生成 `audit/first-changes.json` 和 `audit/mixed.json`。`*.` 在此表示去掉精确匹配后的默认子域行为，更具体的子域仍可覆盖。`derived` 单列继承的子域边界。旧 `reviewed.json` 与 `coverage.json` 仅用于历史对照。新增单标签后缀和网段变化须独立修订策略。
 
 `anchors.json` 固定首次完整发布清单摘要、对照数量、三份来源的两套已核对记录和其他选中输入的正则摘要。每次构建均校验规则类型、内容和重复次数，忽略顺序、空行和整行注释。三份来源中普通记录调整也会被拦，请审阅实际输入后单独调整锚点。不得通过把当前数量自动认作新锚点处理缩量。`snapshot.json` 保存后续正式快照的完整文件摘要。审查、报告等差异文件不是单独交付的理由。
 
-## 审批和交付
+## 审核和交付
 
-PR 并行检查旧锁和最新来源。Inspect candidate 在 main 上进行只读检查，失败保留差异证据，成功且内容变化才输出 14 天有效的待审文件。手动运行 Manual approved distribution，提供成功检查的 run ID、同份 `receipt.json` 中的 baseline、candidate、lock 三个 SHA-256，并输入 `APPROVE`。建议在仓库设置中为 `approved-release` 环境启用独立审批人。工作流核对运行来源、分支提交和摘要，按原锁重新执行三阶段，复核 main 和 release 当前指向后，仅交付 `approved-…` Actions 文件包。不会更新订阅分支或推送代码。订阅端切换仍须独立安排，并保留原 SHA 和内嵌清单。
+PR 同时检查已发布的来源锁与最新来源。首次锁定重建仅为已知旧版补入 `appleflow.py` 中固定的输入。按 `audit/delta.json` 为各表增删、首项变化、派生子域、顺序和目标变动逐项编号。技术审查按相同原因分批，记录范围、依据、反例和测试。`decisions.json` 绑定前版、来源锁、文件清单和完整差异。遗漏、重复、拒绝或过期记录均不发版。模型独立提供建议，无发布权限。
+
+`Inspect candidate` 的任务成功仅代表检查执行完毕。查 `status.json` 区分 `HOLD`、`UNCHANGED` 和 `REVIEWED`。HOLD 保留审查证据，不生成发布凭据。硬错误使检查失败。`Rebuild reviewed release package` 只读重建已审来源锁，复核 main、release 和二次构建的文件摘要，输出可核验的文件包。工作流不直接推送订阅分支。独立发布时只接收与当前提交及父版本一致的原件。用户无需在 GitHub 填写审核字符串。既有模块和终端实际加载另行验证。
 
 ## 数据与许可
 
-本项目代码和整理后的规则按 [GPL-3.0](LICENSE) 分发，保留以下各来源声明。输出经过筛选、重排、去重和格式转换。修改日期见对应发布提交。建议连同源码、来源锁和许可文件一起保存。
+各端文件均应附带 [来源和许可声明](NOTICE.md) 及 [AppleFlow MIT 全文](licenses/AppleFlow.txt)。本项目代码和整理后的规则按 [GPL-3.0](LICENSE) 分发，保留以下各来源声明。输出经过筛选、重排、去重和格式转换。修改日期见对应发布提交。建议连同源码、来源锁和许可文件一起保存。
 
 - [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) 的 `ruleset/direct.txt`、`proxy.txt`、`telegramcidr.txt` 提供基础表与 Telegram 网段，GPL-3.0。上游列出 v2ray-rules-dat、domain-list-community 等数据来源。
 - [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 提供服务分类，[MIT](licenses/V2Ray.txt)。仅读取显式选择文件的域名条目，按需选取子分类，跳过自动嵌套、正则和关键词。国内分类忽略标有 `@!cn` 的条目，其他父域名仍可能覆盖它们。

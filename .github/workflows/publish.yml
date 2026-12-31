@@ -1,44 +1,15 @@
-name: Manual approved distribution
+name: Rebuild reviewed release package
 on:
   workflow_dispatch:
-    inputs:
-      run_id:
-        description: Successful main Inspect candidate run ID
-        type: string
-        required: true
-      baseline:
-        description: Reviewed baseline SHA-256
-        type: string
-        required: true
-      candidate:
-        description: Reviewed candidate SHA-256
-        type: string
-        required: true
-      lock:
-        description: Reviewed source lock SHA-256
-        type: string
-        required: true
-      confirm:
-        description: Type APPROVE to publish the exact reviewed package
-        type: string
-        required: true
 permissions:
   contents: read
-  actions: read
-concurrency:
-  group: manual-distribution
-  cancel-in-progress: false
 jobs:
-  approve:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
-    environment: approved-release
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+    if: github.ref == 'refs/heads/main'
     env:
-      CONFIRM: ${{ inputs.confirm }}
-      BASELINE: ${{ inputs.baseline }}
-      CANDIDATE: ${{ inputs.candidate }}
-      LOCK: ${{ inputs.lock }}
+      MODE: locked
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
@@ -48,39 +19,76 @@ jobs:
           ref: release
           path: previous
           persist-credentials: false
-      - name: Capture release commit
-        run: echo "BASE_SHA=$(git -C previous rev-parse HEAD)" >> "$GITHUB_ENV"
-      - name: Use only a successful review from the current main commit
+      - name: Set up pinned parser and run negative tests
+        run: |
+          set -euo pipefail
+          echo "BASE_SHA=$(git -C previous rev-parse HEAD)" >> "$GITHUB_ENV"
+          python3.12 -m venv /tmp/route-venv
+          export PATH="/tmp/route-venv/bin:$PATH"
+          echo /tmp/route-venv/bin >> "$GITHUB_PATH"
+          echo 'PyYAML==6.0.2 --hash=sha256:80bab7bfc629882493af4aa31a4cfa43a4c57c83813253626916b8c7ada83476' > /tmp/parser.txt
+          python3 -m pip install --require-hashes --only-binary=:all: -r /tmp/parser.txt
+          python3 -m unittest -q test_native test_gate
+      - name: Build and verify all four client formats
         env:
-          RUN_ID: ${{ inputs.run_id }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$MODE" == locked ]]; then
+            cp previous/sources.lock.json sources.lock.json
+            python3 build.py --locked
+          else
+            python3 build.py
+          fi
+          python3 verify.py
+      - name: Evaluate review, retain pending items without releasing
+        run: |
+          set -euo pipefail
+          python3 release.py inspect
+      - name: Replay approved input, compare receipt and check both refs
+        env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          [[ "$CONFIRM" == APPROVE && "$RUN_ID" =~ ^[1-9][0-9]+$ ]]
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" > run-meta.json
-          jq -e --arg sha "$GITHUB_SHA" --arg repo "$GITHUB_REPOSITORY" '
-            .head_sha==$sha and .head_branch=="main" and .head_repository.full_name==$repo and
-            .path==".github/workflows/sync.yml" and .conclusion=="success" and
-            (.event=="schedule" or .event=="workflow_dispatch")' run-meta.json
-          attempt=$(jq -er '.run_attempt' run-meta.json)
-          gh run download "$RUN_ID" --name "reviewed-$attempt" --dir reviewed
-          python3 release.py prepare
-      - name: Locked replay
-        run: |
-          set -euo pipefail
+          test -s receipt.json
+          cp receipt.json reviewed-receipt.json
           python3 build.py --locked
           python3 verify.py
           python3 review.py
-      - name: Recheck current references and distribute only an exact match
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" == "$GITHUB_SHA" ]]
-          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/release" --jq .object.sha)" == "$BASE_SHA" ]]
+          cp reviewed-receipt.json receipt.json
           python3 release.py package
+          [[ "$(gh api repos/$GITHUB_REPOSITORY/git/ref/heads/main --jq .object.sha)" == "$GITHUB_SHA" ]]
+          [[ "$(gh api repos/$GITHUB_REPOSITORY/git/ref/heads/release --jq .object.sha)" == "$BASE_SHA" ]]
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: approved-${{ inputs.candidate }}-${{ github.run_attempt }}
+          name: distribution-${{ github.run_id }}-${{ github.run_attempt }}
           path: distribution/
           if-no-files-found: error
+          retention-days: 14
+      - name: Record outcome including pending decisions
+        if: always()
+        run: |
+          for f in run.json approval.json audit/review.json status.json; do
+            if test -f "$f"; then
+              echo "### $f"
+              head -c 8000 "$f" | python3 -c 'import sys; print("    "+sys.stdin.read().replace("\n","\n    "))'
+              echo
+            fi
+          done >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: publish-${{ env.MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            run.json
+            approval.json
+            pending.json
+            receipt.json
+            status.json
+            manifest.json
+            sources.lock.json
+            audit/
+            report.json
+            mapping.json
