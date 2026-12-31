@@ -38,7 +38,7 @@ jobs:
           echo /tmp/route-venv/bin >> "$GITHUB_PATH"
           echo 'PyYAML==6.0.2 --hash=sha256:80bab7bfc629882493af4aa31a4cfa43a4c57c83813253626916b8c7ada83476' > /tmp/parser.txt
           python3 -m pip install --require-hashes --only-binary=:all: -r /tmp/parser.txt
-          python3 -m unittest -q test_native test_gate
+          python3 -m unittest -q test_native test_gate test_candidate test_impact
       - name: Build and verify all four client formats
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -55,6 +55,16 @@ jobs:
         run: |
           set -euo pipefail
           python3 release.py inspect
+          python3 impact.py
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          data = json.loads(Path('impact.json').read_bytes())
+          info = json.loads(Path('status.json').read_bytes())
+          print('###', info['mode'], info['state'])
+          print('Request', data['request'])
+          print('\nReview order', data['counts'], 'Retained suffix proofs', len(data['proofs']))
+          PY
       - name: Emit a public replay identifier without granting approval
         run: |
           python3 - <<'PY'
@@ -87,7 +97,7 @@ jobs:
               echo
             fi
           done >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
           name: audit-${{ github.run_id }}-${{ github.run_attempt }}
@@ -99,6 +109,7 @@ jobs:
             pending.json
             receipt.json
             status.json
+            impact.json
             manifest.json
             sources.lock.json
             audit/
