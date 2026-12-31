@@ -49,8 +49,15 @@ def main(command):
     elif command=='receipt':
         write('receipt.json',receipt())
     elif command=='package':
-        need(os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and
-             os.environ.get('GITHUB_REF')=='refs/heads/main','only reviewed main builds')
+        event = os.environ.get('GITHUB_EVENT_NAME')
+        need(os.environ.get('GITHUB_REF')=='refs/heads/main' and
+             event in ('workflow_dispatch', 'push'), 'only reviewed main builds')
+        if event == 'push':
+            import candidate
+            key = os.environ.get('CANDIDATE_REQUEST', '')
+            need(os.environ.get('MODE') == 'candidate' and key and
+                 key == candidate.pushed(context()['BASE_SHA']), 'unexpected push request')
+            candidate.execute('verify', key)
         signed=load('receipt.json')
         need(signed==receipt(), 'replay differs from approved build')
         out=Path('distribution')

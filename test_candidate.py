@@ -14,7 +14,8 @@ class Candidate(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.addCleanup(os.chdir, Path.cwd())
         os.chdir(temp.name)
-        env = patch.dict(os.environ, BASE_SHA='b'*40, GITHUB_SHA='c'*40)
+        env = patch.dict(os.environ, BASE_SHA='b'*40, GITHUB_SHA='c'*40,
+                         GITHUB_EVENT_NAME='workflow_dispatch', CANDIDATE_REQUEST='')
         env.start()
         self.addCleanup(env.stop)
         self.key = key = 'a'*64
@@ -69,6 +70,54 @@ class Candidate(unittest.TestCase):
             f.write('\n')
         with self.assertRaises(ValueError):
             c.execute('verify', self.key)
+
+    def test_target_selection(self):
+        row = {self.key:self.decision}
+        source = [str(self.root/'status.json'), str(self.root/'sources.lock.json')]
+        self.assertEqual(c.select({}, row, ['decisions.json'], 'b'*40), self.key)
+        self.assertEqual(c.select(row, row, source, 'b'*40), self.key)
+        self.assertEqual(c.select({}, row, ['decisions.json', *source], 'b'*40), self.key)
+        for old, after, paths in [(row, row, []), (row, {}, ['decisions.json']),
+                ({}, {}, source), ({}, {**row, 'd'*64:{}}, source),
+                ({}, row, ['candidates/no-id/status.json']),
+                ({}, row, ['candidates/'+'e'*64+'/status.json']),
+                ({}, {self.key:{}}, source)]:
+            with self.assertRaises(ValueError):
+                c.select(old, after, paths, 'b'*40)
+
+    def test_push_context(self):
+        from unittest.mock import patch
+        env = dict(GITHUB_EVENT_NAME='push', GITHUB_REF='refs/heads/main', MODE='candidate',
+                   PUSH_BEFORE='d'*40, GITHUB_SHA='c'*40)
+        answers = [b'c'*40+b'\n', b'', b'decisions.json\0', b'{}', Path('decisions.json').read_bytes()]
+        with patch.dict(os.environ, env), patch('subprocess.check_output', side_effect=answers):
+            self.assertEqual(c.pushed('b'*40), self.key)
+            with self.assertRaises(ValueError):
+                c.execute('prepare', '')
+            for bad in (dict(PUSH_BEFORE='0'*40), dict(GITHUB_REF='refs/heads/topic'),
+                        dict(GITHUB_EVENT_NAME='pull_request')):
+                with patch.dict(os.environ, bad), self.assertRaises(ValueError):
+                    c.pushed('b'*40)
+
+    def test_disallowed_package(self):
+        import release
+        for bad in (dict(GITHUB_EVENT_NAME='pull_request'), dict(GITHUB_EVENT_NAME='push', MODE='locked'),
+                    dict(GITHUB_EVENT_NAME='push', MODE='candidate', CANDIDATE_REQUEST=''),
+                    dict(GITHUB_EVENT_NAME='workflow_dispatch',GITHUB_REF='refs/heads/other')):
+            with patch.dict(os.environ, dict({'GITHUB_REF':'refs/heads/main'}, **bad)), self.assertRaises(ValueError):
+                release.main('package')
+            self.assertFalse(Path('distribution').exists())
+
+    def test_metadata_only(self):
+        from guard import changed
+        old = {'README.md':'r', 'sources.lock.json':'l', 'manifest.json':'m',
+               'mapping.json':'g', 'examples/surge.conf':'e', 'reka/A.yaml':'a'}
+        self.assertFalse(changed(old, {**old, 'README.md':'new', 'sources.lock.json':'new'}, {}))
+        for path in ('manifest.json','mapping.json','examples/surge.conf','reka/A.yaml'):
+            new = {**old, path:'new'}
+            with self.assertRaises(ValueError):
+                changed(old, new, {})
+            self.assertTrue(changed(old, new, {'event':'changed'}))
 
     def test_old_lock(self):
         write('previous/sources.lock.json', {'test': True})
