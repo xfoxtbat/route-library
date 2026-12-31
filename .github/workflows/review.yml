@@ -1,31 +1,81 @@
-name: Read-only rule review
+name: PR checks
 on:
   pull_request:
     branches: [main]
 permissions:
   contents: read
 jobs:
-  compare:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [locked, fresh]
+    env:
+      MODE: ${{ matrix.mode }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
-          persist-credentials: false
           ref: release
           path: previous
-      - name: Compare with released sources
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - name: Set up pinned parser and run negative tests
         run: |
-          cp previous/sources.lock.json sources.lock.json
-          python3 build.py --locked
+          set -euo pipefail
+          echo "BASE_SHA=$(git -C previous rev-parse HEAD)" >> "$GITHUB_ENV"
+          python3 -m venv /tmp/route-venv
+          export PATH="/tmp/route-venv/bin:$PATH"
+          echo /tmp/route-venv/bin >> "$GITHUB_PATH"
+          echo 'PyYAML==6.0.2 --hash=sha256:80bab7bfc629882493af4aa31a4cfa43a4c57c83813253626916b8c7ada83476' > /tmp/parser.txt
+          python3 -m pip install --require-hashes --only-binary=:all: -r /tmp/parser.txt
+          python3 -m unittest -q test_native test_gate
+      - name: Build and verify all four client formats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$MODE" == locked ]]; then
+            cp previous/sources.lock.json sources.lock.json
+            python3 build.py --locked
+          else
+            python3 build.py
+          fi
           python3 verify.py
-          python3 review.py
-      - name: Record ordered changes
+      - name: Evaluate review, retain pending items without releasing
+        run: |
+          set -euo pipefail
+          python3 release.py inspect
+      - name: Record outcome including pending decisions
         if: always()
         run: |
-          if test -f audit/first-changes.json; then
-            head -c 25000 audit/first-changes.json
-          fi
+          for f in run.json approval.json audit/review.json status.json; do
+            if test -f "$f"; then
+              echo "### $f"
+              head -c 8000 "$f" | python3 -c 'import sys; print("    "+sys.stdin.read().replace("\n","\n    "))'
+              echo
+            fi
+          done >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: review-${{ env.MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            run.json
+            approval.json
+            pending.json
+            receipt.json
+            status.json
+            manifest.json
+            sources.lock.json
+            audit/
+            report.json
+            mapping.json
