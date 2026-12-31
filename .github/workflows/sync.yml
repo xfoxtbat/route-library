@@ -55,6 +55,28 @@ jobs:
         run: |
           set -euo pipefail
           python3 release.py inspect
+      - name: Emit a public replay identifier without granting approval
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          def read(file):
+              return json.loads(Path(file).read_bytes())
+          info = read('status.json')
+          pins = read('sources.lock.json')['pins']
+          keys = ('af','ai','base','dlc','syn')
+          assert set(pins) == set(keys)
+          assert info['GITHUB_SHA'] == os.environ['GITHUB_SHA']
+          assert info['BASE_SHA'] == os.environ['BASE_SHA']
+          assert info['state'] in ('HOLD','UNCHANGED','REVIEWED') and info['published'] is False
+          assert info['mode'] in ('fresh','locked') and type(info['items']) is int and info['items'] >= 0
+          assert re.fullmatch('[a-f0-9]{64}', info['request'])
+          assert all(re.fullmatch('[a-f0-9]{40}', v) for v in [info['GITHUB_SHA'], info['BASE_SHA'], *pins.values()])
+          fields = [os.environ['GITHUB_RUN_ID'], os.environ['GITHUB_RUN_ATTEMPT'], info['GITHUB_SHA'],
+                    info['BASE_SHA'], info['mode'], info['state'], str(info['items']), info['request'],
+                    *(pins[k] for k in keys)]
+          print('::notice title=Candidate identity::route-v1 ' + ' '.join(fields))
+          PY
       - name: Record outcome including pending decisions
         if: always()
         run: |
