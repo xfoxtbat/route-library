@@ -55,9 +55,49 @@ def verify(key, base):
     need(load('audit/decisions.json')['decision'] == decision, 'review evidence mismatch')
 
 
+def select(before, after, paths, base):
+    """Use only newly added or revised approvals and candidate inputs in this push."""
+    need(type(before) is dict and type(after) is dict, 'invalid approval index')
+    keys = {k for k in after if k not in before or before[k] != after[k]}
+    for path in paths:
+        if path == 'decisions.json':
+            continue
+        match = re.fullmatch(r'candidates/([a-f0-9]{64})/(status|sources\.lock)\.json', path)
+        need(match, 'unexpected candidate path')
+        keys.add(match[1])
+    need(len(keys) == 1, 'automatic packaging requires one changed candidate')
+    key, = keys
+    need(key in after, 'no approval for this candidate')
+    need(contract(key, base)[2] == after[key], 'approval differs from checkout')
+    return key
+
+
+def pushed(base):
+    import subprocess
+    old, new = os.environ['PUSH_BEFORE'], os.environ['GITHUB_SHA']
+    need(os.environ.get('GITHUB_EVENT_NAME') == 'push' and
+         os.environ.get('GITHUB_REF') == 'refs/heads/main' and
+         all(re.fullmatch('[a-f0-9]{40}', s) and s != '0'*40 for s in (old, new)),
+         'invalid source of automatic build')
+    def git(*args):
+        return subprocess.check_output(['git', *args])
+    need(git('rev-parse', 'HEAD').decode().strip() == new, 'wrong checkout')
+    git('merge-base', '--is-ancestor', old, new)
+    def index(rev):
+        return json.loads(git('show', rev+':decisions.json'), object_pairs_hook=unique)
+    paths = git('diff', '--no-renames', '--name-only', '-z', old, new, '--',
+                'decisions.json', 'candidates').decode().split('\0')
+    return select(index(old), index(new), [p for p in paths if p], base)
+
+
 def execute(command, key):
     base = os.environ['BASE_SHA']
     need(re.fullmatch('[0-9a-f]{40}', base), 'invalid base')
+    if command == 'select':
+        print(pushed(base))
+        return
+    if os.environ.get('GITHUB_EVENT_NAME') == 'push':
+        need(key and os.environ.get('MODE') == 'candidate', 'missing push request')
     if command == 'prepare':
         source = contract(key, base)[1] if key else Path('previous/sources.lock.json')
         target = Path('sources.lock.json')
