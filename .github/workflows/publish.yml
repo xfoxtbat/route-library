@@ -45,10 +45,16 @@ jobs:
           python3 -m pip install --require-hashes --only-binary=:all: -r /tmp/parser.txt
           python3 -m unittest -q test_native test_gate test_candidate test_impact
       - name: Select and validate the requested build
+        id: selection
         run: |
           set -euo pipefail
           if [[ "$GITHUB_EVENT_NAME" == push ]]; then
             key="$(python3 candidate.py select)"
+            if [[ "$key" == manual-only ]]; then
+              echo 'defer=true' >> "$GITHUB_OUTPUT"
+              echo 'Explicit release-lock review. Manual rebuild required. No distribution produced.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
           else
             [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]
             key="$INPUT_REQUEST"
@@ -60,6 +66,7 @@ jobs:
           fi
           echo "CANDIDATE_REQUEST=$key" >> "$GITHUB_ENV"
       - name: Build and verify all four client formats
+        if: steps.selection.outputs.defer != 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -68,6 +75,7 @@ jobs:
           python3 build.py --locked
           python3 verify.py
       - name: Evaluate review, retain pending items without releasing
+        if: steps.selection.outputs.defer != 'true'
         run: |
           set -euo pipefail
           python3 release.py inspect
@@ -83,6 +91,7 @@ jobs:
           PY
       - name: Distinguish an unchanged manual rebuild from an approved package
         id: plan
+        if: steps.selection.outputs.defer != 'true'
         run: |
           set -euo pipefail
           python3 candidate.py verify
@@ -128,7 +137,7 @@ jobs:
             fi
           done >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: always()
+        if: always() && steps.selection.outputs.defer != 'true'
         with:
           name: publish-${{ env.MODE }}-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 14
