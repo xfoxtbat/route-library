@@ -21,6 +21,14 @@ group('AppleNews','News',extra='=news-client-search.apple.com news.apple.com')
 group('Apple','AppleServices','apple apple-dev apple-update apple-pki apple-music apple-podcasts icloud itunes','apple.com icloud.com cdn-apple.com')
 for key in ['OpenAI','Claude','Gemini','Copilot','OtherAI']:
     group(key,key,'github-copilot' if key=='Copilot' else '')
+
+# Reviewed subset of v2fly/domain-list-community data/meta-ai at the release pin
+# 3a53715eba601416e75ec5b656bf8ca2f7d08dcb. See upstream PR #4348.
+# Keep the AI subset ahead of social and global rules. Shared login and CDN
+# hosts stay on their existing policies. Changes require full delta review.
+META_AI = ('ai.meta.com aidemos.meta.com llama.com meta.ai metaaiusercontent.com '
+           'metaaivm.com muse.ai vibes.ai').split()
+plan['OtherAI'][2].extend(META_AI)
 group('Telegram','Chat','telegram')
 group('YouTube','Video','youtube','youtu.be googlevideo.com ytimg.com youtube-nocookie.com')
 group('GoogleCN','DIRECT',extra='google.cn g.cn gstatic.cn =fonts.googleapis.com =fonts.gstatic.com =dl.google.com =dl.l.google.com')
