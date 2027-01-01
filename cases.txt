@@ -135,3 +135,10 @@ Apple identity.apple.com
 # Retain both root and child classifications for the upstream AI additions.
 China runninghub.cn sample.runninghub.cn rh-images.xiaoyaoyou.com rh-canvas-files.xiaoyaoyou.com rh-canvas-static.xiaoyaoyou.com
 ChinaMedia updream.cn sample.updream.cn updream.bilibili.com
+
+# Meta AI includes Muse. Shared identity, social sites and lookalikes stay separate.
+OtherAI ai.meta.com aidemos.meta.com llama.com metaaiusercontent.com metaaivm.com muse.ai vibes.ai
+OtherAI x.ai.meta.com x.aidemos.meta.com x.llama.com x.meta.ai x.metaaiusercontent.com x.metaaivm.com www.muse.ai x.y.muse.ai x.vibes.ai
+Meta facebook.com graph.facebook.com instagram.com www.whatsapp.com
+Global meta.com auth.meta.com accountscenter.meta.com
+!OtherAI muse.com amuse.ai notmuse.ai muse.ai.example.com metaaiusercontent.com.example.com fbcdn.net nest-static.fbcdn.net static.facebook.com cdn.instagram.com api.whatsapp.com reactjs.org www.meta.com notai.meta.com

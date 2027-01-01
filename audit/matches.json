@@ -24,6 +24,17 @@
     "Google",
     "Global"
   ],
+  "accountscenter.meta.com": [
+    "Global"
+  ],
+  "ai.meta.com": [
+    "OtherAI",
+    "Global"
+  ],
+  "aidemos.meta.com": [
+    "OtherAI",
+    "Global"
+  ],
   "aipage.cn": [
     "China"
   ],
@@ -45,6 +56,7 @@
   "allsaints.site": [],
   "allsaints.tv": [],
   "allsaintsm.com": [],
+  "amuse.ai": [],
   "antigravity-cli-auto-updater-974169037036.us-central1.run.app": [
     "Google",
     "Global"
@@ -114,6 +126,10 @@
     "Telegram",
     "Global"
   ],
+  "api.whatsapp.com": [
+    "Meta",
+    "Global"
+  ],
   "api16-normal-c-useast1a.byteoversea.com": [
     "TikTok"
   ],
@@ -169,6 +185,9 @@
   "asofme.com": [],
   "asofone.com": [],
   "asofone.xyz": [],
+  "auth.meta.com": [
+    "Global"
+  ],
   "auth.openai.com": [
     "OpenAI",
     "Global"
@@ -210,6 +229,10 @@
     "Global"
   ],
   "cddyjy.com": [],
+  "cdn.instagram.com": [
+    "Meta",
+    "Global"
+  ],
   "cdn.oaistatic.com": [
     "OpenAI",
     "Global"
@@ -394,11 +417,19 @@
   "example.wang": [
     "China"
   ],
+  "facebook.com": [
+    "Meta",
+    "Global"
+  ],
   "fakeapp.apple.com": [
     "Apple",
     "Global"
   ],
   "faketaobao.com": [],
+  "fbcdn.net": [
+    "Meta",
+    "Global"
+  ],
   "files.oaiusercontent.com": [
     "OpenAI",
     "Global"
@@ -453,6 +484,10 @@
     "Global"
   ],
   "google.ai": [
+    "Global"
+  ],
+  "graph.facebook.com": [
+    "Meta",
     "Global"
   ],
   "graph.microsoft.com": [
@@ -516,6 +551,10 @@
     "Apple",
     "Global"
   ],
+  "instagram.com": [
+    "Meta",
+    "Global"
+  ],
   "int-azure-api.net": [],
   "intercom.io": [
     "Global"
@@ -577,6 +616,10 @@
     "Google",
     "Global"
   ],
+  "llama.com": [
+    "OtherAI",
+    "Global"
+  ],
   "localhost": [
     "Local"
   ],
@@ -631,6 +674,18 @@
     "OtherAI",
     "Global"
   ],
+  "meta.com": [
+    "Global"
+  ],
+  "metaaiusercontent.com": [
+    "OtherAI",
+    "Global"
+  ],
+  "metaaiusercontent.com.example.com": [],
+  "metaaivm.com": [
+    "OtherAI",
+    "Global"
+  ],
   "mobile.yangkeduo.com": [
     "ChinaApps",
     "China"
@@ -640,6 +695,12 @@
     "ChinaApps",
     "China"
   ],
+  "muse.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "muse.ai.example.com": [],
+  "muse.com": [],
   "music.163.com": [
     "ChinaMedia",
     "China"
@@ -654,6 +715,10 @@
     "Global"
   ],
   "nano.org": [],
+  "nest-static.fbcdn.net": [
+    "Meta",
+    "Global"
+  ],
   "news-client-search.apple.com": [
     "AppleNews",
     "Apple",
@@ -663,11 +728,15 @@
     "Netflix",
     "Global"
   ],
+  "notai.meta.com": [
+    "Global"
+  ],
   "notebooklm.google.com": [
     "Gemini",
     "Google",
     "Global"
   ],
+  "notmuse.ai": [],
   "onedrive.live.com": [
     "OneDrive",
     "Microsoft",
@@ -740,6 +809,9 @@
   "random-bucket.amazonaws.com": [],
   "raw.githubusercontent.com": [
     "GitHub",
+    "Global"
+  ],
+  "reactjs.org": [
     "Global"
   ],
   "reddit.map.fastly.net": [
@@ -909,6 +981,10 @@
     "Apple",
     "Global"
   ],
+  "static.facebook.com": [
+    "Meta",
+    "Global"
+  ],
   "statics.teams.cdn.office.net": [
     "ChinaApps",
     "Microsoft",
@@ -1038,6 +1114,10 @@
     "China"
   ],
   "v2ex.pro": [],
+  "vibes.ai": [
+    "OtherAI",
+    "Global"
+  ],
   "vneshtbank.ru": [],
   "web.telegram.org": [
     "Telegram",
@@ -1174,6 +1254,9 @@
     "ChinaApps",
     "China"
   ],
+  "www.meta.com": [
+    "Global"
+  ],
   "www.mi.com": [
     "ChinaApps",
     "China"
@@ -1181,6 +1264,10 @@
   "www.microsoft.com": [
     "MicrosoftLocal",
     "Microsoft",
+    "Global"
+  ],
+  "www.muse.ai": [
+    "OtherAI",
     "Global"
   ],
   "www.netflix.com": [
@@ -1230,6 +1317,10 @@
     "ChinaApps",
     "China"
   ],
+  "www.whatsapp.com": [
+    "Meta",
+    "Global"
+  ],
   "www.xiaohongshu.com": [
     "ChinaMedia",
     "China"
@@ -1254,6 +1345,14 @@
   ],
   "wx.qq.com.example.org": [],
   "x.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "x.ai.meta.com": [
+    "OtherAI",
+    "Global"
+  ],
+  "x.aidemos.meta.com": [
     "OtherAI",
     "Global"
   ],
@@ -1301,6 +1400,10 @@
     "Apple",
     "Global"
   ],
+  "x.llama.com": [
+    "OtherAI",
+    "Global"
+  ],
   "x.mask-api.fe2.apple-dns.net": [
     "Apple",
     "Global"
@@ -1320,6 +1423,18 @@
     "Apple",
     "Global"
   ],
+  "x.meta.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "x.metaaiusercontent.com": [
+    "OtherAI",
+    "Global"
+  ],
+  "x.metaaivm.com": [
+    "OtherAI",
+    "Global"
+  ],
   "x.ropes.apple.com": [
     "AppleAI",
     "Apple",
@@ -1327,6 +1442,14 @@
   ],
   "x.sequoia.apple.com": [
     "Apple",
+    "Global"
+  ],
+  "x.vibes.ai": [
+    "OtherAI",
+    "Global"
+  ],
+  "x.y.muse.ai": [
+    "OtherAI",
     "Global"
   ],
   "youtu.be": [

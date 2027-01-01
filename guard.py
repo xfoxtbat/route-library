@@ -189,10 +189,20 @@ def check(stage):
     return base,files
 
 
+def changed(previous, files, events):
+    # A new build or lock alone cannot authorize a subscription package.
+    if not events:
+        outputs = ('manifest.json', 'mapping.json')
+        need(all(previous.get(k)==v for k,v in files.items() if k in outputs or
+                 k.startswith(('surge/', 'reka/', 'mihomo/', 'egern/', 'examples/'))),
+             'subscriber output changed without reviewed events')
+        return False
+    return any(previous.get(k)!=v for k,v in files.items() if not k.startswith('audit/'))
+
+
 def finish(base,previous,errors):
     files = hashes(HERE)
-    # Activity reports describe a transition, not the release identity.
-    same = all(previous.get(k)==v for k,v in files.items() if not k.startswith('audit/'))
+    same = not changed(previous, files, load('audit/delta.json')['items'])
     lock = load('sources.lock.json')
     info = dict(baseline=base,candidate=digest(files),lock=files['sources.lock.json'],
                 pins=lock['pins'],changed=not same,passed=not errors)
@@ -211,6 +221,6 @@ def approval(base, previous):
     need(info['passed'] and info['baseline']==base and info['candidate']==digest(files) and
          info['lock']==files['sources.lock.json'] and info['pins']==load('sources.lock.json')['pins'],
          'approval receipt mismatch')
-    need(info['changed'] and any(previous.get(k)!=v for k,v in files.items() if not k.startswith('audit/')),
+    need(info['changed'] is True and changed(previous, files, load('audit/delta.json')['items']),
          'no release change')
     return info

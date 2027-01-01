@@ -1,18 +1,14 @@
 {
-  "AppleAI": {
+  "OtherAI": {
     "added": [
-      "DOMAIN,mask-api.fe2.apple-dns.net",
-      "DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com",
-      "DOMAIN-SUFFIX,app.apple.com",
-      "DOMAIN-SUFFIX,apple-relay.akamaized.net",
-      "DOMAIN-SUFFIX,apple-relay.cloudflare.com",
-      "DOMAIN-SUFFIX,apple-relay.fastly-edge.com",
-      "DOMAIN-SUFFIX,cp4.cloudflare.com",
-      "DOMAIN-SUFFIX,smp-device-content.apple.com"
+      "DOMAIN-SUFFIX,ai.meta.com",
+      "DOMAIN-SUFFIX,aidemos.meta.com",
+      "DOMAIN-SUFFIX,llama.com",
+      "DOMAIN-SUFFIX,metaaiusercontent.com",
+      "DOMAIN-SUFFIX,metaaivm.com",
+      "DOMAIN-SUFFIX,muse.ai",
+      "DOMAIN-SUFFIX,vibes.ai"
     ],
-    "removed": [
-      "DOMAIN,apple-relay.cloudflare.com",
-      "DOMAIN,apple-relay.fastly-edge.com"
-    ]
+    "removed": []
   }
 }

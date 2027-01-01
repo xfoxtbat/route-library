@@ -432,16 +432,16 @@
     {
       "behavior": "proxy_rule_set",
       "client": "Egern",
-      "count": 25,
+      "count": 32,
       "format": "text",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "egern/dns/OtherAI.list",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "ead9ba351dd49b2e97b816f9432f1e0042e1ab010866175150dc7c9f6a6c90ac"
+      "sha256": "223f34b41db1b72f37ee45e1fd1cbc0b6bc88cec9e96e664bf874a52c78b0be5"
     },
     {
       "behavior": "proxy_rule_set",
@@ -1110,16 +1110,16 @@
     {
       "behavior": "rule_set",
       "client": "Egern",
-      "count": 25,
+      "count": 32,
       "format": "yaml",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "egern/rules/OtherAI.yaml",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "01dabe474039b0326903272e2a20b6506ffe45e6ddc4212d38ffd7aef776bc08"
+      "sha256": "a92cfdedf7bb732e1721f3ce1e8ed9989c86461c56f37aadde64f214863cd64a"
     },
     {
       "behavior": "rule_set",
@@ -1803,16 +1803,16 @@
     {
       "behavior": "classical",
       "client": "Mihomo",
-      "count": 25,
+      "count": 32,
       "format": "yaml",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "mihomo/OtherAI.yaml",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "b13feebdd9ffb9400bde6324958e9365b8a3163c702c982872ba556bc19d1a2f"
+      "sha256": "3ffe6a1247ea25deb05c7eaa364592f839592257a2e5448d22e3609795d91674"
     },
     {
       "behavior": "classical",
@@ -2496,16 +2496,16 @@
     {
       "behavior": "classical",
       "client": "Mihomo",
-      "count": 25,
+      "count": 32,
       "format": "yaml",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "mihomo/classical/OtherAI.yaml",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "b13feebdd9ffb9400bde6324958e9365b8a3163c702c982872ba556bc19d1a2f"
+      "sha256": "3ffe6a1247ea25deb05c7eaa364592f839592257a2e5448d22e3609795d91674"
     },
     {
       "behavior": "classical",
@@ -3189,16 +3189,16 @@
     {
       "behavior": "domain",
       "client": "Mihomo",
-      "count": 25,
+      "count": 32,
       "format": "yaml",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "mihomo/domain/OtherAI.yaml",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "c08aa304fd79975619a504d1af41d6afbccb4c5f70053ab58cd9b1722477b42f"
+      "sha256": "4aefe3bbde4cc64056351779dc5066dbd9fd7d4d52115c7410dffcf1ab0d966e"
     },
     {
       "behavior": "domain",
@@ -3882,16 +3882,16 @@
     {
       "behavior": "classical",
       "client": "Reka",
-      "count": 25,
+      "count": 32,
       "format": "yaml",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "reka/OtherAI.yaml",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "b13feebdd9ffb9400bde6324958e9365b8a3163c702c982872ba556bc19d1a2f"
+      "sha256": "3ffe6a1247ea25deb05c7eaa364592f839592257a2e5448d22e3609795d91674"
     },
     {
       "behavior": "classical",
@@ -4575,16 +4575,16 @@
     {
       "behavior": "classical",
       "client": "Surge",
-      "count": 25,
+      "count": 32,
       "format": "text",
       "group": "OtherAI",
       "no_resolve": false,
       "no_resolve_at": null,
       "path": "surge/OtherAI.list",
       "semantics": {
-        "DOMAIN-SUFFIX": 25
+        "DOMAIN-SUFFIX": 32
       },
-      "sha256": "ead9ba351dd49b2e97b816f9432f1e0042e1ab010866175150dc7c9f6a6c90ac"
+      "sha256": "223f34b41db1b72f37ee45e1fd1cbc0b6bc88cec9e96e664bf874a52c78b0be5"
     },
     {
       "behavior": "classical",
@@ -4839,5 +4839,5 @@
   ],
   "schema": 1,
   "sets": 47,
-  "total": 140893
+  "total": 140900
 }

@@ -1,146 +1,155 @@
 {
   "changes": {
-    "*.app.apple.com": [
-      [
-        "Apple",
-        "AppleServices"
-      ],
-      [
-        "AppleAI",
-        "Intelligence"
-      ]
-    ],
-    "*.apple-relay.akamaized.net": [
-      [
-        "-",
-        "-"
-      ],
-      [
-        "AppleAI",
-        "Intelligence"
-      ]
-    ],
-    "*.apple-relay.cloudflare.com": [
+    "*.ai.meta.com": [
       [
         "Global",
         "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
       ]
     ],
-    "*.apple-relay.fastly-edge.com": [
+    "*.aidemos.meta.com": [
       [
         "Global",
         "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
       ]
     ],
-    "*.cp4.cloudflare.com": [
+    "*.llama.com": [
       [
         "Global",
         "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
       ]
     ],
-    "*.smp-device-content.apple.com": [
-      [
-        "Apple",
-        "AppleServices"
-      ],
-      [
-        "AppleAI",
-        "Intelligence"
-      ]
-    ],
-    "app.apple.com": [
-      [
-        "Apple",
-        "AppleServices"
-      ],
-      [
-        "AppleAI",
-        "Intelligence"
-      ]
-    ],
-    "apple-relay.akamaized.net": [
-      [
-        "-",
-        "-"
-      ],
-      [
-        "AppleAI",
-        "Intelligence"
-      ]
-    ],
-    "cp4.cloudflare.com": [
+    "*.metaaiusercontent.com": [
       [
         "Global",
         "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
       ]
     ],
-    "mask-api.fe2.apple-dns.net": [
+    "*.metaaivm.com": [
       [
-        "Apple",
-        "AppleServices"
+        "Global",
+        "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
       ]
     ],
-    "smp-device-content.apple.com": [
+    "*.muse.ai": [
       [
-        "Apple",
-        "AppleServices"
+        "Global",
+        "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
       ]
     ],
-    "ss-cleanup-proxy-prod.us-east-1m.app.apple.com": [
+    "*.vibes.ai": [
       [
-        "Apple",
-        "AppleServices"
+        "Global",
+        "Proxy"
       ],
       [
-        "AppleAI",
-        "Intelligence"
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "ai.meta.com": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "aidemos.meta.com": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "llama.com": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "metaaiusercontent.com": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "metaaivm.com": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "muse.ai": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
+      ]
+    ],
+    "vibes.ai": [
+      [
+        "Global",
+        "Proxy"
+      ],
+      [
+        "OtherAI",
+        "OtherAI"
       ]
     ]
   },
-  "checkedBases": 136553,
+  "checkedBases": 136555,
   "cidrAdded": [],
   "cidrRemoved": [],
   "counts": {
-    "multi": 6031,
-    "multiGroup": 5875
+    "multi": 6038,
+    "multiGroup": 5882
   },
-  "derived": {
-    "*.ss-cleanup-proxy-prod.us-east-1m.app.apple.com": [
-      [
-        "Apple",
-        "AppleServices"
-      ],
-      [
-        "AppleAI",
-        "Intelligence"
-      ]
-    ]
-  },
+  "derived": {},
   "mixedCount": 285,
-  "newBases": 136553,
-  "oldBases": 136548
+  "newBases": 136555,
+  "oldBases": 136553
 }

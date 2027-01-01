@@ -77,6 +77,18 @@ PR 同时检查已发布的来源锁与最新来源。首次锁定重建仅为�
 
 `Inspect candidate` 的任务成功仅代表检查执行完毕。查 `status.json` 区分 `HOLD`、`UNCHANGED` 和 `REVIEWED`。HOLD 保留审查证据，不生成发布凭据。硬错误使检查失败。`Rebuild reviewed release package` 只读重建已审来源锁，复核 main、release 和二次构建的文件摘要，输出可核验的文件包。工作流不直接推送订阅分支。独立发布时只接收与当前提交及父版本一致的原件。用户无需在 GitHub 填写审核字符串。既有模块和终端实际加载另行验证。
 
+### 已审候选包
+
+把同一份 `fresh` 附件中的 `status.json` 和 `sources.lock.json` 按原字节放入 `candidates/<完整请求摘要>/`，在 `decisions.json` 为该摘要附上完整技术审批。建议每个 PR 只处理一批。合并到 `main` 后，打包任务从这次推送前后的差异定位候选，检查当前 `release`、来源锁和全部审批，再重建两次并上传附件。没有唯一匹配的审批、内容过期或缺项时停止。自动入口不会改用旧锁。
+
+如需重试，在主线手动运行打包任务并指定完整请求摘要。只有手动留空才使用已发布的来源锁，无实质变化时只保留检查记录。`distribution` 附件仍须与独立重建的完整快照逐个文件比较。此流程不会写入 `release`，也不会切换客户端。
+
+只改分类且沿用已发布来源时，可单独新增一份带 `manual_release` 的审批。`base` 填当前 `release` 完整提交号，`lock` 填其 `sources.lock.json` 的 SHA-256。不要在同次变更增删候选或改动既有审批。推送任务只提示等待手动重建，不生成候选包或发布凭据。PR 仍执行两种检查，正式打包仍须在主线手动留空运行并通过完整审核及双重重建。
+
+### Muse 与 Meta AI
+
+[Meta 的 Muse](https://muse.ai/) 沿用 `OtherAI`。人工核对的八个后缀取自 [V2Fly 固定版本](https://github.com/v2fly/domain-list-community/blob/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/meta-ai) 和 [上游 #4348](https://github.com/v2fly/domain-list-community/pull/4348)。`policy.py` 维护这个小集合，之后的变更仍须审核。保留 `Meta` 社交规则的顺序。共享登录、通用 CDN、`meta.com` 整个父域和共享 IP 段均不扩入 AI 组。
+
 ## 数据与许可
 
 各端文件均应附带 [来源和许可声明](NOTICE.md) 及 [AppleFlow MIT 全文](licenses/AppleFlow.txt)。本项目代码和整理后的规则按 [GPL-3.0](LICENSE) 分发，保留以下各来源声明。输出经过筛选、重排、去重和格式转换。修改日期见对应发布提交。建议连同源码、来源锁和许可文件一起保存。

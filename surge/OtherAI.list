@@ -1,3 +1,5 @@
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,cursor-cdn.com
@@ -11,9 +13,13 @@ DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
@@ -21,5 +27,6 @@ DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai

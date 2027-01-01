@@ -1,5 +1,5 @@
 {
-  "cases": 369,
+  "cases": 405,
   "counts": {
     "Apple": 1054,
     "AppleAI": 18,
@@ -30,7 +30,7 @@
     "Netflix": 24,
     "OneDrive": 11,
     "OpenAI": 20,
-    "OtherAI": 25,
+    "OtherAI": 32,
     "Overseas": 6,
     "PayPal": 233,
     "PikPak": 7,
@@ -70,5 +70,5 @@
     "regexp": 7,
     "shared-cdn": 6
   },
-  "total": 140893
+  "total": 140900
 }

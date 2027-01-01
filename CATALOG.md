@@ -19,7 +19,7 @@
 |13|Claude|20|Claude|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/Claude.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Claude.yaml)|
 |14|Gemini|65|Gemini|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/Gemini.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Gemini.yaml)|
 |15|Copilot|19|Copilot|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/Copilot.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Copilot.yaml)|
-|16|OtherAI|25|OtherAI|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/OtherAI.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/OtherAI.yaml)|
+|16|OtherAI|32|OtherAI|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/OtherAI.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/OtherAI.yaml)|
 |17|Telegram|18|Chat|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/Telegram.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/Telegram.yaml)|
 |18|YouTube|193|Video|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/YouTube.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/YouTube.yaml)|
 |19|GooglePriority|1|Search|[list](https://raw.githubusercontent.com/xfoxtbat/route-library/release/surge/GooglePriority.list)|[yaml](https://raw.githubusercontent.com/xfoxtbat/route-library/release/mihomo/GooglePriority.yaml)|
