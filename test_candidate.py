@@ -99,6 +99,34 @@ class Candidate(unittest.TestCase):
                 with patch.dict(os.environ, bad), self.assertRaises(ValueError):
                     c.pushed('b'*40)
 
+    def test_manual_notification_never_authorizes_packaging(self):
+        base = 'b'*40
+        name = 'd'*64
+        path = Path('previous/sources.lock.json')
+        write(path, {'locked': True})
+        pin = dict(base=base, lock=sha(path.read_bytes()))
+        entry = dict(self.decision, request=name, manual_release=pin)
+        before = {self.key:self.decision}
+        after = {**before, name:entry}
+        files = ['decisions.json']
+        self.assertTrue(c.manual_only(before, after, files, base))
+        self.assertFalse(c.manual_only(before, after, files + ['candidates/x/status.json'], base))
+        self.assertFalse(c.manual_only({}, after, files, base))
+        self.assertFalse(c.manual_only(before, {name:entry}, files, base))
+        self.assertFalse(c.manual_only({}, before, files, base))
+        with self.assertRaises(ValueError):
+            c.select(before, after, files, base)
+        for change in [dict(request=self.key), dict(decisions=[]), dict(scope=''),
+                       dict(manual_release=dict(pin, base='c'*40)), dict(manual_release=dict(pin, lock=''))]:
+            with self.assertRaises(ValueError):
+                c.manual_only(before, {**before, name:dict(entry, **change)}, files, base)
+        with self.assertRaises(ValueError):
+            c.manual_only({}, {self.key:dict(self.decision, manual_release=pin)}, files, base)
+        with patch.dict(os.environ, GITHUB_EVENT_NAME='push', MODE='locked'):
+            with self.assertRaises(ValueError):
+                c.execute('prepare', '')
+        self.assertFalse(Path('distribution').exists())
+
     def test_disallowed_package(self):
         import release
         for bad in (dict(GITHUB_EVENT_NAME='pull_request'), dict(GITHUB_EVENT_NAME='push', MODE='locked'),

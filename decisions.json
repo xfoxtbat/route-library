@@ -1,4 +1,45 @@
 {
+  "2e7d6d1986846a9e24d954293b154de11737b613bc793a0fedd24347c4dc9878": {
+    "decisions": [
+      {
+        "evidence": "https://muse.ai/ and https://github.com/v2fly/domain-list-community/blob/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/meta-ai (SHA-256 510ba452b9ecd2d13ab47e59ee0117b529d46cc833b327bb55bb3aa85e50be51). Upstream #4348 factors this category out from both Meta and AI.",
+        "impact": "Move ai.meta.com, aidemos.meta.com, llama.com, metaaiusercontent.com, metaaivm.com, muse.ai and vibes.ai and their descendants from Global to OtherAI. meta.ai is already in OtherAI.",
+        "items": [
+          "1102a16ec63ab16119a423a485e4c7d61a4b1b2726f0c84c3491d13644d487fc",
+          "15bf50a8d4c377e37d9322e4bc73b6f2a958a84943b1ec8876b87eb9c52db72b",
+          "1b2d313a3d69068050e256035aabca9109080642b0fe8bcba0061456762dcbbe",
+          "1cc9348f64a0f11e154d24581040ab83db3f08b4612c105802e05ccc3a602f7c",
+          "1ed4747f70006a07d828b77ce0bb5b745ee15167100a30b824d690d5dda2441d",
+          "2115905877a867513c37b0166656c68428b17095bf4ad66494f66e29891468d3",
+          "375cc18a6914464531612f1da38167b582cd1310d6d97227edd0761be87c933c",
+          "3a86e3f2aa6776e923f5bf91ddfc8132b0a02c346bddd77ccf1025ece4b96b38",
+          "4de7d441f552f072e837d4ba30286dd16f0e72437d905fb3dee183d7bc5db19b",
+          "6334487cd8d8f96c1a8dea4be4b78b1a360c9c79fa339631b6ec2ffe75dadbdd",
+          "699b6c9d2caa32b48e93b0c10754eeb0e00d11f74e9f433682284d1bd106a2e1",
+          "6d7f2b663c41f50bb638b17f15827b938770f69e7955f4d934011788fc7d34a8",
+          "95194eb93d4cfa0cbe1ba0d7074ba9d77e29f1181c69ab9686bd367f283b9d2e",
+          "abba525b4172009168b88c39a879901e713917fa977df29a170b1d06fe23e73d",
+          "c3af796bcf791c5fde8ba4dda450b09518a5c2f71a31f28e3385ad40b2eaac9a",
+          "cfe4ce2fb5ed999d7dca0e6ee124e1d570cc37906d07529c00168a0f7a014a3c",
+          "e2873790a3fdc4db680d50dd413f6d41eacb7db6d76b54e649c57be716d0b676",
+          "e3b85232cb6e6d615e30725311a2dd5f05ee017c027cb5a38bc2873bde802bc8",
+          "f2a09cb5f86958c094b62771016e5c0f3205ca98908b2b85be5e46943054c779",
+          "f560132b425b5cf14a8ceb612037844ca214d32857869cfb8efe47e204fcee03",
+          "ff3d48918e87fd8adac346005a1896bdc9890125f2d63a7e991fb24048d810d4"
+        ],
+        "negative": "Preserve Meta social, auth.meta.com, accountscenter.meta.com, generic CDN, third-party lookalikes and IP routing. No keywords or new IP ranges.",
+        "result": "accept",
+        "tests": "405 examples across four client formats. Full snapshot check of 136555 roots, 7 table additions, 14 first-match changes and no additional derived cases. Only seven OtherAI resources differ."
+      }
+    ],
+    "manual_release": {
+      "base": "5923117fed914ceda8285563e83e1033fbc14d25",
+      "lock": "e3526b581da3d79202a5f702959a965e01c03bb303175c522819763ec3f2dc14"
+    },
+    "request": "2e7d6d1986846a9e24d954293b154de11737b613bc793a0fedd24347c4dc9878",
+    "reviewer": "AI technical review",
+    "scope": "Meta AI only, derived from the existing pinned DLC snapshot. Seven added suffixes. Preserve all other classifications."
+  },
   "f93e0473b5735242b0dd021dba79708b609042fb0fc5672cc26cfa4d1939f99f": {
     "decisions": [
       {

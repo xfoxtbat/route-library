@@ -72,7 +72,27 @@ def select(before, after, paths, base):
     return key
 
 
-def pushed(base):
+def manual_only(before, after, paths, base):
+    """Recognize an explicit request to defer packaging. Never select an input lock."""
+    if paths != ['decisions.json'] or type(before) is not dict or type(after) is not dict:
+        return False
+    new = after.keys() - before.keys()
+    if len(new) != 1 or any(k not in after or before[k] != after[k] for k in before):
+        return False
+    key, = new
+    doc = after[key]
+    if not isinstance(doc, dict) or 'manual_release' not in doc:
+        return False
+    need(re.fullmatch('[0-9a-f]{64}', key) and doc.get('request') == key, 'bad review key')
+    need(not (Path('candidates') / key).exists(), 'conflicting candidate')
+    need(doc.get('reviewer','').strip() and doc.get('scope','').strip()
+         and doc.get('decisions'), 'missing review')
+    need(doc['manual_release'] == {'base': base, 'lock': sha(Path('previous/sources.lock.json').read_bytes())},
+         'stale manual review')
+    return True
+
+
+def pushed(base, classify=False):
     import subprocess
     old, new = os.environ['PUSH_BEFORE'], os.environ['GITHUB_SHA']
     need(os.environ.get('GITHUB_EVENT_NAME') == 'push' and
@@ -87,14 +107,17 @@ def pushed(base):
         return json.loads(git('show', rev+':decisions.json'), object_pairs_hook=unique)
     paths = git('diff', '--no-renames', '--name-only', '-z', old, new, '--',
                 'decisions.json', 'candidates').decode().split('\0')
-    return select(index(old), index(new), [p for p in paths if p], base)
+    before, after, edited = index(old), index(new), [p for p in paths if p]
+    if classify and manual_only(before, after, edited, base):
+        return 'manual-only'
+    return select(before, after, edited, base)
 
 
 def execute(command, key):
     base = os.environ['BASE_SHA']
     need(re.fullmatch('[0-9a-f]{40}', base), 'invalid base')
     if command == 'select':
-        print(pushed(base))
+        print(pushed(base, classify=True))
         return
     if os.environ.get('GITHUB_EVENT_NAME') == 'push':
         need(key and os.environ.get('MODE') == 'candidate', 'missing push request')
