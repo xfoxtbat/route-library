@@ -29,4 +29,24 @@ class Decisions(unittest.TestCase):
     def test_stale(self):
         with self.assertRaises(ValueError):check(dict(self.req,request='new'),self.good)
 
+class RegexInventory(unittest.TestCase):
+    def test_netflix_comparison_only(self):
+        # SynlenceLab/SynlenceRule 6ac6750 and 2e93449, Netflix.list L56-L59.
+        # Each version is a complete inventory. Mixed revisions remain untrusted.
+        from guard import load
+        from build import comparison
+        names = [r'apiproxy-device-prod-nlb-', r'apiproxy-website-nlb-prod-',
+                 r'dualstack\.apiproxy-', r'dualstack\.ichnaea-web-']
+        def rows(pattern):
+            return sorted(r'URL-REGEX,^https?://[^/:]*(^|\.)' + name + pattern +
+                          r'\.amazonaws\.com(?::\d+)?(?:/|$)' for name in names)
+        old, new = rows('.+'), rows('[^/:]+')
+        approved = load('anchors.json')['otherRegex']
+        self.assertEqual(approved[0]['Netflix'], digest(old))
+        self.assertIn(dict(approved[0], Netflix=digest(new)), approved)
+        for sample in (new[:2]+old[2:], new[:-1], new+new[:1], rows('.*')):
+            self.assertNotIn(dict(approved[0], Netflix=digest(sorted(sample))), approved)
+        for sample in (old, new):
+            self.assertEqual(comparison('\n'.join(sample + ['DOMAIN,test.example'])), {'test.example'})
+
 if __name__=='__main__': unittest.main()
